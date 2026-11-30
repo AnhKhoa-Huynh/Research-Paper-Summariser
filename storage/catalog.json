@@ -48479,5 +48479,1924 @@
     "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
     "summary_mode": "source_excerpt",
     "note_path": "storage/notes/news/andhra-pradesh-to-launch-legal-artificial-intelligence-stack-february-2027-f722b329.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+    "abstract": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for real-time control, whereas visuomotor policies show the opposite strengths. We present COMPASS (COMpiled Potentials for Action Selection and Steering), which bridges agentic reasoning and dexterous control through compiled task fields. Before execution, the agent reasons about the instruction and the scene, compiling its decisions into a stateful potential field over the policy's action space. At run time, the field evaluates each action chunk proposed by a frozen visuomotor policy. It keeps chunks that make progress, corrects those that deviate from the agent's decisions, and leaves the policy in full control near each target. With no agent queries in the control loop, execution remains smooth while preserving the policy's reactivity and robustness during contact-rich manipulation. On four real-world bimanual tasks, COMPASS improves the average success rate from 6.7% to 76.7%. Further experiments highlight the complementary roles of agent reasoning and policy motor skills. Project page: https://compass-field.github.io",
+    "url": "http://arxiv.org/abs/2611.37941v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37941v1",
+    "doi": "",
+    "authors": [
+      "Xiaoshen Han",
+      "Jiahang Cao",
+      "Xinghang Li",
+      "Tao Kong",
+      "Hang Lai",
+      "Weinan Zhang"
+    ],
+    "published": "2026-11-27T18:58:09Z",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:3ed7b6c23550b9d26974",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2611.37941v1"
+      },
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2611.37941v1"
+      }
+    ],
+    "score": 12.2,
+    "topics": [
+      "Human–robot interaction",
+      "Dexterous manipulation and embodied AI",
+      "Robotics and autonomy",
+      "NLP and language models"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "The authors introduce COMPASS, a framework designed to bridge the gap between slow vision-language model reasoning and fast visuomotor policies for robotic manipulation. By compiling agent decisions into a stateful potential field over the action space prior to execution, the system guides policy action chunks at runtime without requiring real-time agent queries.",
+    "method": "The authors use an agent to reason about instructions and the scene before execution, compiling decisions into a stateful potential field over the policy's action space. At run time, this field evaluates action chunks proposed by a frozen visuomotor policy, keeping progress-making chunks, correcting deviating ones, and leaving the policy in full control near targets.",
+    "key_finding": "COMPASS improves the average success rate on four real-world bimanual tasks from 6.7% to 76.7%.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It successfully combines the strengths of vision-language model reasoning and dexterous visuomotor policies to achieve smooth and robust contact-rich manipulation without agent queries in the control loop.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/compass-bridging-agentic-reasoning-and-dexterous-policies-via-compiled-task-3ed7b6c2.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Bridging Stability and Flexibility in Deformable Object Robotics Grasping across FEM, SPH and Spring-Regularized SPH Models",
+    "abstract": "Accurate simulation of deformable objects is im- portant for robotic manipulation tasks such as food handling and packaging. The Finite Element Method (FEM) is widely used for solid mechanics and grasp simulation, but its fixed mesh connectivity makes extreme deformation, separation and rupture difficult to represent. Smoothed Particle Hydrodynamics (SPH), by contrast, is mesh-free and naturally accommodates large deformations and complex contact. However, in grasping it can become overly compliant and lose cohesion. In this work, we compare three approaches: (i)FEM represented by DefGraspSim; (ii) SPH implementations in PySPH and Taichi and (iii) a spring-regularized SPH variant (SPH+MSM) that overlays a sparse mass-spring network on the particle set to improve shape retention during grasping. The results show that FEM is the most reliable in mid-range material regimes but struggles at extreme stiffness and near-incompressibility, while baseline SPH captures deformation and slip behaviour more nat- urally but often fails to maintain stable load-bearing contact. The proposed SPH+MSM model substantially improves cohesion and expands the range of stable grasps, while preserving the mesh- free advantages of SPH, at the cost of additional hyperparameter calibration. The Taichi implementation also provides a substantial speed advantage over CPU-based PySPH. Our results show that augmenting SPH with a sparse elastic network can turn an unstable particle-based grasp model into a practical simulator for a broader range of deformable-object grasping tasks. This positions the spring-regularized SPH model as a practical middle ground between the robustness of FEM and the flexibility of mesh-free particle methods for robotic grasp simulation of deformable 3D objects.",
+    "url": "http://arxiv.org/abs/2611.37740v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37740v1",
+    "doi": "",
+    "authors": [
+      "Leyi Ye",
+      "Stanley C. Obilikpa",
+      "John Oyekan"
+    ],
+    "published": "2026-11-27T16:51:25Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:ab9152e3e44113cfbc19",
+    "other_sources": [],
+    "score": 10.45,
+    "topics": [
+      "Dexterous manipulation and embodied AI",
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "This paper investigates how to balance stability and flexibility in deformable object grasping simulations by evaluating three distinct modeling techniques. The authors find that combining smoothed particle hydrodynamics with a sparse mass-spring network improves cohesion and grasp stability while retaining mesh-free advantages.",
+    "method": "The authors compare three approaches: Finite Element Method using DefGraspSim, standard Smoothed Particle Hydrodynamics via PySPH and Taichi, and a spring-regularized SPH variant that overlays a sparse mass-spring network on particles.",
+    "key_finding": "The proposed SPH+MSM model substantially improves cohesion and expands the range of stable grasps compared to baseline SPH, while FEM proves most reliable in mid-range material regimes but struggles with extreme stiffness and near-incompressibility.",
+    "limitations": "The SPH+MSM model requires additional hyperparameter calibration, baseline SPH often fails to maintain stable load-bearing contact, and FEM struggles at extreme stiffness and near-incompressibility.",
+    "why_it_matters": "This work positions the spring-regularized SPH model as a practical middle ground between FEM robustness and mesh-free particle flexibility for simulating the robotic grasping of deformable objects.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/bridging-stability-and-flexibility-in-deformable-object-robotics-grasping-a-ab9152e3.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Parvulus: A 10M-Scale World Action Model for Robot Manipulation",
+    "abstract": "Vision-based robot manipulation increasingly relies on multi-billion parameter models. However, standard imitation learning uses capacity inefficiently. In this work, we show that latent physical grounding improves policy representations. Auxiliary generative decoders ground representations in spatial geometry and dynamics during training. These decoders detach entirely at inference. Trained from scratch on the LIBERO corpus, our 9.9M parameter policy, Parvulus, achieves a 90-92\\% success rate. It operates at $>100\\,\\text{Hz}$ with $<10\\,\\text{ms}$ latency. By matching models over $100\\times$ larger, Parvulus advances the Pareto frontier of parameter efficiency among language-conditioned policies.",
+    "url": "http://arxiv.org/abs/2611.37870v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37870v1",
+    "doi": "",
+    "authors": [
+      "Abdullah Ali Sivas",
+      "Peter Cho-Ho Lam",
+      "Zirui Zhou",
+      "Yong Zhang"
+    ],
+    "published": "2026-11-27T18:24:59Z",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "peer_reviewed": false,
+    "key": "title:786765a74959f44821bf",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2611.37870v1"
+      }
+    ],
+    "score": 10.2,
+    "topics": [
+      "Dexterous manipulation and embodied AI",
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "The authors introduce a 9.9M parameter robot manipulation model called Parvulus, which uses latent physical grounding to improve policy efficiency. By employing auxiliary generative decoders during training that detach at inference, the model achieves high success rates while operating at high speeds.",
+    "method": "Trained from scratch on the LIBERO corpus using auxiliary generative decoders that ground representations in spatial geometry and dynamics during training and detach entirely at inference.",
+    "key_finding": "Parvulus achieves a 90-92 percent success rate while operating at over 100 Hz with less than 10 ms of latency, matching models over 100 times larger.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It advances the Pareto frontier of parameter efficiency among language-conditioned policies by matching much larger models with significantly fewer parameters.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/parvulus-a-10m-scale-world-action-model-for-robot-manipulation-786765a7.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+    "abstract": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through effective supervision and pretraining. We present CogACT2, a deliberately simple VLA model for generalist robot manipulation. Our model combines a vision-language model with an action transformer and contains only 2.4B total parameters. We curate heterogeneous robot demonstrations and unify their actions in camera space through robust calibration. To extend supervision, we introduce ImageAct, which uses scene geometry to convert still images into robot motion targets. Despite its simplicity and compact size, our model outperforms a broad range of state-of-the-art models on diverse simulation benchmarks and achieves strong performance across three real robots on bimanual manipulation and dexterous hand tasks. Comprehensive analysis demonstrates the effectiveness of ImageAct and identifies key training and inference choices that contribute to strong VLA performance. These results demonstrate that simple VLA architectures can achieve strong generalist manipulation capabilities through scalable supervision and effective pretraining.",
+    "url": "http://arxiv.org/abs/2611.37948v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37948v1",
+    "doi": "",
+    "authors": [
+      "Yaobo Liang",
+      "Lin Luo",
+      "Chengtang Yao",
+      "Zhenhua Liu",
+      "Xi Chen",
+      "Sicheng Xu",
+      "Xingyuming Liu",
+      "Qingwen Yang",
+      "Huizhi Liang",
+      "Lingyu Kong",
+      "Zili Lin",
+      "Huanshuo Dong"
+    ],
+    "published": "2026-11-27T18:59:03Z",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:a33180b9f5ee2097979f",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2611.37948v1"
+      },
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2611.37948v1"
+      }
+    ],
+    "score": 9.5,
+    "topics": [
+      "Dexterous manipulation and embodied AI",
+      "Robotics and autonomy",
+      "AI and machine learning",
+      "NLP and language models"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "The authors introduce CogACT2, a streamlined vision-language-action model for generalist robot manipulation that integrates a vision-language model with an action transformer. By leveraging curated heterogeneous robot demonstrations and a novel supervision method called ImageAct, the compact model achieves competitive performance across simulation benchmarks and real-world robotic tasks.",
+    "method": "Combining a vision-language model with an action transformer, unifying heterogeneous robot demonstrations in camera space through calibration, and using ImageAct to convert still images into robot motion targets based on scene geometry.",
+    "key_finding": "Despite its simple architecture and compact size of 2.4 billion parameters, CogACT2 outperforms numerous state-of-the-art models on diverse simulation benchmarks and shows strong performance on bimanual manipulation and dexterous hand tasks across three real robots.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It demonstrates that simple vision-language-action architectures can attain strong generalist manipulation capabilities through effective pretraining and scalable supervision.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/cogact2-pretraining-simple-vision-language-action-models-for-strong-and-gen-a33180b9.md"
+  },
+  {
+    "kind": "news",
+    "source": "Mashdigi",
+    "feed": "Robotics Industry News",
+    "title": "Samsung’s Humanoid Robot Prototype Revealed, Debuting as Early as CES 2027! Targeting 99.99% Production Line Dexterous Hand Operations - Mashdigi",
+    "abstract": "Samsung’s Humanoid Robot Prototype Revealed, Debuting as Early as CES 2027! Targeting 99.99% Production Line Dexterous Hand Operations Mashdigi",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wN0lvMFFvMC10UmJqYW5WdXM2V2tScDh3ay14dFMzMmg3U2k2c3hxNmVERGNTN1BZWEkxY0ZEb2MyMEo3V0NBUjBiQ3BKSEo2ZXpxOVJ4SWxWb2ZYV183R1BRSjkyLW5yMmM4M1UyVTVtSUtaU2RsUHZ3WQ?oc=5",
+    "authors": [],
+    "published": "Sun, 29 Nov 2026 17:00:46 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:5d3f79bf7cfc5cdca719",
+    "other_sources": [],
+    "score": 9.25,
+    "topics": [
+      "Dexterous manipulation and embodied AI",
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Mashdigi reports the revelation of a humanoid robot prototype by Samsung. The publisher notes that the robot is targeted for a debut as early as CES 2027 and aims for high precision in production line dexterous hand operations.",
+    "method": "Not specified in source",
+    "key_finding": "Samsung's humanoid robot prototype targets 99.99 percent production line dexterous hand operations and could debut by CES 2027.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It highlights Samsung's upcoming advancements and production goals in humanoid robotics as reported by Mashdigi.",
+    "summary_mode": "gemini_from_rss",
+    "note_path": "storage/notes/news/samsung-s-humanoid-robot-prototype-revealed-debuting-as-early-as-ces-2027-t-5d3f79bf.md"
+  },
+  {
+    "kind": "news",
+    "source": "LO_SPECIALE »",
+    "feed": "Europe Robotics and AI",
+    "title": "GEIA EUROPE 2027 Brings Global Embodied AI and Humanoid Robotics Innovation to Munich - LO_SPECIALE »",
+    "abstract": "GEIA EUROPE 2027 Brings Global Embodied AI and Humanoid Robotics Innovation to Munich LO_SPECIALE »",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdGp4c2hDQkRXOG1yQ1FNS0VWSkJ1QjNKdkZNYWJ5Ti1OUnpEb1k3dC14SHo4aG53Z3FmY1NVTkhxSUQ3aU1tYnRzazF5VWt6bHpSMklGUHhMeV9ScHc4YjczSTVCcWNib0JscUlWYjl5ZS1UX1F2TGppVmJwY2Myd3VqN2s2TzQtTVVJWVlRekhnQ3lTYjdkWGJkTmNNYml4YmNTRDFFYlVJMXJZWmFiMDhiTzlqRG5CZzlQdzNaNkozSzJvTzlYQXVxbw?oc=5",
+    "authors": [],
+    "published": "Mon, 30 Nov 2026 07:41:09 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:750123c8b856003153e5",
+    "other_sources": [],
+    "score": 9.25,
+    "topics": [
+      "Dexterous manipulation and embodied AI",
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "The publisher reports that the GEIA EUROPE 2027 event will bring global innovations in embodied AI and humanoid robotics to Munich. The announcement highlights the upcoming conference focused on these technological advancements.",
+    "method": "Not specified in source",
+    "key_finding": "GEIA EUROPE 2027 will showcase global embodied AI and humanoid robotics innovation in Munich.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It highlights an upcoming major international event focused on embodied AI and humanoid robotics.",
+    "summary_mode": "gemini_from_rss",
+    "note_path": "storage/notes/news/geia-europe-2027-brings-global-embodied-ai-and-humanoid-robotics-innovation-750123c8.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots",
+    "abstract": "Humanoid robots hold promise for general-purpose embodied intelligence, yet their navigation systems largely inherit decoupled paradigms from wheeled and quadrupedal platforms. While such modular designs enable scalable optimization, they underexploit a key advantage of humanoids: the tight coupling of perception, locomotion, and physical interaction. Realizing this potential requires rethinking the conventional separation between navigation and manipulation. In this work, we revisit whole-body humanoid navigation and present HumiAct, a unified framework that couples a high-level reasoning planner with a shared vision-language-action policy and whole-body controller for coordinated planning, locomotion, and manipulation. We establish a training and evaluation ecosystem spanning heterogeneous datasets and physics-based simulation with paired-route protocols. Paired runs on the same routes reveal a vision dependence dilemma. Camera feedback helps the humanoid stay on course, yet changing image appearance alone degrades performance due to reliance on scene-specific cues. We introduce latent action guidance to distill action-conditioned motion priors from cross-embodiment navigation and manipulation trajectories into the shared policy, reducing appearance sensitivity without inference overhead. Built on GR00T, HumiAct's single shared policy outperforms fine-tuned baselines and separately trained specialists on direct navigation, planner-guided navigation, manipulation, and tasks that combine navigation with physical interaction. We further validate the system on a real humanoid across navigation and interaction tasks. Together, HumiAct and its data-to-robot ecosystem advance humanoid navigation toward unified whole-body intelligence.",
+    "url": "http://arxiv.org/abs/2611.37799v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37799v1",
+    "doi": "",
+    "authors": [
+      "Haihong Hao",
+      "Hui Zhu",
+      "Tingda Zhuang",
+      "Wenwen Luo",
+      "Chen Liang",
+      "Lei Chen",
+      "Mingfei Han",
+      "Xiaojun Chang",
+      "Zhihui Li"
+    ],
+    "published": "2026-11-27T17:32:59Z",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "peer_reviewed": false,
+    "key": "title:eaa2bc5b9ad3898c6eb5",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2611.37799v1"
+      }
+    ],
+    "score": 8.4,
+    "topics": [
+      "Dexterous manipulation and embodied AI",
+      "Robotics and autonomy",
+      "NLP and language models"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "The authors propose HumiAct, a unified framework that combines a high-level reasoning planner, a shared vision-language-action policy, and a whole-body controller to integrate navigation, locomotion, and manipulation for humanoid robots. They also introduce a training and evaluation ecosystem with paired-route protocols and latent action guidance to mitigate appearance sensitivity in camera feedback.",
+    "method": "A unified framework coupling a high-level reasoning planner, a shared vision-language-action policy, and a whole-body controller, utilizing latent action guidance to distill motion priors from cross-embodiment trajectories.",
+    "key_finding": "Paired runs revealed a vision dependence dilemma where camera feedback aids course maintenance but increases sensitivity to changing image appearances, which latent action guidance helps address.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "The approach advances humanoid navigation toward unified whole-body intelligence by outperforming baseline and specialist models across direct navigation, planner-guided navigation, manipulation, and combined tasks.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/beyond-decoupled-control-rethinking-whole-body-navigation-for-humanoid-robo-eaa2bc5b.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Safe Physical Human-Robot Rolling Technique on Realistic Human Models using Reinforcement Learning",
+    "abstract": "Rolling and maneuvering patients is a critical task required in healthcare and in field medicine. While robots have demonstrated an ability to roll human-shaped objects, there has not yet been a work to define safe policies for realistic interactions. In this work, we developed a policy for safely rolling patients or injured persons with a realistic human model. The model includes mass, all major body joints, scalability, mass distribution, and inertia properties defined through biomechanics literature. Our policy properly constrains the desired motion of the human during the roll to protect the spinal column, the lumbar-thoracic region, which is the focal point for safety in these types of maneuvers. Our model also considers the safety of any joints known to be injured and penalizes motion of injured joints in the policy development. The developed policies with these safety considerations were deployed on 5 real human models and were able to execute safe successful rolling maneuvers 70.2% of the time. With injury awareness, the policies were able to reduce the motion of the injured joint by a maximum of 31%.",
+    "url": "http://arxiv.org/abs/2611.37831v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37831v1",
+    "doi": "",
+    "authors": [
+      "Diego Williams",
+      "Elizabeth Peiros",
+      "Michael Owens",
+      "Soofyian Atar",
+      "Yuheng Zhi",
+      "Chris D'Ambrosia",
+      "Ananya Rao",
+      "Michael C. Yip"
+    ],
+    "published": "2026-11-27T17:54:47Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:8c22caa536086a200f10",
+    "other_sources": [],
+    "score": 7.2,
+    "topics": [
+      "Robotics and autonomy",
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "The authors developed a reinforcement learning policy for safely rolling realistic human models to assist in healthcare and field medicine. By incorporating biomechanical properties and safety constraints, the policy aims to protect the spinal column and injured joints during maneuvers.",
+    "method": "Developing a policy using reinforcement learning that incorporates a realistic human model with mass, major body joints, scalability, mass distribution, and inertia properties, and deploying it on five real human models.",
+    "key_finding": "The policies executed safe successful rolling maneuvers 70.2% of the time and reduced the motion of injured joints by a maximum of 31% with injury awareness.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It addresses the critical healthcare and field medicine need for safe patient rolling and maneuvering by defining safe policies for realistic human interactions.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/safe-physical-human-robot-rolling-technique-on-realistic-human-models-using-8c22caa5.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Sharing the Spotlight: Evaluating Robot Shadow Art in a Shared Human-Robot Environment",
+    "abstract": "Robot performance is often evaluated by task success in a fixed environment, even when robots must adapt their behavior around people. We present UMBRA, a multi-robot shadow-art system that uses staged, image-space-decomposed optimization to arrange robotic arms into target silhouettes, and a wall camera to adapt those compositions when a person's shadow enters the projection. On an empty wall, UMBRA achieves 0.77 mean IoU across 562 silhouettes using the best result from ten optimization seeds per target, and 34 study participants recognized 85.8% of its simulated and 68.8% of its physical shadows. We then use UMBRA to study three aspects of behavior in a shared visual environment: accommodating the person, preserving the task, and verifying predicted outcomes. In simulated intrusions, a reaction that explicitly preserves the target retains more of it than one prioritizing clearance and motion (0.84 vs. 0.76), with slightly higher residual overlap. Under simulated model mismatch, predicted clearance often disagrees with the resulting projection. In 11 physical trials with a fixed cardboard-hand stand-in, wall-camera verification and retry let both reactions meet an image-space clearance threshold in the visible margin around the stand-in. These results show why task retention, visual interference, and agreement between predicted and observed outcomes should be reported together.",
+    "url": "http://arxiv.org/abs/2611.37915v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37915v1",
+    "doi": "",
+    "authors": [
+      "Soujanya C Aryal",
+      "Simin Liu",
+      "Ivy Xiao He",
+      "Adriana Schulz",
+      "Stefanie Tellex"
+    ],
+    "published": "2026-11-27T18:52:03Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:65dab09d39cb5ab3806d",
+    "other_sources": [],
+    "score": 6.95,
+    "topics": [
+      "Swarm and multi-agent robotics",
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "The authors introduce UMBRA, a multi-robot shadow-art system utilizing staged optimization and a wall camera to create and dynamically adapt silhouettes around human interference. They evaluate the system across empty-wall performance, user recognition studies, and shared-environment behaviors such as task preservation and outcome verification.",
+    "method": "Staged, image-space-decomposed optimization to arrange robotic arms into target silhouettes, combined with a wall camera to adapt compositions when human shadows enter the projection, alongside simulated intrusions, model mismatches, and 11 physical trials using a cardboard-hand stand-in.",
+    "key_finding": "UMBRA achieved 0.77 mean IoU across 562 silhouettes on an empty wall, with study participants recognizing 85.8 percent of simulated and 68.8 percent of physical shadows, while results showed that preserving the target retained more of it than prioritizing clearance and motion (0.84 versus 0.76).",
+    "limitations": "Not specified in source",
+    "why_it_matters": "The findings demonstrate why task retention, visual interference, and agreement between predicted and observed outcomes should be reported together in shared human-robot environments.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/sharing-the-spotlight-evaluating-robot-shadow-art-in-a-shared-human-robot-e-65dab09d.md"
+  },
+  {
+    "kind": "news",
+    "source": "Media OutReach Newswire",
+    "feed": "AI World News",
+    "title": "HKPC Hosted Flagship GBA International Artificial Intelligence and Robotics Summit 2026 - Media OutReach Newswire",
+    "abstract": "HKPC Hosted Flagship GBA International Artificial Intelligence and Robotics Summit 2026 Media OutReach Newswire",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa1BwLTR2SzlMQjRLMEs4WHA0RWZkVGxHZ29JN2c2ZTZGWlRNZkdZY0FzT1dJRERkN2ZUZnJlMDdOSUg3T3Z5NWFMc05jVC1lZ3pjamlyWWw4ZWRSWHk5ZXZwcFBubnQyUkZndmZLQ3FHRFA1LU9KUlFSd0E5U1JvQ0ZXeURIOTE1MXd6Q29pdm5yZkNobkFVRHJwMURYTm51MVZvTVhSdFBUYzR6dXZ6Y1hPa0gxSjJCZXJxWHplSC12SjF5Z1NpUm50eG5MM0pPWklacDlTRlFOYUQxMW5jSzhaQWJJRDQ?oc=5",
+    "authors": [],
+    "published": "Mon, 30 Nov 2026 12:20:00 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:c020b46a3d75aed7e886",
+    "other_sources": [],
+    "score": 6.0,
+    "topics": [
+      "Robotics and autonomy",
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "The Hong Kong Productivity Council hosted the Flagship GBA International Artificial Intelligence and Robotics Summit 2026. The event was covered by Media OutReach Newswire.",
+    "method": "Not specified in source",
+    "key_finding": "Not specified in source",
+    "limitations": "Not specified in source",
+    "why_it_matters": "Not specified in source",
+    "summary_mode": "gemini_from_rss",
+    "note_path": "storage/notes/news/hkpc-hosted-flagship-gba-international-artificial-intelligence-and-robotics-c020b46a.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Reinforcement Learning for VLAs Requires Updating Only a Single Layer",
+    "abstract": "Online reinforcement learning (RL) has shown promise for improving vision-language-action (VLA) models and unlocking new manipulation capabilities. While selective VLA fine-tuning has been studied under supervised learning, the trainable capacity required during online RL remains less understood. Unlike behavior cloning on fixed demonstrations, the action distribution used to train the VLA continually evolves through environment interaction. This raises the question: How much of a pretrained VLA must remain trainable during online RL? To investigate this question, we conduct a systematic layer-wise study in an online RL framework, where the VLA is fine-tuned alongside an edit policy and critic. Across five LIBERO tasks, updating a single action expert layer of $π_{0.5}$ at higher relative depth achieves performance comparable to full VLA transformer-block fine-tuning, with several layers exhibiting competitive results. Further analyses show that individual components within a single layer can support online adaptation, while localized updates induce attention redistribution across downstream frozen layers, revealing changes in network computation beyond the updated layer. We observe similar trends across two additional VLA architectures, MolmoAct2 and GR00T-N1.6. On three real-world precision manipulation tasks, single-layer adaptation achieves 30/30 successful trials per task, matching full VLA fine-tuning under the same online RL framework.",
+    "url": "http://arxiv.org/abs/2611.37735v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37735v1",
+    "doi": "",
+    "authors": [
+      "Yueru Jia",
+      "Perry Dong",
+      "Dorsa Sadigh",
+      "Chelsea Finn",
+      "Shanghang Zhang"
+    ],
+    "published": "2026-11-27T16:48:53Z",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:ad7dc1b25bbc7f42e2eb",
+    "other_sources": [],
+    "score": 5.45,
+    "topics": [
+      "Dexterous manipulation and embodied AI",
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Online reinforcement learning (RL) has shown promise for improving vision-language-action (VLA) models and unlocking new manipulation capabilities. While selective VLA fine-tuning has been studied under supervised learning, the trainable capacity required during online RL remains less understood.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/reinforcement-learning-for-vlas-requires-updating-only-a-single-layer-ad7dc1b2.md"
+  },
+  {
+    "kind": "news",
+    "source": "TradingView",
+    "feed": "AI World News",
+    "title": "TAO Synergies Introduces AskLinus, a Self-Improving, Cost-Efficient Frontier AI System Leveraging Bittensor's Decentralized AI Network - TradingView",
+    "abstract": "TAO Synergies Introduces AskLinus, a Self-Improving, Cost-Efficient Frontier AI System Leveraging Bittensor's Decentralized AI Network TradingView",
+    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQSnV1R29jdHJhTjlaMU9JTVp2ZXkzRmFHYi1iUEI3QnB0UHlkdWlBRkZ2UmdoRjl1cm80SWowQnF5RXdnUENsN1RWbjZyeDlwNGNfTVVKQjF6TTQtTUhRb3VGV3c0c2txWnRURkdfd3VodWQ5bmZyNUxnclJ5dFNoSGttOWV0djNmNldRMGtwaURJWnZMM2txdVFBSEdmVFp2THFFZTlPMzZEVWpBZC1hRm04cnZqSTFRdVFMLXdxWDEyWjJKSVJnRUdSOTdraFlBWkFtWldhRTBKcXk5WnRPdWFEYmRmSkZwT3lfMFBtbWN5NjlmOGV6eDh3QWVzM2FJaEdLMm1kdzBEX2xxSE5MN1pfeHFrbjVRUFhONDJ3?oc=5",
+    "authors": [],
+    "published": "Mon, 30 Nov 2026 14:15:00 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:8a3d377185bbeee9aca5",
+    "other_sources": [],
+    "score": 5.0,
+    "topics": [
+      "Swarm and multi-agent robotics"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "TAO Synergies has launched AskLinus, which is described as a self-improving and cost-efficient frontier artificial intelligence system. The system utilizes the decentralized artificial intelligence network provided by Bittensor.",
+    "method": "Not specified in source",
+    "key_finding": "Not specified in source",
+    "limitations": "Not specified in source",
+    "why_it_matters": "Not specified in source",
+    "summary_mode": "gemini_from_rss",
+    "note_path": "storage/notes/news/tao-synergies-introduces-asklinus-a-self-improving-cost-efficient-frontier-8a3d3771.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+    "abstract": "Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonstrations are scarce, and imperfect motion can compromise balance. We argue that whole-body intelligence should instead be built from the body up, establishing reliable motor capabilities before introducing language and vision. We present ALV, a progressive framework that learns Action, Language, and Vision in this order. First, we construct an execution-grounded action space from tracker-verified motion. We then train a language-conditioned flow policy that generates and continually reconditions whole-body motion from instructions and proprioception, enabling interactive control as intent changes. Finally, we introduce visual conditioning and post-train the generative backbone on teleoperated demonstrations. Experiments show that ALV generates realistic motions with strong execution robustness across trackers, perturbations, and long horizons, while significantly improving online instruction switching. Furthermore, the learned motion prior enhances subsequent VLA training, achieving first-class performance among humanoid models. ALV offers a bottom-up path toward humanoid whole-body intelligence, where higher-level capabilities build upon reliable motion.",
+    "url": "http://arxiv.org/abs/2611.37854v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37854v1",
+    "doi": "",
+    "authors": [
+      "Cao Zhuo",
+      "Zhang Yingsheng",
+      "Qi Zekun",
+      "Chen Xuchuan",
+      "Li Zekai",
+      "Liu Dairu",
+      "Yu Ruixi",
+      "Niu Luyang",
+      "Wang He",
+      "Yi Li"
+    ],
+    "published": "2026-11-27T18:11:25Z",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:7e272e92d7486d09f214",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2611.37854v1"
+      },
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2611.37854v1"
+      }
+    ],
+    "score": 4.6,
+    "topics": [
+      "Dexterous manipulation and embodied AI",
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonstrations are scarce, and imperfect motion can compromise balance.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/alv-advancing-whole-body-intelligence-in-reverse-from-action-to-language-to-7e272e92.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
+    "abstract": "Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as \"move the bottle 10 cm to the right\". Following these commands requires tracking the object's motion and determining how much remains to reach the target, quantities that current VLAs typically leave implicit. We present Metric-VLA, which closes the loop directly between 3D object pose and action. A goal reasoner combines visual grounding with geometric composition to translate the instruction into a 3D object goal pose. Two continuous pose tokens provide the action expert with the current pose of the commanded object and its remaining residual to the goal. After each action chunk, a CAD-free tracker fuses visual tracks with gripper kinematics to update the object pose and goal residual. The consequence of acting becomes the next condition for planning. We evaluate metric instructions, spatial relations, and their compositions using the achieved object pose. For this, we introduce LIBERO-Pose and ROP to benchmark simulated and real robot actions. On LIBERO-Pose, Metric-VLA outperforms the strongest of seven learned baselines, raising overall success from 17.4% to 71.3%; on ROP, it improves over $π_{0.5}$ from 24.0% to 72.7%. Project page: https://colin-de.github.io/Metric-VLA/",
+    "url": "http://arxiv.org/abs/2611.37830v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37830v1",
+    "doi": "",
+    "authors": [
+      "Weihang Li",
+      "Junwen Huang",
+      "Muayad Chalabi",
+      "Yuan Feng",
+      "Yuming Li",
+      "Junsheng Ding",
+      "Yuan Tian",
+      "Can Lin",
+      "Slobodan Ilic",
+      "Benjamin Busam"
+    ],
+    "published": "2026-11-27T17:53:15Z",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:e2108e738165a6d17cbf",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2611.37830v1"
+      }
+    ],
+    "score": 4.6,
+    "topics": [
+      "Dexterous manipulation and embodied AI",
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as \"move the bottle 10 cm to the right\". Following these commands requires tracking the object's motion and determining how much remains to reach the target, quantities that current VLAs typically leave implicit.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/metric-vla-closing-the-loop-between-3d-object-pose-and-action-e2108e73.md"
+  },
+  {
+    "kind": "news",
+    "source": "https://ascendants.in/",
+    "feed": "Asia-Pacific Robotics and AI",
+    "title": "Samsung to Unveil First Humanoid Robot at CES 2027 After Board Demonstration - https://ascendants.in/",
+    "abstract": "Samsung to Unveil First Humanoid Robot at CES 2027 After Board Demonstration https://ascendants.in/",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMlpGQldFd05fWkhoRnU5QTl1c004aVRRNXl0U3c3NHJUc3l1NXhpTUpRWjRvSEdHUlNQVmRIZUlxVjYzUVd0QmQydnhKb21aVGMzLUdmYmFoZWV3Q2w2eFc4YWhlVjhTMzNTbVo5SXBBc0NyRU1pQ0xGZ3JIdmp6ajhiT2ZYSGFYbHMwUWo2Szc3QWlfRERjd2dIVHMycXhFSXVmQg?oc=5",
+    "authors": [],
+    "published": "Sun, 29 Nov 2026 11:56:06 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:6ba750242d255dca8b01",
+    "other_sources": [],
+    "score": 4.25,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "According to the publisher, Samsung plans to introduce its inaugural humanoid robot at CES 2027 following a demonstration for its board. This upcoming public debut marks an upcoming technological showcase for the company.",
+    "method": "Not specified in source",
+    "key_finding": "Samsung will unveil its first humanoid robot at CES 2027 after a board demonstration.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It signals Samsung's entry into the humanoid robotics market with an upcoming public reveal.",
+    "summary_mode": "gemini_from_rss",
+    "note_path": "storage/notes/news/samsung-to-unveil-first-humanoid-robot-at-ces-2027-after-board-demonstratio-6ba75024.md"
+  },
+  {
+    "kind": "news",
+    "source": "Nessma TV",
+    "feed": "Asia-Pacific Robotics and AI",
+    "title": "Samsung prepares to launch its first humanoid robot - Nessma TV",
+    "abstract": "Samsung prepares to launch its first humanoid robot Nessma TV",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPemFDR1RuTzVCc0JXOEZKZmtuVkVJY1JfdjRxQ2VmS3F0SXlCQXFOM0lFeTJpMnVXOGVXVk5kTGk2czFjMTZOWlFLOTdJaUhKMHkwUGw0RUhUejJ5ZFEzVHF3bGZLbGhmMVB1aEFNaHVDdGVUdVRPa3JlTllubS0xLTV5QWNua1lMVG9LLUhwS0h1Rmo4U1FuS2tKNmN0eXfSAaQBQVVfeXFMTW5QR2lnZm5LMVlqbW1nRnhjcjJid01UdV9IRGN2OTFMaHVPb21VdUludWJqOTBYOUNkTWVVcURyaWJxcnV6VHctQUhrMTJVbjNaT3BDZ1FxUTY2cjNGXzJFdmloVWdZdUtkaDNXSURuOXhwWGRJVGJCV0VGNkVTeWdTNVVsWjBtRTFiVVJTVExtcDR5U2hTR3RfMEc3Z0s0UllTWTU?oc=5",
+    "authors": [],
+    "published": "Sun, 29 Nov 2026 08:03:00 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:d656ea88b76c81c0e51c",
+    "other_sources": [],
+    "score": 4.25,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Nessma TV reports that Samsung is preparing to launch its first humanoid robot. The news outlet provides this single detail regarding the upcoming technology release.",
+    "method": "Not specified in source",
+    "key_finding": "Samsung is preparing to launch its first humanoid robot.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "Not specified in source",
+    "summary_mode": "gemini_from_rss",
+    "note_path": "storage/notes/news/samsung-prepares-to-launch-its-first-humanoid-robot-nessma-tv-d656ea88.md"
+  },
+  {
+    "kind": "news",
+    "source": "BigGo Finance",
+    "feed": "Robotics Industry News",
+    "title": "Samsung's Humanoid Robot Set for CES 2027 Debut, Will First \"Work\" in Its Own Factories - BigGo Finance",
+    "abstract": "Samsung's Humanoid Robot Set for CES 2027 Debut, Will First \"Work\" in Its Own Factories BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IZThJNEkyR1lUeUF2SFk2M3VIcDFmR0dKSWxtWUhVbHdhRC1TVDN5dmMxODBWenQ3TjFTbzltdk9Va1BOa3kxeDZfd2xfOU8tVmdJcmo3QkkxdGhyN2lNdEsxNmJDNFNuOHItUVFCN01KeGtTalE?oc=5",
+    "authors": [],
+    "published": "Sun, 29 Nov 2026 02:05:00 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:7fb385a017d090bd182c",
+    "other_sources": [],
+    "score": 4.25,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Samsung's Humanoid Robot Set for CES 2027 Debut, Will First \"Work\" in Its Own Factories BigGo Finance",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/samsung-s-humanoid-robot-set-for-ces-2027-debut-will-first-work-in-its-own-7fb385a0.md"
+  },
+  {
+    "kind": "news",
+    "source": "Gulf Times",
+    "feed": "Asia-Pacific Robotics and AI",
+    "title": "Samsung gears up for debut of its first humanoid robot | Gulf Times - Gulf Times",
+    "abstract": "Samsung gears up for debut of its first humanoid robot | Gulf Times Gulf Times",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOFNVWGNhQ2Jvc1F6dl9uTFR0WnpZaWpYaDF0TU0tbldDVXRsUk1JeWNkcnVkcnhoQWQxUHlpczJRaVE1M0Q5TFMxYVNCb2o1aUE3ZlUtd2c4bkNNbEp3LW9IM0JmUXpYemJhaDljTVk5bkdEb21PTm9senh1eUdUOGFRSG1NVld2TWJHcnVWcEpzRldIMUFpMWZYOE5CVVNpeE53WHM2QWxSd19lSkHSAa4BQVVfeXFMTjhTVVhjYUNib3NRenZfbkxUdFp6WWlqWGgxdE1NLW5XQ1V0bFJNSXljZHJ1ZHJ4aEFkMVB5aXMyUWlRNTNEOUxTMWFTQm9qNWlBN2ZVLXdnOG5DTWxKdy1vSDNCZlF6WHpiYWg5Y01ZOW5HRG9tT05vbHp4dXlHVDhhUUhtTVZXdk1iR3J1VnBKc0ZXSDFBaTFmWDhOQlVTaXhOd1hzNkFsUndfZUpB?oc=5",
+    "authors": [],
+    "published": "Sat, 28 Nov 2026 21:00:00 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:692f617915d1ae742d00",
+    "other_sources": [],
+    "score": 4.25,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Samsung gears up for debut of its first humanoid robot | Gulf Times Gulf Times",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/samsung-gears-up-for-debut-of-its-first-humanoid-robot-gulf-times-gulf-time-692f6179.md"
+  },
+  {
+    "kind": "news",
+    "source": "www.techtimes.co.uk",
+    "feed": "Robotics Industry News",
+    "title": "Samsung Takes Aim at Elon Musk's Optimus With Humanoid Robot Using Galaxy Smartphone Technology - www.techtimes.co.uk",
+    "abstract": "Samsung Takes Aim at Elon Musk's Optimus With Humanoid Robot Using Galaxy Smartphone Technology www.techtimes.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDk0bVlETWNFbFdkX0prRmd5dVdpY2o3UWEtdThDNThZLWxuV2owVzBVTTBLeFEwSXJtUU93OTBPRWhTYUNLUTNXMXNiTXRtcDd5dnVVblB1aVk3S2FWdTZuS3BCUngzV1lnbXkza3hINFlySEwwcDNMekxCMS1oTE5YYVgwSE9q?oc=5",
+    "authors": [],
+    "published": "Mon, 30 Nov 2026 13:22:17 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:e26b299c9537e2aa5123",
+    "other_sources": [],
+    "score": 4.25,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Samsung Takes Aim at Elon Musk's Optimus With Humanoid Robot Using Galaxy Smartphone Technology www.techtimes.co.uk",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/samsung-takes-aim-at-elon-musk-s-optimus-with-humanoid-robot-using-galaxy-s-e26b299c.md"
+  },
+  {
+    "kind": "news",
+    "source": "Yahoo Finance UK",
+    "feed": "Europe Robotics and AI",
+    "title": "PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens - Yahoo Finance UK",
+    "abstract": "PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSTFtb0QtRmlZSEc5akp5QUdWLWZpTkFnNkQ1UHFhS19ScmJLa0Myd3dENlBjSGZKSjYwZnVZbkR6STRLWHlFNWUwRl81dHRCWVc4VURuR2tHd1VQZHVyaF95V3U2QVBBdzRFLVlPYkpXbXlKV1lJc1dZQ3VBMGZjOXFJVzNYbms?oc=5",
+    "authors": [],
+    "published": "Mon, 30 Nov 2026 13:02:00 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:957a4b4c78733dc10b29",
+    "other_sources": [],
+    "score": 4.25,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens Yahoo Finance UK",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/pia-automation-tests-ai-powered-humanoid-robotics-in-real-world-manufacturi-957a4b4c.md"
+  },
+  {
+    "kind": "news",
+    "source": "The Cryptonomist",
+    "feed": "Asia-Pacific Robotics and AI",
+    "title": "Samsung Humanoid Robot Set for CES 2027 Debut - The Cryptonomist",
+    "abstract": "Samsung Humanoid Robot Set for CES 2027 Debut The Cryptonomist",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TZzV1a3o2Vm90OVJxQVBiX1VXQVJKb19ySndLQmdqS2RtS2dtVWZONURoRDJYMjJBb3Jwd3JBOWF6UXhMR2d4dUkteTU2T09nb0NXcVYyX3JKOEZObF9tZjJLZTh6Q09yUWpXeldn?oc=5",
+    "authors": [],
+    "published": "Mon, 30 Nov 2026 12:13:35 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:b0d80b0104d3e31f4964",
+    "other_sources": [],
+    "score": 4.25,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Samsung Humanoid Robot Set for CES 2027 Debut The Cryptonomist",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/samsung-humanoid-robot-set-for-ces-2027-debut-the-cryptonomist-b0d80b01.md"
+  },
+  {
+    "kind": "news",
+    "source": "Bandwidth Blog",
+    "feed": "Asia-Pacific Robotics and AI",
+    "title": "Samsung to unveil humanoid robot prototype at CES - Bandwidth Blog",
+    "abstract": "Samsung to unveil humanoid robot prototype at CES Bandwidth Blog",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xN09IbGQ1OEhzV2VqVVBUR1ZfbU9oUWRQa1NITHZLUmkwSDVMcGdKdVFsUmpXODdZb1FzeUtEZ0lFaWZJMkFkaE5TMTVpR1VOaW50THNMcGlMRFRQQ3YwWUNrTU00TkJHTTBvQzBEWk5ndk82Nk0wSXZ2OA?oc=5",
+    "authors": [],
+    "published": "Mon, 30 Nov 2026 11:27:00 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:376def7db5d80da2aeb5",
+    "other_sources": [],
+    "score": 4.25,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Samsung to unveil humanoid robot prototype at CES Bandwidth Blog",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/samsung-to-unveil-humanoid-robot-prototype-at-ces-bandwidth-blog-376def7d.md"
+  },
+  {
+    "kind": "news",
+    "source": "Vietnam.vn",
+    "feed": "Asia-Pacific Robotics and AI",
+    "title": "Samsung joins the humanoid robot race alongside Tesla and Chinese companies. - Vietnam.vn",
+    "abstract": "Samsung joins the humanoid robot race alongside Tesla and Chinese companies. Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUy01dXdzVXZNbDBHckJGZy1KTWViTGVLWWtfM3V2RG5ibnBfdGxoTEl5WHlzWVNtTi10d19PeFFBVEtmVkJKbmNnRDJkYXdJZVYxTUN3VjZmS19XanduN05OdV9EUWxzUHQyY0hZa0hhZUl5TzhOdXV5aEY3MFJOcGhkT2JsTUtHR2gxZHpvaWpiN2RhWV9Va0RFRmtmQQ?oc=5",
+    "authors": [],
+    "published": "Mon, 30 Nov 2026 05:44:31 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:40bf5a25a30e5c9ee32f",
+    "other_sources": [],
+    "score": 4.25,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Samsung joins the humanoid robot race alongside Tesla and Chinese companies. Vietnam.vn",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/samsung-joins-the-humanoid-robot-race-alongside-tesla-and-chinese-companies-40bf5a25.md"
+  },
+  {
+    "kind": "news",
+    "source": "theopenpress.in",
+    "feed": "Asia-Pacific Robotics and AI",
+    "title": "Samsung Humanoid Robot: First Prototype to Debut at CES 2027, Targeting AI Factories - theopenpress.in",
+    "abstract": "Samsung Humanoid Robot: First Prototype to Debut at CES 2027, Targeting AI Factories theopenpress.in",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYzI5Vm5mZGZPdUR1bjN3aTdWR3k4NzN2U09URTZHQWw4U3RLZmJTc2VaOE9YR2pSSTlmNHFJdnJfSkVfb1BUbmpMSENPRGNROElxb3NTOTZ5YnZmTTNPbEdDMWtIaGtBQXRnWDhuXy1UYldYcjJBT3kyaGFwQ2c5TGtyQmJOUQ?oc=5",
+    "authors": [],
+    "published": "Mon, 30 Nov 2026 05:32:00 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:e72251ecb91692b8da35",
+    "other_sources": [],
+    "score": 4.25,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Samsung Humanoid Robot: First Prototype to Debut at CES 2027, Targeting AI Factories theopenpress.in",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/samsung-humanoid-robot-first-prototype-to-debut-at-ces-2027-targeting-ai-fa-e72251ec.md"
+  },
+  {
+    "kind": "news",
+    "source": "Vietnam.vn",
+    "feed": "Asia-Pacific Robotics and AI",
+    "title": "Samsung unveils humanoid robot, aiming for smart manufacturing. - Vietnam.vn",
+    "abstract": "Samsung unveils humanoid robot, aiming for smart manufacturing. Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWF9ydm1XeG1rUVBUQ3RYU01mX3pULTBUMkJwYUdUa3ExNjY4NkZ5bmplOUhkRzZDWTV4VVNDOHVtc2lDbWV4aHhyNlU2OWFPY1J2b2lnSnozSTNVOHJIT1FCQTNyUTJlSGM2dGtoQnI5VlUzdWhOYmM1MGdsdG81R0NLelZjV1RtR3hoVmwtZ0VPeGtuR0E?oc=5",
+    "authors": [],
+    "published": "Mon, 30 Nov 2026 04:57:35 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:1f32f08e9bf2f0db7810",
+    "other_sources": [],
+    "score": 4.25,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Samsung unveils humanoid robot, aiming for smart manufacturing. Vietnam.vn",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/samsung-unveils-humanoid-robot-aiming-for-smart-manufacturing-vietnam-vn-1f32f08e.md"
+  },
+  {
+    "kind": "news",
+    "source": "ET Telecom",
+    "feed": "Robotics Industry News",
+    "title": "Samsung joins Tesla, China's Unitree in humanoid robot race; plans January debut of prototype - ET Telecom",
+    "abstract": "Samsung joins Tesla, China's Unitree in humanoid robot race; plans January debut of prototype ET Telecom",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPYlp4dE4zckR4bDJmdFQ2YmVtdHpDeGZiYW5FcWdyQnFCOWdWZ2ctb2NGSVJvUG51VGJKRDIwSnktQTlwT2ZsQS1ha0l2WXptZm03dVU3QVhqbTEwRFM0dXdTN1dLdlV0NkdxTHRoMnMtZGFZNm1ZRlZjVm1UajZnTzNHWGxpMHRvVmxGQ3d3bFN0V1d2Unh1dmQ1N3N3NlZkNHVyWFFseGhhaUJRN2RNbW5MV09Hc1E0d2tnM0kyVnc2Q2ZPNjNoOW50RERWNGxrRmtISG9VX2c0am0ta3pSQnNJQ3pveHZNSVVYckZhTzhnTURi0gH0AUFVX3lxTE9iWnh0TjNyRHhsMmZ0VDZiZW10ekN4ZmJhbkVxZ3JCcUI5Z1ZnZy1vY0ZJUm9QbnVUYkpEMjBKeS1BOXBPZmxBLWFrSXZZem1mbTd1VTdBWGptMTBEUzR1d1M3V0t2VXQ2R3FMdGgycy1kYVk2bVlGVmNWbVRqNmdPM0dYbGkwdG9WbEZDd3dsU3RXV3ZSeHV2ZDU3c3c2VmQ0dXJYUWx4aGFpQlE3ZE1tbkxXT0dzUTR3a2czSTJWdzZDZk82M2g5bnRERFY0bGtGa0hIb1VfZzRqbS1relJCc0lDem94dk1JVVhyRmFPOGdNRGI?oc=5",
+    "authors": [],
+    "published": "Mon, 30 Nov 2026 01:44:17 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:4aea15fc4183360d212c",
+    "other_sources": [
+      {
+        "source": "ET Telecom",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPYlp4dE4zckR4bDJmdFQ2YmVtdHpDeGZiYW5FcWdyQnFCOWdWZ2ctb2NGSVJvUG51VGJKRDIwSnktQTlwT2ZsQS1ha0l2WXptZm03dVU3QVhqbTEwRFM0dXdTN1dLdlV0NkdxTHRoMnMtZGFZNm1ZRlZjVm1UajZnTzNHWGxpMHRvVmxGQ3d3bFN0V1d2Unh1dmQ1N3N3NlZkNHVyWFFseGhhaUJRN2RNbW5MV09Hc1E0d2tnM0kyVnc2Q2ZPNjNoOW50RERWNGxrRmtISG9VX2c0am0ta3pSQnNJQ3pveHZNSVVYckZhTzhnTURi0gH0AUFVX3lxTE9iWnh0TjNyRHhsMmZ0VDZiZW10ekN4ZmJhbkVxZ3JCcUI5Z1ZnZy1vY0ZJUm9QbnVUYkpEMjBKeS1BOXBPZmxBLWFrSXZZem1mbTd1VTdBWGptMTBEUzR1d1M3V0t2VXQ2R3FMdGgycy1kYVk2bVlGVmNWbVRqNmdPM0dYbGkwdG9WbEZDd3dsU3RXV3ZSeHV2ZDU3c3c2VmQ0dXJYUWx4aGFpQlE3ZE1tbkxXT0dzUTR3a2czSTJWdzZDZk82M2g5bnRERFY0bGtGa0hIb1VfZzRqbS1relJCc0lDem94dk1JVVhyRmFPOGdNRGI?oc=5"
+      }
+    ],
+    "score": 4.25,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Samsung joins Tesla, China's Unitree in humanoid robot race; plans January debut of prototype ET Telecom",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/samsung-joins-tesla-china-s-unitree-in-humanoid-robot-race-plans-january-de-4aea15fc.md"
+  },
+  {
+    "kind": "news",
+    "source": "IndexBox",
+    "feed": "Asia-Pacific Robotics and AI",
+    "title": "Welding Robot Systems Market To 2035: Automation Demand Drives 8–11% CAGR - News and Statistics - IndexBox",
+    "abstract": "Welding Robot Systems Market To 2035: Automation Demand Drives 8–11% CAGR - News and Statistics IndexBox",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSndzWlJOTTdSNGxXNExycGF3bi0zaGJCeVo5YjdhdzRhU2dLbUtkc2dhU0NEM0RMa3hFTXdSY1pYbGc4UVdxRndseERrR3FHeWE5czJ6anZHdERHUW9WeGp5XzVmN2FENl9DdVpWWTI3dWFIa2M2RHRablZUOGhobzRCWnFwcXlzUFc4bklOWVhTdG1DSmkycFJZcUlGUDRaOFJLNkhIOEFMOFpfSVd3?oc=5",
+    "authors": [],
+    "published": "Sun, 29 Nov 2026 17:16:04 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:ae8fc6ee72cf93369a8e",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Welding Robot Systems Market To 2035: Automation Demand Drives 8–11% CAGR - News and Statistics IndexBox",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/welding-robot-systems-market-to-2035-automation-demand-drives-8-11-cagr-new-ae8fc6ee.md"
+  },
+  {
+    "kind": "news",
+    "source": "Business Upturn",
+    "feed": "Asia-Pacific Robotics and AI",
+    "title": "Who takes responsibility when a robot makes a mistake? China sets new ethical rules - Business Upturn",
+    "abstract": "Who takes responsibility when a robot makes a mistake? China sets new ethical rules Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTE0xYXN6dnQ0NkliWkYtbTFwbVlLM2NlM2F0ejNwS1NiXzdzWTJQeldzekpucU44Z2U5RzM3elNLWm9KdzNHRFotM0xSSVNFQzlQaG9pUHY0Nzdpd05waER3bWY4NjQ4elZoT3NNdnE0aUFUQUhfSHF4aXV3eUlzYW1CS0hTbHptN05lRW4tMTIzMkV1dnhGUWVoenRoMXpmaHpWbU9nSWRnWkxvakpMM0hrUEVwSzNuQS1GZmdUQ0lwb2RsdFFYUHJQYw?oc=5",
+    "authors": [],
+    "published": "Mon, 30 Nov 2026 12:39:50 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:b90f90e90930ab66134e",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Who takes responsibility when a robot makes a mistake? China sets new ethical rules Business Upturn",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/who-takes-responsibility-when-a-robot-makes-a-mistake-china-sets-new-ethica-b90f90e9.md"
+  },
+  {
+    "kind": "news",
+    "source": "디지털투데이",
+    "feed": "Asia-Pacific Robotics and AI",
+    "title": "French arms procurement agency eyes humanoid robots for submarine maintenance - 디지털투데이",
+    "abstract": "French arms procurement agency eyes humanoid robots for submarine maintenance 디지털투데이",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR3FJYjFlZFNVV3BRaVNjZzU3ZEt4TmtpUFdpMDJMaEs0MU1ZSFpHWEthdUN3SGF1T0NvVUpzN1VPNEZPTmhVdE1OS3lkOHNYRWNWcTFZRnBTa1RhbzRpekhHcE1iUVFwQ09KR3BEVHFMamdzUDl0cU8zM3FTZHdGLVRnNUU5U05uZFRfcjB5b3NWTkYwWnhoZ3VFYWYydEctQWdsUk42OUxfMkE5b0tEUlJQQ3RGVDNhbUxkVk5YVGY?oc=5",
+    "authors": [],
+    "published": "Mon, 30 Nov 2026 12:00:00 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:031464900820df6db36a",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "French arms procurement agency eyes humanoid robots for submarine maintenance 디지털투데이",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/french-arms-procurement-agency-eyes-humanoid-robots-for-submarine-maintenan-03146490.md"
+  },
+  {
+    "kind": "news",
+    "source": "upday News",
+    "feed": "Europe Robotics and AI",
+    "title": "EU AI Envoy Snabe Urges Europe to Lead in Robotics and Physical AI - upday News",
+    "abstract": "EU AI Envoy Snabe Urges Europe to Lead in Robotics and Physical AI upday News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbzRfUEF5NDRaajZRa2hJeS16MXFjRFRfdVNmMHBCUkNpS2tteHE4SUFzel9Yd0YyV1E4U2hJS1JYakozSVpURUQxOVRPSUN5N3R5NXlWOTRLa0c1VzNxR3llVEZjeWk1b3k2dXBDanM1bVEtS3VfeG0wemN6SFc1QWloejByUjhDdE9kOUl4YlU1XzR6N3BsTUpCOEZIOVhs?oc=5",
+    "authors": [],
+    "published": "Mon, 30 Nov 2026 11:49:14 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:f371ee1a59f3163cef53",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "EU AI Envoy Snabe Urges Europe to Lead in Robotics and Physical AI upday News",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/eu-ai-envoy-snabe-urges-europe-to-lead-in-robotics-and-physical-ai-upday-ne-f371ee1a.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+    "abstract": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-efficient RLVR code base that trains a 7B model on a single RTX 5090 and a 27B model on only four, without CPU offloading. PocketRL combines two ideas. First, we project each layer's gradient and optimizer state onto a small basis fitted to the layer's input activations by a QR factorisation, which we call ActGRA, and show that such a basis retains far more of the gradient than the random projections used in prior work. Second, we propose training on 16-bit weights with half an extra byte per weight that carries the rounding error, which prevents small updates from being lost. The same 16-bit weights are used for inference, which saves further memory. Together, these methods reduce memory use for training a 7B model by 84%. This enables us to train a competitive 7B model in less than 8 hours on a single RTX 5090 for just $4.71, less than 9% of the cost of training comparable models. PocketRL also reduces the cost of a 27B training step by more than 77% compared with similar code bases. We open-source our PocketRL code base.",
+    "url": "http://arxiv.org/abs/2611.37942v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37942v1",
+    "doi": "",
+    "authors": [
+      "Stephen Chung",
+      "Wenyu Du"
+    ],
+    "published": "2026-11-27T18:58:10Z",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "peer_reviewed": false,
+    "key": "title:9c88671ad48d5d961213",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "AI and machine learning",
+      "NLP and language models"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-efficient RLVR code base that trains a 7B model on a single RTX 5090 and a 27B model on only four, without CPU offloading.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/pocketrl-training-a-7b-language-model-with-reinforcement-learning-on-one-rt-9c88671a.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving",
+    "abstract": "End-to-end driving policies that imitate human driving logs are limited by the state coverage of the recordings, which makes these models prone to compounding errors in closed-loop deployment. Addressing this via closed-loop training, such as reinforcement learning (RL), remains challenging. RL for end-to-end driving requires exploration in costly sensor simulations to optimize a reward function that specifies only a subset of the desired qualities of driving behavior. In this work, we propose {Pisco Sour}, a post-training recipe for end-to-end driving models that mixes on-policy distillation of a student policy from a privileged RL teacher (Pisco) with human demonstrations (Sour). The teacher is trained with RL in lightweight simulations of bounding boxes and maps, while our distillation in a sensor simulator uses about $700\\times$ fewer environment interactions than training the teacher. Regularizing the distillation with human demonstrations reduces undesired behaviors that the student would otherwise inherit from the teacher's limited observation space and reward function. In AlpaSim, Pisco Sour raises the distance driven per infraction of a 68M-parameter TransFuser from 1.7 to 3.1 km and of the 10B-parameter vision-language-action model FlashDrive from 0.9 to 5.6 km. Pisco gives most of the score gain, and Sour restores human driving norms at equal or higher score.",
+    "url": "http://arxiv.org/abs/2611.37909v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37909v1",
+    "doi": "",
+    "authors": [
+      "Daniel Dauner",
+      "Maximilian Igl",
+      "Peter Karkus",
+      "Kashyap Chitta",
+      "Lan Feng",
+      "Yuxiao Chen",
+      "Alexander Naumann",
+      "Jef Packer",
+      "Andreas Geiger",
+      "Boris Ivanovic",
+      "Marco Pavone"
+    ],
+    "published": "2026-11-27T18:50:21Z",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:126421d18752957dde64",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2611.37909v1"
+      }
+    ],
+    "score": 3.65,
+    "topics": [
+      "Dexterous manipulation and embodied AI",
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "End-to-end driving policies that imitate human driving logs are limited by the state coverage of the recordings, which makes these models prone to compounding errors in closed-loop deployment. Addressing this via closed-loop training, such as reinforcement learning (RL), remains challenging.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/pisco-sour-blending-distillation-and-demonstrations-for-end-to-end-driving-126421d1.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Learning Maximal Lyapunov Functions for Deep Reinforcement Learning-based Controllers on Matrix Lie Groups",
+    "abstract": "Deep reinforcement learning (RL) is effective at generating policies for orientation and pose control on matrix Lie groups, but gives no estimate of their region of attraction (ROA). We estimate this ROA by a sublevel set of a maximal Lyapunov function, the undiscounted sum of squared distances to the goal, which a neural network learns from its one-step equation. In practice, an actuator may scale its command or act along rotated axes, which can invalidate this estimate. Once this error is identified, we recompute the region for the same policy, without retraining. The regions are verified by interval arithmetic on $\\mathsf{SO}(2)$ and checked by sampling and adversarial search on $\\mathsf{SO}(3)$, $\\mathsf{SE}(2)$ and $\\mathsf{SE}(3)$. On 39 policies trained with four RL algorithms, they match or exceed the regions of squared-norm and linearization-based Lyapunov functions. With actuator errors, they exceed both on all 55 closed loops and those of a neural Lyapunov baseline on 49. In MuJoCo simulations of a CubeSat and an underwater vehicle, no trajectory that starts in an estimated region leaves it, including the regions recomputed after actuator errors. Code and animations are available at https://gradslab.github.io/maxlyap_lie_rl .",
+    "url": "http://arxiv.org/abs/2611.37732v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37732v1",
+    "doi": "",
+    "authors": [
+      "Hamza Tariq",
+      "Matthieu Barreau",
+      "Adeel Akhtar"
+    ],
+    "published": "2026-11-27T16:46:02Z",
+    "categories": [
+      "math.OC",
+      "cs.RO",
+      "eess.SY"
+    ],
+    "peer_reviewed": false,
+    "key": "title:b7ddd8dfc3fc9fed8f62",
+    "other_sources": [],
+    "score": 3.45,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Deep reinforcement learning (RL) is effective at generating policies for orientation and pose control on matrix Lie groups, but gives no estimate of their region of attraction (ROA). We estimate this ROA by a sublevel set of a maximal Lyapunov function, the undiscounted sum of squared distances to the goal, which a neural network learns from its one-step equation.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/learning-maximal-lyapunov-functions-for-deep-reinforcement-learning-based-c-b7ddd8df.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Localization Is Sufficient for GPS-Denied Aerial Navigation",
+    "abstract": "Zero-shot visual place recognition against georeferenced aerial imagery supports accurate GPS-denied UAV position estimation without task-specific training, but existing results rely on prescribed flight paths, inertial odometry, and maps that describe the current scene. We study what happen when the loop is closed: a UAV released at an unknown position must reach a known goal using only sequential observations and a pre-acquired reference map, with no route, no inertial odometry in the localization chain, and no training. We formalize this setting as a continuous POMDP and prove a finite-sample bound showing that the belief concentrates at a rate given by the difference between two divergences, terrain distinctiveness and reference-map staleness, and that the controller enters this rate only by choosing where the margin is sampled. A matching lower bound follows: where the margin is near-uniform over the reachable region, an information-seeking detour can improve concentration by at most a map-determined factor, and where staleness dominates it cannot help at all. Between these lies a regime of sharply varying margin in which a detour can pay, and which our benchmarks do not isolate. Empirically, we find that localization is the binding constraint: a particle filter weighted by off-the-shelf foundation-model descriptors and guided by direct goal-pointing reaches success rates of 0.91 and 0.60 across mild and severe mapchange benchmarks (temporally extended SwissView and post-disaster xBD), outperforming the strongest reinforcement learning baseline (0.76 and 0.36) and a SLAM+A pipeline (0.51 and 0.08). The advantage widens as the map ages: SLAM+A falls from 0.51 to 0.08 under structural change, the belief-space approach from 0.91 to 0.60. As the analysis predicts, four active-localization mechanisms give no improvement on these two benchmarks and often cost efficiency.",
+    "url": "http://arxiv.org/abs/2611.37888v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37888v1",
+    "doi": "",
+    "authors": [
+      "Rukai Gao",
+      "Michael Lanier",
+      "Eric Xing",
+      "Nathan Jacobs"
+    ],
+    "published": "2026-11-27T18:37:15Z",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:40c130b33bd004306100",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2611.37888v1"
+      }
+    ],
+    "score": 3.3,
+    "topics": [
+      "Robotics and autonomy",
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Zero-shot visual place recognition against georeferenced aerial imagery supports accurate GPS-denied UAV position estimation without task-specific training, but existing results rely on prescribed flight paths, inertial odometry, and maps that describe the current scene. We study what happen when the loop is closed: a UAV released at an unknown position must reach a known goal using only sequential observations and a pre-acquired reference map, with no route, no inertial odom",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/localization-is-sufficient-for-gps-denied-aerial-navigation-40c130b3.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+    "abstract": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unknowns. This leads to two challenges: identifying and representing the task-relevant unknowns among the unbounded possibilities of an open world and revising them from new observations. To address these challenges, we propose BeliefAct, an LLM-based planning framework that identifies and represents task-relevant beliefs as free-form questions with probability-weighted answers, a representation that generalizes beyond a fixed set. To facilitate belief updates, it pairs each hypothesis with a test action that would settle it and the outcome expected if it holds, and updates hypothesis weights by comparing these predictions against subsequent observations. To systematically test planning under heterogeneous uncertainty, we introduce DUET-Bench, a benchmark built on BEHAVIOR-1K with eight household task families, where the initial configuration, the goal interpretation, or an external process is uncertain. On DUET-Bench, BeliefAct achieves the highest overall success rate of 86.7%, the fewest rounds at 61.4 versus 65.3-71.7 for baselines, and the lowest interaction cost of 169.7 m. Under a tighter 60-round budget, it completes 75.0% of episodes versus 65.0-67.5% for all four baselines. Qualitative analysis finds that on dynamic tasks, round savings emerge after the robot first observes an external change, highlighting the role of evidence-driven belief revision. It also transfers to two-agent Communicative Watch-and-Help, maintaining 100% completion with the fewest steps and shortest travel distance.",
+    "url": "http://arxiv.org/abs/2611.37955v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37955v1",
+    "doi": "",
+    "authors": [
+      "Anqi Li",
+      "Yijia Weng",
+      "Yang You",
+      "Yining Hong",
+      "Leonidas Guibas"
+    ],
+    "published": "2026-11-27T18:59:52Z",
+    "categories": [
+      "cs.AI",
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:b6a02f9b04609d50672e",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2611.37955v1"
+      }
+    ],
+    "score": 2.6,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unknowns.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/grounded-in-imagination-belief-guided-embodied-task-planning-in-uncertain-d-b6a02f9b.md"
+  },
+  {
+    "kind": "paper",
+    "source": "OpenAlex",
+    "title": "Training machine learning agent behaviors in Unity: proximal policy optimization vs. soft actor-critic algorithms",
+    "abstract": "The gaming evolution is strictly associated with machine learning development, such as Reinforcement Learning. Thus, there is an ongoing need to study and apply machine learning algorithms to games to achieve human-like agent behavior. Among various algorithms, Proximal Policy Optimization (PPO) and Soft Actor-Critic (SAC) are among the state-of-the-art reinforcement learning methods. They have been widely adopted due to their optimal balance of performance, stability, and ease of implementation. Factors such as the test environment, reward function, neural network architecture, and computational resource availability significantly influence the relative performance of both algorithms. Thus, the main aim of our study is to analyze PPO and SAC reinforcement learning methods across three Unity-created environments, utilizing parallel learning with discrete and continuous actions. Using cumulative reward as the primary metric, SAC performed slightly better in simpler scenarios up to 1.1%, whereas PPO achieved better results in more complex environments up to 7.4%. The ablation study assesses hyperparameter sensitivity. Batch size had a stronger impact on SAC performance, whereas buffer size had a stronger impact on PPO.",
+    "url": "https://doi.org/10.12913/22998624/235821",
+    "pdf_url": "https://www.astrj.com/pdf-235821-150571?filename=Training-machine-learning.pdf",
+    "doi": "https://doi.org/10.12913/22998624/235821",
+    "authors": [
+      "Krystian Czajkowski",
+      "Maria Skublewska‐Paszkowska",
+      "Paweł Powroźnik",
+      "Marcin Barszcz",
+      "Krzysztof Dziedzic",
+      "Sylwester Korga",
+      "Kinga Chwaleba"
+    ],
+    "published": "2026-11-29",
+    "categories": [],
+    "peer_reviewed": null,
+    "publication_type": "article",
+    "key": "doi:10.12913/22998624/235821",
+    "other_sources": [],
+    "score": 2.5,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "The gaming evolution is strictly associated with machine learning development, such as Reinforcement Learning. Thus, there is an ongoing need to study and apply machine learning algorithms to games to achieve human-like agent behavior.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/training-machine-learning-agent-behaviors-in-unity-proximal-policy-optimiza-10.12913.md"
+  },
+  {
+    "kind": "paper",
+    "source": "OpenAlex",
+    "title": "InterMASH: A Unified Geometric Representation for Grasp Synthesis",
+    "abstract": "Grasp synthesis aims to generate stable and physically plausible hand–object interactions, and has become a fundamental problem in both human hand modeling and robotic manipulation. However, a unified representation across human and robotic hands is still lacking, mainly due to differences in hand morphology and surface modeling. Prior methods typically rely on either contact maps or dense implicit descriptors to represent interaction, but these representations are often incomplete or computationally expensive and redundant. We propose InterMASH, a unified geometric representation that establishes cross-embodiment correspondence using sphere-fixed anchors. At each anchor, low-degree spherical harmonics compactly encode local hand geometry, object geometry, and contact, forming an explicit and interpretable token sequence. Building on this natively tokenized structure, we introduce a conditional Diffusion Transformer that operates directly in the proposed InterMASH representation space and jointly generates hand geometry and contact, improving consistency and physical plausibility. Our method achieves competitive performance with state-of-the-art methods on key physical feasibility metrics in a large-scale ShadowHand benchmark, supports joint training across multiple hands, and shows that cross-embodiment fine-tuning with human grasp data can improve robotic grasp success and diversity. Project page is available at https://inter-mash.github.io/.",
+    "url": "https://doi.org/10.1145/3829340.3842336",
+    "pdf_url": "",
+    "doi": "https://doi.org/10.1145/3829340.3842336",
+    "authors": [
+      "Xuanze Yang",
+      "Yumeng Liu",
+      "Haiyang Xin",
+      "Changhao Li",
+      "Haowei Shen",
+      "Kai Xu",
+      "Ligang Liu",
+      "Ruizhen Hu"
+    ],
+    "published": "2026-11-30",
+    "categories": [],
+    "peer_reviewed": null,
+    "publication_type": "conference-paper",
+    "key": "doi:10.1145/3829340.3842336",
+    "other_sources": [],
+    "score": 2.45,
+    "topics": [
+      "Dexterous manipulation and embodied AI",
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Grasp synthesis aims to generate stable and physically plausible hand–object interactions, and has become a fundamental problem in both human hand modeling and robotic manipulation. However, a unified representation across human and robotic hands is still lacking, mainly due to differences in hand morphology and surface modeling.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/intermash-a-unified-geometric-representation-for-grasp-synthesis-10.1145/.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
+    "abstract": "Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D trajectories of in-view pixels or lift those pixels to 3D with per-pixel depths. They track pixels, not objects, and therefore forecast only the visible part of an object's surface. We introduce the task of full-surface 3D point-track forecasting: predicting the future 3D tracks of every point on an object's surface, seen and unseen, from a short history of frames. These tracks cover the whole object, so they can be expressed in an object-centric canonical space. To leverage this, we present TrackCast, a flow-matching diffusion transformer that takes the tracks reconstructed from the context frames and forecasts every track jointly in the canonical space, which captures the object's deformation, and in world space, which captures its global motion. It can be conditioned on how much the object moves in world space and deforms in canonical space. Since no real-world dataset provides such tracks for training, we build an automatic pipeline that extracts them from in-the-wild videos, and release AiM-Track, over 7k full-surface track sequences of animals. On three animal datasets and on robotic manipulation of deformable objects, TrackCast forecasts deformation more accurately than state-of-the-art 3D forecasters trained on the same full-surface tracks.",
+    "url": "http://arxiv.org/abs/2611.37954v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37954v1",
+    "doi": "",
+    "authors": [
+      "Jacob Lin",
+      "Simon Weber",
+      "Ronald Clark"
+    ],
+    "published": "2026-11-27T18:59:48Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:57cac32411fc15311d4c",
+    "other_sources": [],
+    "score": 2.45,
+    "topics": [
+      "Dexterous manipulation and embodied AI",
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D trajectories of in-view pixels or lift those pixels to 3D with per-pixel depths.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/trackcast-forecasting-object-motion-as-full-surface-3d-point-tracks-57cac324.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "AMBI: Anytime Model-Based $π$-Improvement",
+    "abstract": "Model-based reinforcement learning (RL) enables additional computation at decision time to improve policies before executing them. Traditionally, this policy improvement is facilitated by an online planning algorithm that interacts with the model. Using the learned policy as a prior, the planning algorithm specializes it to the decision at the current state. In continuous control, this pattern has demonstrated the potential for improved sample efficiency and better performance that scales with compute. At the same time, this model that enables online planning can also generate simulated experience for updating the agent's policy or value function via model-free RL. To this end, we introduce Anytime Model-Based $π$-Improvement (AMBI), a model-based RL algorithm for continuous control that uses model-free RL for policy improvement at decision time. Specifically, AMBI treats each decision as a reinforcement learning problem rooted at the current state. At each decision, AMBI initializes a local actor and critic from policy and value function priors, updates both on imagined experience from the current state using actor-critic updates, and selects an action with the refined actor. Using actor-critic refinement in place of trajectory optimization, AMBI is competitive with TD-MPC2 on several high-dimensional continuous-control tasks. We also show that AMBI's performance increases smoothly as a function of compute spent during decision time.",
+    "url": "http://arxiv.org/abs/2611.37844v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37844v1",
+    "doi": "",
+    "authors": [
+      "Richard Gao",
+      "Shane Parr",
+      "George Konidaris"
+    ],
+    "published": "2026-11-27T18:05:17Z",
+    "categories": [
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:baa0f9be1a6a41510acc",
+    "other_sources": [],
+    "score": 2.1,
+    "topics": [
+      "Robotics and autonomy",
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Model-based reinforcement learning (RL) enables additional computation at decision time to improve policies before executing them. Traditionally, this policy improvement is facilitated by an online planning algorithm that interacts with the model.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/ambi-anytime-model-based-improvement-baa0f9be.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?",
+    "abstract": "It is easy to record the loss or weight norm at each step of neural network training. Can one such time series reveal what is changing inside the network? For a scalar quantity $x$ recorded over time, we form delay vectors from samples taken at fixed time lags. We estimate the local intrinsic dimension of their distribution with the MacKay-Ghahramani (MG) variant of the Levina-Bickel estimator, which pools log ratios of nearest-neighbor distances across the delay vectors. We call this estimate the MG of $x$. After a recurrent network learns periodic motion, MG from the activation time series of one hidden neuron is close to one, as expected for a periodic orbit. In ResNet-18, freezing the feature extractor lowers the MG of the weight norm and concentrates weight updates in fewer directions. In a text variational autoencoder, the MG of reconstruction loss on fixed sentences is lower under settings where the decoder relies less on the latent code. We also use MG to select among candidate encoders trained on unlabeled MNIST digits with SimCLR, SimSiam, BYOL, and VICReg. For each frozen encoder, we fit a logistic regression classifier to predict digit labels from its features. In initial experiments, the MG of the gradient norm late in training correlated positively with classifier accuracy across encoders. When we selected the encoder with the highest MG of the gradient norm in each held-out run, its test accuracy averaged only 0.41 percentage points below the maximum for that set of encoders.",
+    "url": "http://arxiv.org/abs/2611.37938v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37938v1",
+    "doi": "",
+    "authors": [
+      "Nickolay Karlov",
+      "Alexey Kravatskiy"
+    ],
+    "published": "2026-11-27T18:57:53Z",
+    "categories": [
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:71abdd28be6d635fd26b",
+    "other_sources": [],
+    "score": 2.0,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "It is easy to record the loss or weight norm at each step of neural network training. Can one such time series reveal what is changing inside the network?",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/what-can-a-time-series-of-loss-weight-norm-or-neuron-activation-reveal-abou-71abdd28.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures",
+    "abstract": "Extreme low-bit post-training quantization is key to serving large-scale mixture-of-experts (MoE) language models, yet reasoning models quantized to around two bits often collapse on long-horizon reasoning tasks. We show that a major source of this collapse is not a loss of knowledge but a failure to stop reasoning. When a near-2-bit reasoning model emits the end-of-thinking token (\\texttt{ }), it almost always completes its answer, and for most methods the accuracy of such responses stays close to full precision; a large share of the remaining errors (up to 47\\% for GPTQ) come from reasoning traces that never close. We trace this termination decision to a small subset of routed experts (approximately 2\\% of all routed experts) that are consistently selected at the end-of-thinking position but are largely overlooked by standard sensitivity metrics. Building on this finding, we propose RTAQ (Reasoning-Termination-Aware Quantization), a weight-only quantization pipeline with three stages: (1) constructing a bank of activation-weighted, DP-optimal scalar codebooks for every expert and bit-width; (2) performing termination-aware bit allocation, which fixes termination experts at higher precision within the bit budget and assigns the remaining bits through knapsack optimization; and (3) applying grid-preserving recalibration, which reassigns codes using GPTQ-style error compensation and rescales expert outputs in under one second per expert. At an average bit-width of 2.0 for routed experts, RTAQ preserves over 94\\textasciitilde 98\\% of the full-precision performance on long-reasoning benchmarks such as AIME. On a single GPU, \\ouralg{} also shrinks routed-expert memory by 6.3$\\times$ and roughly doubles decoding throughput over BF16.",
+    "url": "http://arxiv.org/abs/2611.37751v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37751v1",
+    "doi": "",
+    "authors": [
+      "Minjae Choi",
+      "Seung-gyeom Kim",
+      "Sukmin Yun",
+      "Insu Han"
+    ],
+    "published": "2026-11-27T16:55:49Z",
+    "categories": [
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:53d618625cd390a2f8e7",
+    "other_sources": [],
+    "score": 2.0,
+    "topics": [
+      "NLP and language models"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Extreme low-bit post-training quantization is key to serving large-scale mixture-of-experts (MoE) language models, yet reasoning models quantized to around two bits often collapse on long-horizon reasoning tasks. We show that a major source of this collapse is not a loss of knowledge but a failure to stop reasoning.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/rtaq-reasoning-termination-aware-quantization-for-mixture-of-experts-archit-53d61862.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Argus: From Rasterized-Camera Self-Play to Real-Camera Driving",
+    "abstract": "Self-play reinforcement learning (RL) in simulation lets driving scale with compute rather than with logged human data, but learning from scratch takes billions of steps, so observations must be cheap to render. Rasterized camera views show what driving mostly depends on, the road, lanes, road users, and traffic lights, at a fraction of the cost of realistic images, and through a pretrained image encoder such as DINOv3, a real camera image resembles its raster. We present Argus, a camera policy that inherits all of its driving skills from Argus-Raster, a raster policy trained by self-play, interleaved toward the end of its training with single-agent PPO in logged scenes. Only its pretrained image encoder is aligned: it learns to match Argus-Raster's features on a raster twin of the scene, drawn from the perception labels that driving datasets provide. Its driving comes from 5M hours of RL in simulation, so Argus needs little camera data. Aligned on only 2.2 hours of reconstructed camera views of driving scenes, it already beats the best camera planner on AlpaSim PAI, a model trained on 1,800 hours of driving. Aligned on 25 hours of such views, Argus outperforms in closed loop on AlpaSim and HUGSIM every camera policy we compare with, learned by imitation or transferred from self-play, by 5.8 points on PAI and 4.9 on nuPlan, and Argus+, with a larger image backbone, is ahead of every planner it is compared with on AlpaSim, HUGSIM, NavSafe-$\\infty$, and Odyssey, with 87.3 on PAI. Project page: https://valeoai.github.io/Argus",
+    "url": "http://arxiv.org/abs/2611.37876v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37876v1",
+    "doi": "",
+    "authors": [
+      "Yuan Yin",
+      "Elias Ramzi",
+      "Tuan-Hung Vu",
+      "Marc Lafon",
+      "Yihong Xu",
+      "Éloi Zablocki",
+      "Alexandre Boulch",
+      "Andrei Bursuc",
+      "Matthieu Cord"
+    ],
+    "published": "2026-11-27T18:28:46Z",
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:512ab47fc1363393e4cc",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2611.37876v1"
+      },
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2611.37876v1"
+      }
+    ],
+    "score": 1.9,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Self-play reinforcement learning (RL) in simulation lets driving scale with compute rather than with logged human data, but learning from scratch takes billions of steps, so observations must be cheap to render. Rasterized camera views show what driving mostly depends on, the road, lanes, road users, and traffic lights, at a fraction of the cost of realistic images, and through a pretrained image encoder such as DINOv3, a real camera image resembles its raster.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/argus-from-rasterized-camera-self-play-to-real-camera-driving-512ab47f.md"
+  },
+  {
+    "kind": "paper",
+    "source": "OpenAlex",
+    "title": "Grasp in Gaussians: Fast Monocular Reconstruction of Dynamic Hand–Object Interactions",
+    "abstract": "We present Grasp in Gaussians (GraG), a fast and robust method for reconstructing dynamic 3D hand–object interactions from a single monocular video. Unlike recent approaches that optimize heavy neural representations, our method focuses on tracking the hand and the object efficiently, once initialized from pretrained large models. Our key insight is that, given strong pretrained object and hand priors, accurate and temporally stable hand–object motion can be recovered using a compact Sum-of-Gaussians (SoG) representation, revived from classical tracking literature and integrated with generative Gaussian-based initializations. We initialize object pose and geometry using a video-adapted SAM3D pipeline, then convert the resulting dense Gaussian representation into a lightweight SoG via subsampling. This compact representation enables efficient and fast tracking while preserving geometric fidelity, with the pretrained priors and simple geometric/contact losses providing accurate hand-object placement. For the hand, we adopt a complementary strategy: starting from off-the-shelf monocular hand pose initialization, we refine hand motion using simple yet effective 2D joint, silhouette, depth, and contact losses, avoiding per-frame refinement of a detailed 3D hand appearance model while maintaining stable articulation. Extensive experiments on public benchmarks demonstrate that GraG reconstructs temporally coherent hand-object interactions on long sequences 4.4 × –38.9 × faster than prior work while preserving temporally coherent hand-object motion. Project page: GraG-page.",
+    "url": "https://doi.org/10.1145/3829340.3842273",
+    "pdf_url": "",
+    "doi": "https://doi.org/10.1145/3829340.3842273",
+    "authors": [
+      "Ayce Idil Aytekin",
+      "Xu Chen",
+      "Zhengyang Shen",
+      "Thabo Beeler",
+      "Helge Rhodin",
+      "Rishabh Dabral",
+      "Christian Theobalt"
+    ],
+    "published": "2026-11-30",
+    "categories": [],
+    "peer_reviewed": null,
+    "publication_type": "conference-paper",
+    "key": "doi:10.1145/3829340.3842273",
+    "other_sources": [],
+    "score": 1.75,
+    "topics": [
+      "Dexterous manipulation and embodied AI"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "We present Grasp in Gaussians (GraG), a fast and robust method for reconstructing dynamic 3D hand–object interactions from a single monocular video. Unlike recent approaches that optimize heavy neural representations, our method focuses on tracking the hand and the object efficiently, once initialized from pretrained large models.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/grasp-in-gaussians-fast-monocular-reconstruction-of-dynamic-hand-object-int-10.1145/.md"
+  },
+  {
+    "kind": "paper",
+    "source": "OpenAlex",
+    "title": "Jev Meets World Models: Towards Grounded Decision Making for Embodied Intelligence",
+    "abstract": "Embodied intelligence requires a close connection between semantic understanding and physical prediction. World models anticipate the consequences of an action, while task execution also depends on interpreting instructions, resolving ambiguous references and judging whether an outcome satisfies a user's preferences. TypeSafe's Jev introduces a typed interface to these semantic decisions through bounded questions and probability distributions. This perspective develops an architecture that couples Jev with spatial belief modelling and action‐conditioned world models. At its centre is an evidence contract that carries action identity, observation freshness, provenance and uncertainty from predicted trajectories to semantic judgements. An execution governor combines these judgements with numerical planning and feedback control across overlapping timescales. We examine how latent, generative, tactile and world–action models contribute to this architecture, and how Jev's decision primitives support object reference, outcome assessment and recovery selection. The analysis identifies three central challenges: preserving decision‐relevant information through textual abstraction, composing uncertainty across interacting models and maintaining alignment between imagined and executed actions. We develop a corresponding agenda for data alignment, calibration, comparative evaluation and deployment, with applications in household manipulation, human‐aware mobility and contact‐rich recovery. Connecting typed semantic decisions to predictive dynamics offers a practical research direction towards robots that interpret goals in the context of their physical consequences.",
+    "url": "https://doi.org/10.1111/exsy.70500",
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/exsy.70500",
+    "doi": "https://doi.org/10.1111/exsy.70500",
+    "authors": [
+      "Yuhuan Lu",
+      "Lijian Zhuang",
+      "Wei Ke",
+      "Yapeng Wang",
+      "Jiangbin Zheng",
+      "Zeling Xu",
+      "Yuntao Zou",
+      "Jinfeng Xu",
+      "Jian Chen",
+      "Ning Chen",
+      "Dian Shen",
+      "Han Liu"
+    ],
+    "published": "2026-11-29",
+    "categories": [],
+    "peer_reviewed": null,
+    "publication_type": "article",
+    "key": "doi:10.1111/exsy.70500",
+    "other_sources": [],
+    "score": 1.75,
+    "topics": [
+      "Dexterous manipulation and embodied AI"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Embodied intelligence requires a close connection between semantic understanding and physical prediction. World models anticipate the consequences of an action, while task execution also depends on interpreting instructions, resolving ambiguous references and judging whether an outcome satisfies a user's preferences.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/jev-meets-world-models-towards-grounded-decision-making-for-embodied-intell-10.1111/.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+    "abstract": "Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating redundant alerts and still burdening clinicians with repeated review. We developed ICUGuardian, a longitudinal clinical agentic assistant powered by large-language models. It is a multi-agent system with chronological clinical memory that coordinates ICU-specific tools and draws on clinical guidelines to support proactive monitoring and free-text interaction with clinicians. In time-gated replay evaluation with 317.5 patient-days (7,742 hourly decision points) from MIMIC-IV, eICU-CRD and NWICU, ICUGuardian achieved the highest F1 for intervention anticipation and deterioration detection among rule-based, machine-learning and five single-agent LLM baselines. Compared with the GPT-5.5 single-agent baseline with basic memory support, Qwen3.5-based ICUGuardian increased intervention recall from 54.1% to 78.7% with 43.9% fewer alerts and reduced question-answering hard failures from 16.9% to 7.6%, alongside consistent improvements over the same-backbone Qwen3.5 baseline. In source-blinded manual review, ICU physicians judged 82.6% of alert times appropriate, typically hours before treatment, and in interactive use rated 93.7% of answers usable and 97.6% free of safety concerns. These results support language-model agents with persistent memory as clinician-supervised assistants for ICU monitoring.",
+    "url": "http://arxiv.org/abs/2611.37906v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37906v1",
+    "doi": "",
+    "authors": [
+      "Qian Yang",
+      "Pengcheng Qiu",
+      "Qiaoyu Zheng",
+      "Kai Wang",
+      "Shanhua Tang",
+      "Yue Qiu",
+      "Weidi Xie",
+      "Ya Zhang",
+      "Chaoyi Wu"
+    ],
+    "published": "2026-11-27T18:48:28Z",
+    "categories": [
+      "cs.AI"
+    ],
+    "peer_reviewed": false,
+    "key": "title:ebc0a97da3d685f7b242",
+    "other_sources": [],
+    "score": 1.75,
+    "topics": [
+      "Swarm and multi-agent robotics"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating redundant alerts and still burdening clinicians with repeated review. We developed ICUGuardian, a longitudinal clinical agentic assistant powered by large-language models.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/a-proactive-longitudinal-clinical-agent-for-icu-monitoring-ebc0a97d.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+    "abstract": "Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) with trajectory-level rewards. However, even successful trajectories can contain redundant actions, regressions, or inadequate verification. Outcome-level supervision provides limited feedback on which intermediate steps to reinforce and which to correct. In this paper, we propose Bowerbird, a framework that combines step-level evaluation, feedback-guided strategy evolution, and strategy internalization. Specifically, step-level evaluation provides dense progress feedback by rewarding newly passed functional and visual checks, penalizing regressions, and accounting for turn and token costs. Using this feedback, strategy evolution develops a self-evolving behavioral playbook without updating model parameters, retaining only revisions that improve validation performance. Strategy internalization supplies the evolved playbook as privileged input during SFT, followed by RL with dense step rewards and no playbook. At inference, the agent requires no additional strategy guidance. Across challenging visual coding tasks, Bowerbird improves the overall score over outcome-based training by 18.8%, while reducing token usage and interaction turns by 31.8% and 32.2%, respectively. It also achieves state-of-the-art results among models below 500B parameters and even matches closed-source models.",
+    "url": "http://arxiv.org/abs/2611.37943v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37943v1",
+    "doi": "",
+    "authors": [
+      "Hai-Long Sun",
+      "Chenglei Wang",
+      "Jingdong Chen",
+      "Han Peng"
+    ],
+    "published": "2026-11-27T18:58:37Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:c96de2ed42dffbb7b633",
+    "other_sources": [],
+    "score": 1.4,
+    "topics": [
+      "AI and machine learning",
+      "NLP and language models"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) with trajectory-level rewards.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/bowerbird-evolving-and-internalizing-behavioral-strategies-for-long-horizon-c96de2ed.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision",
+    "abstract": "Training visual game agents that map multimodal observations directly to native keyboard-and-mouse actions is challenging: offline imitation suffers from costly data collection, diluted action supervision, and poor generalization to unseen states, whereas online reinforcement learning struggles with sparse terminal rewards over long horizons. We propose Apprentice, a three-stage framework that trains a unified visual game agent across diverse games, leveraging lightweight programmatic experts that read internal game states during training as both offline demonstrators and online step-level judges. First, programmatic experts synthesize verified gameplay trajectories at high success rates, which are annotated offline with step-level rationales and goals. Second, Action-Focused Supervised Fine-Tuning cold-starts the agent while counteracting supervision dilution from verbose rationales and repetitive waiting steps without extra inference latency. Third, Expert-Guided On-Policy Learning updates the agent over truncated rollouts via criticality-adaptive on-policy imitation and expert-rewarded policy optimization, providing dense step-level supervision to generalize to unseen states. Across 45 tasks from nine games, our trained agent outperforms the strongest VLM baseline by 39.7% in success rate, 38.6% in progress rate, and 40.0% in task coverage.",
+    "url": "http://arxiv.org/abs/2611.37849v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37849v1",
+    "doi": "",
+    "authors": [
+      "Zhuotong Zhou",
+      "Qian Zeng",
+      "Zijun Liu",
+      "Wentao Liu",
+      "Biao Yuan",
+      "Siyu Song",
+      "Jingying Zhou",
+      "Youjia Li",
+      "Xiaokun Wang",
+      "Min Ji",
+      "Ji Wan"
+    ],
+    "published": "2026-11-27T18:10:08Z",
+    "categories": [
+      "cs.AI"
+    ],
+    "peer_reviewed": false,
+    "key": "title:fe30a01127b6aa820950",
+    "other_sources": [],
+    "score": 1.4,
+    "topics": [
+      "AI and machine learning",
+      "NLP and language models"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Training visual game agents that map multimodal observations directly to native keyboard-and-mouse actions is challenging: offline imitation suffers from costly data collection, diluted action supervision, and poor generalization to unseen states, whereas online reinforcement learning struggles with sparse terminal rewards over long horizons. We propose Apprentice, a three-stage framework that trains a unified visual game agent across diverse games, leveraging lightweight pro",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/adept-expert-guided-policy-learning-for-visual-game-agents-via-action-focus-fe30a011.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors",
+    "abstract": "Prior work generates emissive materials for untextured meshes, whereas artists often need to add emission to assets whose materials are already authored. We introduce non-emissive textured 3D asset emissification, a task that adds controllable emission to an existing asset while preserving its geometry and all non-emissive PBR textures. Given text, a sketch, or both, an image editing model produces a reference-aligned emission control image that specifies the intended emitting regions and colors. Our core model, Emissify3D, adapts a pretrained image-to-video diffusion model to generate multi-view consistent emission maps jointly guided by this control image, reference image, and target-view normal maps. A vision-language model then judges the rendered brightness against the user's intent and drives iterative adjustment of a single emission strength while the texture stays fixed. We train Emissify3D on data constructed from Objaverse-Emission with automatic text annotation and overexposure filtering. On 200 held-out objects, Emissify3D outperforms a general-purpose image editor and an emission generation baseline, and ablations confirm the contribution of each architectural adaptation.",
+    "url": "http://arxiv.org/abs/2611.37798v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37798v1",
+    "doi": "",
+    "authors": [
+      "Zhiyuan Zhang",
+      "Linjun Li",
+      "Zijian Zhou",
+      "Haobo Yuan",
+      "Tiancheng Shen",
+      "Long Chen",
+      "Yichen Gong",
+      "Ming-Hsuan Yang"
+    ],
+    "published": "2026-11-27T17:32:55Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:8c22ce2190ba13ba34c3",
+    "other_sources": [],
+    "score": 1.4,
+    "topics": [
+      "AI and machine learning",
+      "NLP and language models"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Prior work generates emissive materials for untextured meshes, whereas artists often need to add emission to assets whose materials are already authored. We introduce non-emissive textured 3D asset emissification, a task that adds controllable emission to an existing asset while preserving its geometry and all non-emissive PBR textures.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/let-it-glow-controllable-emissification-of-non-emissive-textured-3d-assets-8c22ce21.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Staged Contrastive Pretraining of Heterogeneous Pathology Cohorts: Aligning H&E with IHC, Transcriptomics, and Proteomics",
+    "abstract": "Accurate HER2 assessment guides breast cancer therapy, yet most deep learning approaches rely on a single stain or modality and a single cohort. The motivation of the study is driven by the need to understand the implications of both transcriptomics and proteomics data in informing multimodal contrastive learning of heterogeneous pathology. In addition, we seek to know if staged pairing of multimodal data can improve HER2 scoring since HER2-low matters clinically and H&E-only scoring is hard. We aim to leverage this multimodal contrastive learning to improve tumor classification, HER2 scoring, and typing of expressed protein. We present a multimodal self-supervised pretraining framework that learns a shared representation from paired H&E and IHC images, transcriptomics, and proteomics. Because no public dataset provides all four modalities for the same patients, we pretrain on three complementary sources: ACROBAT (H&E-IHC), TCGA-BRCA (H&E-RNA), and CPTAC-BRCA (H&E-protein), in a staged learning approach through warm starts with incremental modality pairing. A presence-masked loss handles modalities that are missing from each sample, so partially paired data can be used without imputation. Our contribution is the combination of cross-source, missing-modality-aware multimodal pretraining with pathology-specific downstream tasks, not a new contrastive objective.",
+    "url": "http://arxiv.org/abs/2611.37768v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37768v1",
+    "doi": "",
+    "authors": [
+      "Olaide N. Oyelade",
+      "Hui Wang"
+    ],
+    "published": "2026-11-27T17:10:23Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "peer_reviewed": false,
+    "key": "title:94a1f648ab17bd0696d0",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2611.37768v1"
+      }
+    ],
+    "score": 1.4,
+    "topics": [
+      "AI and machine learning",
+      "NLP and language models"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Accurate HER2 assessment guides breast cancer therapy, yet most deep learning approaches rely on a single stain or modality and a single cohort. The motivation of the study is driven by the need to understand the implications of both transcriptomics and proteomics data in informing multimodal contrastive learning of heterogeneous pathology.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/staged-contrastive-pretraining-of-heterogeneous-pathology-cohorts-aligning-94a1f648.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Let Expert Confidence Guide LoRA Merging: Margin-Aware Spectral Adaptation",
+    "abstract": "Model merging combines LoRA experts specialized in different tasks into a single model without retraining, at the cost of interference between them. Recent methods reduce this interference by flattening the spectrum of each LoRA's weights, which can also weaken what each expert has learned. We show that flattening should adapt to the confidence of the experts. Less confident experts merge best when fully flattened, while more confident experts benefit from keeping more of their spectrum. We introduce MASAR, which measures this confidence with the margin, defined as the difference between an expert's top two class scores. Our method needs only one unlabeled example per task to compute this margin and set the amount of flattening. Since one example covers few input directions, we complement it with those encoded in the LoRA weights. This yields a closed-form merge that needs no labels, no training and no hyperparameter search. MASAR thus adapts to experts trained with different levels of confidence, where uniform flattening does not. On CLIP ViT-B/32, MASAR outperforms the best label-free baseline by more than 7 accuracy points. It even surpasses merges tuned on labeled data and gives the best label-free average on both ViT-L/14 and language tasks with Llama-3-8B. Our code is available at https://github.com/Harvard-AI-and-Robotics-Lab/masar-merging",
+    "url": "http://arxiv.org/abs/2611.37767v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37767v1",
+    "doi": "",
+    "authors": [
+      "Alexandre Molohio",
+      "Gabriel Azpitarte",
+      "Zakaria El Ouahidi",
+      "Weiyue Li",
+      "Yan Luo",
+      "Mengyu Wang"
+    ],
+    "published": "2026-11-27T17:09:44Z",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:e6a77a1b52bb21611104",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2611.37767v1"
+      }
+    ],
+    "score": 1.4,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Model merging combines LoRA experts specialized in different tasks into a single model without retraining, at the cost of interference between them. Recent methods reduce this interference by flattening the spectrum of each LoRA's weights, which can also weaken what each expert has learned.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/let-expert-confidence-guide-lora-merging-margin-aware-spectral-adaptation-e6a77a1b.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "DPMPC: Learning Diffusion Priors for Model Predictive Control",
+    "abstract": "Model predictive control (MPC) has achieved notable success in continuous control. MPC often uses a policy prior to propose candidate trajectories and to learn the value function. When the prior differs from the executed planner, this actor divergence biases the value estimates of candidate trajectories. The commonly used Gaussian prior cannot represent the non-Gaussian action distributions induced by stochastic planning, leaving a residual divergence. To address this, we propose DPMPC (Diffusion Priors for Model Predictive Control), which trains an expressive diffusion prior to match the planner's action distribution. Generalized lazy reanalyze estimates this distribution from multiple recent MPC realizations stored per replay state, without rerunning MPC at every policy update. An advantage-weighted score-matching objective then fits the prior to this estimate while emphasizing high-value actions. DPMPC achieves state-of-the-art asymptotic performance and sample efficiency across 14 continuous-control tasks from DMControl, MyoSuite, and HumanoidBench. Further analysis shows that DPMPC yields more accurate value estimates than Gaussian-prior baselines. Code is available at https://github.com/yeminghui/dpmpc.",
+    "url": "http://arxiv.org/abs/2611.37845v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37845v1",
+    "doi": "",
+    "authors": [
+      "Minghui Ye",
+      "Ahmed H. Elsheikh"
+    ],
+    "published": "2026-11-27T18:07:01Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:1a118812c651533ce4b1",
+    "other_sources": [],
+    "score": 1.2,
+    "topics": [],
+    "first_seen": "2026-11-30",
+    "summary": "Model predictive control (MPC) has achieved notable success in continuous control. MPC often uses a policy prior to propose candidate trajectories and to learn the value function.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/dpmpc-learning-diffusion-priors-for-model-predictive-control-1a118812.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Propeller Damage Detection: Adapting Models to Diverse UAV Sizes",
+    "abstract": "This study introduces a methodology to train a model for detecting propeller damage in unmanned aerial vehicles (UAVs), and demonstrates how this model can be modified for use in various UAV sizes through a novel domain adaptation method anchored in the vehicles' physics. The damage detection model is trained by simulating propeller failure, specifically by chipping away the tip of a propeller. A key feature is that the detection model uses only inertial sensors that are standard in commercial UAVs, making it broadly applicable without the need for additional hardware.",
+    "url": "http://arxiv.org/abs/2611.37770v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37770v1",
+    "doi": "",
+    "authors": [
+      "Gabriel Torre",
+      "Claudio Pose",
+      "Juan Giribet"
+    ],
+    "published": "2026-11-27T17:10:46Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:0bbec333e6726c555b13",
+    "other_sources": [],
+    "score": 1.2,
+    "topics": [],
+    "first_seen": "2026-11-30",
+    "summary": "This study introduces a methodology to train a model for detecting propeller damage in unmanned aerial vehicles (UAVs), and demonstrates how this model can be modified for use in various UAV sizes through a novel domain adaptation method anchored in the vehicles' physics. The damage detection model is trained by simulating propeller failure, specifically by chipping away the tip of a propeller.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/propeller-damage-detection-adapting-models-to-diverse-uav-sizes-0bbec333.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Exploration of Infinite Triangular and Hexagonal Grids by Synchronous Robots without Chirality",
+    "abstract": "We study exploration of infinite triangular and hexagonal grids by a swarm of anonymous robots equipped with a light that can take one of finitely many colors. The robots operate synchronously and execute a shared movement protocol in which every move depends only on a local view of bounded visibility range, including the colors of nearby robots; the robots have neither a compass nor a sense of chirality. For triangular grids, we present three new algorithms, each optimal in one of the three respective resources: the number of colors, the visibility range, and the number of robots. One of them strictly improves the only previously known exploration algorithm for triangular grids both in visibility range and in the number of colors, while still using the optimal number of five robots. All three algorithms are deterministic and never require the robots to change their color. For hexagonal grids, we provide the first exploration algorithms, again achieving optimality in the number of colors, the visibility range, and the number of robots, respectively.",
+    "url": "http://arxiv.org/abs/2611.37760v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37760v1",
+    "doi": "",
+    "authors": [
+      "Daniel Babický",
+      "Michal Opler"
+    ],
+    "published": "2026-11-27T17:01:42Z",
+    "categories": [
+      "cs.DC",
+      "cs.MA",
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:fe2212eb8c21358f7bbd",
+    "other_sources": [],
+    "score": 1.2,
+    "topics": [],
+    "first_seen": "2026-11-30",
+    "summary": "We study exploration of infinite triangular and hexagonal grids by a swarm of anonymous robots equipped with a light that can take one of finitely many colors. The robots operate synchronously and execute a shared movement protocol in which every move depends only on a local view of bounded visibility range, including the colors of nearby robots; the robots have neither a compass nor a sense of chirality.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/exploration-of-infinite-triangular-and-hexagonal-grids-by-synchronous-robot-fe2212eb.md"
+  },
+  {
+    "kind": "paper",
+    "source": "OpenAlex",
+    "title": "REST3D: Reconstructing Physically Stable 3D Scenes from a Single Image",
+    "abstract": "Reconstructing physically stable 3D scenes from a single RGB image enables casual images to be converted into simulation-ready digital assets for applications such as immersive interaction and content creation. However, existing single-image reconstruction methods fall short in capturing the physical structure of a scene. As a result, they often produce geometrically plausible but physically inconsistent results, including object floating and penetration, which lead to unstable behavior in physics simulations. Image-conditioned scene generation methods improve physical plausibility but often rely on strong scene priors, yielding plausible yet inaccurate object arrangements that fail to match the input image. We propose REST3D, a single-image reconstruction framework that can REconstruct physically STable 3D scenes by integrating physical scene understanding with physics-constrained refinement. We first introduce an agentic physical scene understanding technique that constructs a scene-tree representation capturing object physical states and inter-object relationships from a gravity-support perspective, providing a structural prior for reconstruction. Leveraging this structure, we initialize the scene using image-to-3D models, followed by scene-tree-guided alignment and physics-constrained optimization to resolve physical violations while preserving visual consistency with the input image. Experiments show that our method significantly reduces physical errors and improves simulation stability on both synthetic and real-world datasets while maintaining strong reconstruction quality. We further demonstrate the reconstructed scenes in VR-based human-object interaction, showing their potential for immersive applications.",
+    "url": "https://doi.org/10.1145/3829340.3842240",
+    "pdf_url": "",
+    "doi": "https://doi.org/10.1145/3829340.3842240",
+    "authors": [
+      "Xiaoxuan Ma",
+      "Jiashun Wang",
+      "Nicolas Ugrinovic",
+      "Yehonathan Litman",
+      "Kris Kitani"
+    ],
+    "published": "2026-11-30",
+    "categories": [],
+    "peer_reviewed": null,
+    "publication_type": "conference-paper",
+    "key": "doi:10.1145/3829340.3842240",
+    "other_sources": [],
+    "score": 1.05,
+    "topics": [
+      "Computer vision and 3D perception"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Reconstructing physically stable 3D scenes from a single RGB image enables casual images to be converted into simulation-ready digital assets for applications such as immersive interaction and content creation. However, existing single-image reconstruction methods fall short in capturing the physical structure of a scene.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/rest3d-reconstructing-physically-stable-3d-scenes-from-a-single-image-10.1145/.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents",
+    "abstract": "Quantitative echocardiography requires synthesizing multiple cine views, executing guideline equations, and deferring when an exam cannot support a query. Multimodal large language models answer coarse visual questions, but end-to-end measurement regression and formula chaining remain unreliable. Tool-augmented agents delegate measurement to specialist cardiac encoders, yet frozen encoders drift and conflict unnoticed, clinical experience is rarely reusable across planners, and stochastic LLM critics miss deterministic execution errors. We present EchoMERIT (Memory-Enhanced Reasoning with Integrated Tool Verification), a closed-loop echocardiography agent framework with three components. An asymmetric deterministic verification harness audits tool outputs, physiological consistency, formulas, units, and evidence citations through bounded self-correction, refuses out-of-scope queries, and supplies process signals for policy learning, all without an auxiliary verifier LLM. Embedded in the harness, attribution-conditioned visual error calibration (Attr-Corr) pairs frozen-encoder gradient attribution maps with raw predictions to correct residual errors without retraining foundation models. A read-only clinical experience memory distills calibration priors and workflow playbooks offline. On a four-scope benchmark we construct from MIMIC-IV-Echo and EchoNet, these modules improve local and frontier planners without weight updates; with verification-guided training, an 8B planner rises from 56.6% to 70.3% concept-grounded Study accuracy, matching frontier configurations, while invalid tool calls drop from 0.56 to 0.01 per query. On EchoNet-Dynamic, Attr-Corr outperforms scalar and shuffled-attribution controls and reduces ejection-fraction error 5.2 times more than LoRA-tuned VLMs. EchoMERIT further generalizes to held-out tasks while reliably refusing unsupported queries.",
+    "url": "http://arxiv.org/abs/2611.37877v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.37877v1",
+    "doi": "",
+    "authors": [
+      "Xinyue Liang",
+      "Yue Zhou",
+      "Dianye Huang",
+      "Zhongliang Jiang"
+    ],
+    "published": "2026-11-27T18:31:14Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:cc26656b69cae5c22962",
+    "other_sources": [],
+    "score": 0.95,
+    "topics": [
+      "NLP and language models"
+    ],
+    "first_seen": "2026-11-30",
+    "summary": "Quantitative echocardiography requires synthesizing multiple cine views, executing guideline equations, and deferring when an exam cannot support a query. Multimodal large language models answer coarse visual questions, but end-to-end measurement regression and formula chaining remain unreliable.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/echomerit-unifying-clinical-experience-tool-correction-and-deterministic-ve-cc26656b.md"
   }
 ]
