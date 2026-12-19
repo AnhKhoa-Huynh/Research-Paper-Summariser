@@ -77009,5 +77009,1904 @@
     "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
     "summary_mode": "source_excerpt",
     "note_path": "storage/notes/news/google-releases-gemini-decision-2-a-multimodal-model-scoring-79-on-aa-markt-676cabcf.md"
+  },
+  {
+    "kind": "paper",
+    "source": "OpenAlex",
+    "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
+    "abstract": "Recent work has shown that robot-use agents (RUA) can develop policies for gripper-based manipulation through online exploration and recursive self-improvement (RSI). Yet it remains unclear how far RUA can reach in dexterous manipulation across embodiments. A central challenge is that coordinating multiple fingers for stable manipulation requires physical knowledge of each dexterous hand, which varies across embodiments, and inference of contact states that vision alone cannot reliably reveal. To bridge this gap, we present GrimoDex, a physically grounded RUA framework for cross-embodiment dexterous manipulation that follows the code-as-policy (CaP) paradigm. Our key idea is to guide exploration across embodiments with physical knowledge while leveraging tactile feedback to refine policies. GrimoDex combines this knowledge with object-agnostic gestures and robot-agnostic primitives to discover object-centric grasps and accumulate reusable skills across tasks. At test time, the resulting policies run as standalone programs without demonstrations or language model calls. Across all 26 contact-rich bimanual tasks and 12 arm--hand configurations in Bench2Dex, GrimoDex achieves the state-of-the-art success rate of 80.3%, outperforming all the existing vision-language-action models, world action models, and RUA on the leaderboard. Our primary aim, however, is to understand what determines this performance. By tracing policy revisions across trials and conducting targeted ablations, we derive four insights into what enables and limits RUA in dexterous manipulation. At this early stage of RUA research, we hope our findings guide efforts to scale dexterous manipulation for agentic robots with fewer human demonstrations and that our programs can in turn generate demonstrations for cross-embodiment policy learning.",
+    "url": "https://doi.org/10.48550/arxiv.2612.28344",
+    "pdf_url": "",
+    "doi": "https://doi.org/10.48550/arxiv.2612.28344",
+    "authors": [
+      "Wenhui Huang",
+      "Tianyu Li",
+      "Yuman Gao",
+      "Daoyuan Zhu",
+      "Jianfei Yang"
+    ],
+    "published": "2026-12-17",
+    "categories": [],
+    "peer_reviewed": null,
+    "publication_type": "preprint",
+    "key": "doi:10.48550/arxiv.2612.28344",
+    "other_sources": [],
+    "score": 12.3,
+    "topics": [
+      "Human–robot interaction",
+      "Dexterous manipulation and embodied AI",
+      "Robotics and autonomy",
+      "NLP and language models"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "The authors introduce GrimoDex, a physically grounded robot-use agent framework designed to address cross-embodiment dexterous manipulation challenges using a code-as-policy paradigm. By incorporating physical knowledge and tactile feedback into exploration, the system achieves an 80.3% success rate across multiple tasks and configurations while deriving insights into agent capabilities.",
+    "method": "Combining physical knowledge with tactile feedback, object-agnostic gestures, and robot-agnostic primitives within a code-as-policy framework to guide exploration, discover grasps, and accumulate reusable skills without demonstrations or language model calls at test time.",
+    "key_finding": "Grimodex achieves a state-of-the-art success rate of 80.3% across 26 contact-rich bimanual tasks and 12 arm-hand configurations in Bench2Dex, outperforming existing vision-language-action models, world action models, and other robot-use agents.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It aims to understand the determinants of robot-use agent performance in dexterous manipulation and offers findings to help scale agentic robot manipulation with fewer human demonstrations.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/grimodex-how-far-can-robot-use-agents-reach-in-cross-embodiment-dexterous-m-10.48550.md"
+  },
+  {
+    "kind": "news",
+    "source": "The Robot Report",
+    "feed": "HRI and Robot Research",
+    "title": "Yusen Logistics and Destro AI partner for human-robot collaboration in transload operations - The Robot Report",
+    "abstract": "Yusen Logistics and Destro AI partner for human-robot collaboration in transload operations The Robot Report",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNVFZRWs1bVlLZ1dSLVh3c2htTURzcGM2a3M2MnV5a0pYSFZvdWhpSzdkbTR4Z3R5dWJUYWJsUWpCanhQTWNiMnZBMTNYcUd1ZHc2SkZGaExVQXM4a3lrd0UyM1RiTHpreDZXNXdzMG5SMmlBalp1MjJoZDJja1BiaDNFWkVDeUVwY0dYSE0wSFZMMUt3U0k4UE8zZUZVSjUxZklQUVVKbkwxVzBVcVQ4d1B3?oc=5",
+    "authors": [],
+    "published": "Thu, 17 Dec 2026 11:10:41 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:f6e7271a112b816f5d1c",
+    "other_sources": [],
+    "score": 10.0,
+    "topics": [
+      "Human–robot interaction",
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Yusen Logistics and Destro AI have established a partnership focused on human-robot collaboration within transload operations. The Robot Report published this announcement regarding the collaboration between the two entities.",
+    "method": "Not specified in source",
+    "key_finding": "Yusen Logistics and Destro AI are partnering for human-robot collaboration in transload operations according to The Robot Report.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "Not specified in source",
+    "summary_mode": "gemini_from_rss",
+    "note_path": "storage/notes/news/yusen-logistics-and-destro-ai-partner-for-human-robot-collaboration-in-tran-f6e7271a.md"
+  },
+  {
+    "kind": "news",
+    "source": "The Robot Report",
+    "feed": "The Robot Report",
+    "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
+    "abstract": "Intel's Nagesh Puppala gives us an update on how Intel is supporting the robotics development community. The post Intel’s VP of robotics on how physical AI can move from demos to deployments appeared first on The Robot Report .",
+    "url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala",
+    "authors": [],
+    "published": "Thu, 17 Dec 2026 16:27:38 +0000",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:da1d291f686196b5acf5",
+    "other_sources": [],
+    "score": 5.05,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Intel's Nagesh Puppala gives us an update on how Intel is supporting the robotics development community. The post Intel’s VP of robotics on how physical AI can move from demos to deployments appeared first on The Robot Report .",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/intel-s-vp-of-robotics-on-how-physical-ai-can-move-from-demos-to-deployment-da1d291f.md"
+  },
+  {
+    "kind": "news",
+    "source": "The Robot Report",
+    "feed": "The Robot Report",
+    "title": "How to win your first customers in robotics",
+    "abstract": "Chef Robotics explains how startups can win their first customers, validate product-market fit, reduce risks, and avoid pilot purgatory. The post How to win your first customers in robotics appeared first on The Robot Report .",
+    "url": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics",
+    "authors": [],
+    "published": "Thu, 17 Dec 2026 15:55:53 +0000",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:73cab30fc66e693f25f3",
+    "other_sources": [],
+    "score": 5.05,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Chef Robotics explains how startups can win their first customers, validate product-market fit, reduce risks, and avoid pilot purgatory. The post How to win your first customers in robotics appeared first on The Robot Report .",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/how-to-win-your-first-customers-in-robotics-73cab30f.md"
+  },
+  {
+    "kind": "news",
+    "source": "Springer Nature Link",
+    "feed": "HRI and Robot Research",
+    "title": "Closing the gap between human expertise and machine precision: human–robot collaboration in surgical robotics - Springer Nature Link",
+    "abstract": "Closing the gap between human expertise and machine precision: human–robot collaboration in surgical robotics Springer Nature Link",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aOXJNT1FDb3pBaXd0UDlKNk9NZ25JVW04TDRMVW5XZ19TbWd6YlJOenRUVXRMLWFwVmRrSW9LM2R0R21sQjhrOTlEQ1NCU28tM2ZUWHljTEwwZ05ubHhiSDZpV1dNTjJiYXlZTw?oc=5",
+    "authors": [],
+    "published": "Sat, 19 Dec 2026 02:49:27 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:9e618ab47c65c05cf04a",
+    "other_sources": [],
+    "score": 4.25,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "This news article discusses human-robot collaboration in surgical robotics. It highlights the integration of human expertise with machine precision.",
+    "method": "Not specified in source",
+    "key_finding": "Not specified in source",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It addresses the convergence of human expertise and machine precision in the field of surgical robotics.",
+    "summary_mode": "gemini_from_rss",
+    "note_path": "storage/notes/news/closing-the-gap-between-human-expertise-and-machine-precision-human-robot-c-9e618ab4.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Objectness-Guided Adaptive Patch Tokenization for Efficient 3D Object Detection and Tracking",
+    "abstract": "Fast and accurate 3D object detection and tracking are essential for autonomous driving. Recent camera-based methods benefit from large pretrained vision transformers (ViTs) and high-resolution inputs, but their computational cost introduces substantial inference latency. We propose FocusFormer3D, which improves the accuracy-latency trade-off through objectness-guided adaptive tokenization. A learned objectness heatmap guides an adaptive quadtree patching scheme, allocating fine patches to object regions and coarse patches to context and background. This allocation preserves fine spatial detail around objects while reducing the number of tokens processed by the ViT. Extensive evaluations on nuScenes and Argoverse 2 show that FocusFormer3D benefits from high-resolution inputs while maintaining low inference latency, achieving competitive performance at a fraction of the computational cost of a standard ViT. Compared to state-of-the-art token compression methods, FocusFormer3D shifts the Pareto front towards faster and more accurate models. We make the code and pretrained models available at https://focusformer3d.cs.uni-freiburg.de .",
+    "url": "http://arxiv.org/abs/2612.28607v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28607v1",
+    "doi": "",
+    "authors": [
+      "Theo Zimmermann",
+      "Markus Käppeler",
+      "Abhinav Valada"
+    ],
+    "published": "2026-12-17T13:07:33Z",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:72c7053aefedd72e0b4b",
+    "other_sources": [],
+    "score": 4.2,
+    "topics": [
+      "Computer vision and 3D perception"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "The authors propose FocusFormer3D, a method designed to improve the accuracy-latency trade-off in camera-based 3D object detection and tracking. By utilizing an objectness-guided adaptive patching scheme, the approach preserves fine spatial detail for important regions while reducing overall token count.",
+    "method": "A learned objectness heatmap guides an adaptive quadtree patching scheme that allocates fine patches to object regions and coarse patches to context and background, reducing the number of tokens processed by the vision transformer.",
+    "key_finding": "Evaluations on the nuScenes and Argoverse 2 datasets demonstrate that the method achieves competitive performance at a fraction of the computational cost of a standard vision transformer and shifts the Pareto front towards faster and more accurate models.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It addresses the high computational cost and inference latency associated with large pretrained vision transformers and high-resolution inputs in autonomous driving applications.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/objectness-guided-adaptive-patch-tokenization-for-efficient-3d-object-detec-72c7053a.md"
+  },
+  {
+    "kind": "news",
+    "source": "Ink.com",
+    "feed": "Robotics Industry News",
+    "title": "Over the Weekend, a Robot Learned to Make Coffee - Here's Why It Matters - Ink.com",
+    "abstract": "Over the Weekend, a Robot Learned to Make Coffee - Here's Why It Matters Ink.com",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ0tKNlFQekhBV2JhTDROWVJKam9hMkx5Yng0Qk9VWmtsd0xwUi1pRzhSLTdETVBLV1JHakdJRFp5Sm5QbFI4dDc0eVpuV1pNcWpkMUY2N2dVNTdXeTNzNVV1MWlXOUd2Z19PbXhuaGRBdURzNk0tR3BxR3Fyc2lsdlg2Tk9zWjgwOXF0LU1Od2sydy00Y0dBbmN3?oc=5",
+    "authors": [],
+    "published": "Thu, 17 Dec 2026 18:31:20 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:7c8ff74befdcd7b1ae96",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Ink.com reported that a robot learned how to make coffee over the course of a weekend. The publication also discussed the broader implications of this development.",
+    "method": "Not specified in source",
+    "key_finding": "A robot successfully learned to make coffee over a weekend.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "The publication explores why this robotic achievement is significant.",
+    "summary_mode": "gemini_from_rss",
+    "note_path": "storage/notes/news/over-the-weekend-a-robot-learned-to-make-coffee-here-s-why-it-matters-ink-c-7c8ff74b.md"
+  },
+  {
+    "kind": "news",
+    "source": "Georgia Today",
+    "feed": "AI World News",
+    "title": "Armenia Launches Robotics and Physical AI Center with 50 Engineers a Year in Focus - Georgia Today",
+    "abstract": "Armenia Launches Robotics and Physical AI Center with 50 Engineers a Year in Focus Georgia Today",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaWEzRGxZZDZXZ3hQNVJpM2tMYzAzdXFlRS1DSkVhOFR1V1FhSDdUZmFjaXFFelE4eC1uNmlOYzB0VjRXUmpnb2luQUZPVGpYbkdoaU10ZjhmQ3lKVWNiNEtBQjI1X2hGSTJlTUFzSGsxWTYyTUNFVmhobHA0SjBmSVZVNzF5cjlQOExmMnZydjhJeUd4UUVzN042OWVsUnJ5UzN5blpWSXNET2M?oc=5",
+    "authors": [],
+    "published": "Thu, 17 Dec 2026 18:23:10 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:7606ae1d03911afe0762",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Armenia has launched a new Robotics and Physical AI Center aimed at training fifty engineers annually. The initiative highlights the country's growing focus on advancing its engineering and technology sectors.",
+    "method": "Not specified in source",
+    "key_finding": "The establishment of the Robotics and Physical AI Center in Armenia focuses on producing 50 engineers per year.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It represents a new educational and developmental initiative for Armenia's engineering and artificial intelligence workforce.",
+    "summary_mode": "gemini_from_rss",
+    "note_path": "storage/notes/news/armenia-launches-robotics-and-physical-ai-center-with-50-engineers-a-year-i-7606ae1d.md"
+  },
+  {
+    "kind": "news",
+    "source": "www.suaralandak.co.id",
+    "feed": "HRI and Robot Research",
+    "title": "Google Expands Antigravity With Four Robotics Plugins - www.suaralandak.co.id",
+    "abstract": "Google Expands Antigravity With Four Robotics Plugins www.suaralandak.co.id",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LWjRRanBkZHJpU2pmc0lCeU8tU2tOVUtUZkktOG1ydmtFU2hEbnRVcFhxZWM5VEN5SUlkY2pYUHA1ME1VelRwUjVkQ2dkenR4bndDYkphQlc2eXJxYlNjNW42eDg2ZEdRQ0xKS2hpZ25XNDhLZklV?oc=5",
+    "authors": [],
+    "published": "Sat, 19 Dec 2026 08:34:23 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:e4b67ea6d62fbc95aa85",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Google Expands Antigravity With Four Robotics Plugins www.suaralandak.co.id",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/google-expands-antigravity-with-four-robotics-plugins-www-suaralandak-co-id-e4b67ea6.md"
+  },
+  {
+    "kind": "news",
+    "source": "NeoTeo",
+    "feed": "HRI and Robot Research",
+    "title": "Gemini Helium robotics plugins: tasks, setup and safety - NeoTeo",
+    "abstract": "Gemini Helium robotics plugins: tasks, setup and safety NeoTeo",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTFkekk4VmxlcTlObFc4Q1BIYTVSYW9yc1ZHeHZFY2szdHhaYm55UHFnRWJHelB1YnQ3d29SYVdHbTBZTk4zeTU2MjJUYjBoVUVmNlJ4NDA4ZjBaLTZ6NGI3RC1MczhCbHdfY1JaQlpCaFZtZTdaR2NycjdWWTl5VHhMOXhMMTRfaDdEUEdRZlo?oc=5",
+    "authors": [],
+    "published": "Sat, 19 Dec 2026 01:38:32 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:cfefe7a795ca00635233",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Gemini Helium robotics plugins: tasks, setup and safety NeoTeo",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/gemini-helium-robotics-plugins-tasks-setup-and-safety-neoteo-cfefe7a7.md"
+  },
+  {
+    "kind": "news",
+    "source": "Newswise",
+    "feed": "HRI and Robot Research",
+    "title": "Looking to Sheepdogs for Lessons in Controlling Autonomous Robot Swarms | Newswise - Newswise",
+    "abstract": "Looking to Sheepdogs for Lessons in Controlling Autonomous Robot Swarms | Newswise Newswise",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeEV6cUk4ZElaUnNJdmQzeG5KR3kzbmFjTm4xc1hTaXJobmh5bkljamRfYjV6VDNkREZ4M2NDSkhoOUgyeE1ZVEE2dU5SY1dsYndDeGpkSW80SGo4MndyTzVOMXdGOUpSZ1NJMk9HZVdxWHhqOUxNa2oyMDRtdDN6RG9HWFhrWGMtakdtb05WU3k3Rnh5QVRGcE96YXVPQmJIWFl0bDVwTDjSAagBQVVfeXFMUHhFenFJOGRJWlJzSXZkM3huSkd5M25hY05uMXNYU2lyaG5oeW5JY2pkX2I1elQzZERGeDNjQ0pIaDlIMnhNWVRBNnVOUmNXbGJ3Q3hqZElvNEhqODJ3ck81TjF3RjlKUmdTSTJPR2VXcVh4ajlMTWtqMjA0bXQzekRvR1hYa1hjLWpHbW9OVlN5N0Z4eUFURnBPemF1T0JiSFhZdGw1cEw4?oc=5",
+    "authors": [],
+    "published": "Fri, 18 Dec 2026 23:15:00 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:26295124ce9d39ca348e",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Looking to Sheepdogs for Lessons in Controlling Autonomous Robot Swarms | Newswise Newswise",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/looking-to-sheepdogs-for-lessons-in-controlling-autonomous-robot-swarms-new-26295124.md"
+  },
+  {
+    "kind": "news",
+    "source": "The Defiant",
+    "feed": "Open AI Models and Tools",
+    "title": "NVIDIA Unveils SuperSONIC Humanoid AI, Code Still to Come - The Defiant",
+    "abstract": "NVIDIA Unveils SuperSONIC Humanoid AI, Code Still to Come The Defiant",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTUVrUTlSQm5nMm1fN0xjVzVad2JMdzBoOGk5TVhkQTc2Yy11QUxOdzZWdnBCVl9mcFNLRV9HaWJPZDJ1OVE3Q09LTTFZYnRsaUYyU3lhSnNQUTR3WVJFV2p5aWFGelJudWxRZl9jdUpDbV9UcGNTSDJpc1ZNcnVTNmdzUG5SMHhaZEVxUHk2ZnFkNG9p?oc=5",
+    "authors": [],
+    "published": "Fri, 18 Dec 2026 20:49:49 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:cbf64e58909f47c8c59f",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "NVIDIA Unveils SuperSONIC Humanoid AI, Code Still to Come The Defiant",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/nvidia-unveils-supersonic-humanoid-ai-code-still-to-come-the-defiant-cbf64e58.md"
+  },
+  {
+    "kind": "news",
+    "source": "WION",
+    "feed": "Robotics Industry News",
+    "title": "Why robot hands are harder to build than robot brains! The bottleneck slowing humanoids - WION",
+    "abstract": "Why robot hands are harder to build than robot brains! The bottleneck slowing humanoids WION",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONnNqNkFFMGtfcjM1VVJ0YTVQb1ZFcUFTNlp6dEkxRmhrLVZiM2NyRFJzcEtMSlJQc3MxNVhHWHFpUVJpRFE4UGNqTHVSN1E0WHBsVWZZU1NaQ1c0UzF3RmRGTnBLVkdSaVRZUDQwbXVrdE5RMngzY1c1a0xxcEhSb0JiLUhtWTQzaWRUZnZfb1dwbXotaXUxcmNBQVdzSHBldlBMN1JCQkgwemx6MTA4NWNtNmxPelZfWjVhb1kxQjhoZkJkdW12enQwcUtDVWVI0gHWAUFVX3lxTFBndEphV1B6bkdnNkZ0VDU1cHZYdmpUTUtHSmh0ZG96TnBlOHh1Tlp5QmdJSjd0b1Z2clNxT0VQNlMtQnFvbk81SVVfLUt5Qmg4cEFQaUhyM0ZBZVVpT3I4ckVrN0c4TmFxR2lVQk1FNThzNUJuRkw5bkQ1YXh3SlFQRjZ6cVR3SlpKcDNGZ3A0d0ZTYm94S3pWa09Ud2hnLS10SktacEIySDBKMU5aNVRLMWVDY1pRVUgyWEZOLTR6TVV0d1k1Y0tCeGtlVjR0Ujg4a2YzcGc?oc=5",
+    "authors": [],
+    "published": "Fri, 18 Dec 2026 19:32:00 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:658bdca92073fb2d9d90",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Why robot hands are harder to build than robot brains! The bottleneck slowing humanoids WION",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/why-robot-hands-are-harder-to-build-than-robot-brains-the-bottleneck-slowin-658bdca9.md"
+  },
+  {
+    "kind": "news",
+    "source": "Google for Developers Blog",
+    "feed": "HRI and Robot Research",
+    "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity - Google for Developers Blog",
+    "abstract": "Go agentic across robotics domains with Gemini Helium and Google Antigravity Google for Developers Blog",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEZsZ0xOaFJGX280Uk5NWnJqOHc3b3NQNTJsbzZfRC13aGJza29MS293OW5zdm9Xd2lYZnJadWFaQmQ2MUV3TWxRdXkxV2hnSXVYZmdNb0I3RmxlN0pQRlBwSlJOVGQxUktQRXktWG1kS3V1NkJJVW5tbUYyUWRIWFpTWjdFVnFYSHEtd3ZteHhYMGRiTktqNkVJNHRWaHE1T3dId2NCeDkza3BLREdkeA?oc=5",
+    "authors": [],
+    "published": "Fri, 18 Dec 2026 17:03:13 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:89e455989bb4d9b331d2",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Go agentic across robotics domains with Gemini Helium and Google Antigravity Google for Developers Blog",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravit-89e45598.md"
+  },
+  {
+    "kind": "news",
+    "source": "ZDNET",
+    "feed": "Robotics Industry News",
+    "title": "Humanoid robots had a strong 2026 - ZDNET",
+    "abstract": "Humanoid robots had a strong 2026 ZDNET",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aWV9nbWlpTGZqamM4QWNTZkpHY0VOVXB0cTlGQk5kUVF3ZnJVU2Zmb1FySjB6dkxBVnFiOXNCYXRnQTROV0RIQ3EwclU5QWd3TDMzYk5XMnkwUG9RS195ZlFOYUdySWdNRHhEQnF3dw?oc=5",
+    "authors": [],
+    "published": "Fri, 18 Dec 2026 12:59:01 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:a1c6937e9a1efb635f9e",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Humanoid robots had a strong 2026 ZDNET",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/humanoid-robots-had-a-strong-2026-zdnet-a1c6937e.md"
+  },
+  {
+    "kind": "news",
+    "source": "Zacks Investment Research",
+    "feed": "Asia-Pacific Robotics and AI",
+    "title": "Will 2027 be a Year of Robotics? ETFs in Focus - Zacks Investment Research",
+    "abstract": "Will 2027 be a Year of Robotics? ETFs in Focus Zacks Investment Research",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaURaX0lmTndyOG1BVjl1ZXV1MktGTlVNR205SmpwTUhnZXBCY0pjWGJEYkFKNFYyRWNyNkhiejZVSlNGMnFXWDZPUEhIdHJLMjRnd3lSbGYtcVdjZUdPd0tkaTJaUkllNEhJaTdlS1N6dzlRZTFQUlU3cVJtdDJ1cVczOFZLQzNvVWZ3ZFNqTQ?oc=5",
+    "authors": [],
+    "published": "Fri, 18 Dec 2026 12:30:04 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:685e1d2efd8e6f523bcd",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Will 2027 be a Year of Robotics? ETFs in Focus Zacks Investment Research",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/will-2027-be-a-year-of-robotics-etfs-in-focus-zacks-investment-research-685e1d2e.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "PEAR-Go: Learning to Use Robots Efficiently",
+    "abstract": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn allowance. At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks. On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%. On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%.",
+    "url": "http://arxiv.org/abs/2612.29072v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29072v1",
+    "doi": "",
+    "authors": [
+      "Zigeng Chen",
+      "Zhenxiong Tan",
+      "Ruonan Yu",
+      "Xinchao Wang"
+    ],
+    "published": "2026-12-17T16:26:37Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:0c9c668276a8c2b380df",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy",
+      "AI and machine learning",
+      "NLP and language models"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Robot-use agents controlled by general-purpose reasoning models often face high reinforcement learning costs due to the limitations of binary success rewards. To address this, the authors introduce PEAR-Go, a post-training method designed to improve robot-use agent capabilities while lowering training and inference expenses.",
+    "method": "PEAR-Go utilizes Atomic-Task Training to divide demonstrations into verifiable tasks, a Thinking Allowance Reward to penalize excessive reasoning, and Action-aware Context Dropping to remove finished subtask information during inference.",
+    "key_finding": "PEAR-Go reduces training costs by over 80% and inference token costs by 78% on LIBERO while improving success rates, and similarly cuts inference token costs by 80% and improves success rates on the RoboLab benchmark.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It significantly lowers the high computational and token costs associated with training and deploying general-purpose reasoning models for robot control.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/pear-go-learning-to-use-robots-efficiently-0c9c6682.md"
+  },
+  {
+    "kind": "paper",
+    "source": "OpenAlex",
+    "title": "Thermal Management in Soft Robotics: From Heat Generation and Thermomechanical Energy Conversion to Performance Optimization",
+    "abstract": "Thermally driven soft robots transduce thermal energy into deformation, stiffness modulation, or internal pressure; however, their performance is often limited by slow cooling rates, non-uniform temperature fields, heat loss, thermal crosstalk, and material degradation. This review systematically examines thermal management across three interconnected stages: heat generation, thermomechanical energy conversion, and performance regulation. We first elucidate the thermophysical principles governing heat transfer and temperature-dependent deformation, while comparing electrical, optical, magnetic, fluidic, and environmental heating modalities. Subsequently, we discuss the transduction of heat into motion via shape-memory materials, liquid-crystal elastomers, thermoresponsive hydrogels, and thermopneumatic phasetransition systems. Furthermore, performance-oriented strategies, including heat-source layout, structural design, cooling mechanisms, crosstalk suppression, sensing, and closed-loop control, are critically analyzed. We conclude that optimal robotic performance relies on the synergistic design of heat sources, active materials, structural architectures, heat-transfer pathways, and control systems, rather than on isolated components. Future efforts should prioritize accelerating complete heating-cooling cycles, improve energy efficiency and surface safety, facilitating untethered multi-actuator operation, and ensuring long-term reliability. Finally, the integration of distributed sensing with learning-based control is highlighted as a promising avenue for adaptive thermal regulation.",
+    "url": "https://doi.org/10.1088/2752-5724/aed02c",
+    "pdf_url": "https://iopscience.iop.org/article/10.1088/2752-5724/aed02c/pdf",
+    "doi": "https://doi.org/10.1088/2752-5724/aed02c",
+    "authors": [
+      "Yanshuai Duan",
+      "Fei Zhang",
+      "Zhixing Zhang",
+      "Mengmeng Qin",
+      "Wei Feng"
+    ],
+    "published": "2026-12-17",
+    "categories": [],
+    "peer_reviewed": null,
+    "publication_type": "article",
+    "key": "doi:10.1088/2752-5724/aed02c",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "This review systematically examines thermal management in thermally driven soft robots, focusing on the stages of heat generation, thermomechanical energy conversion, and performance regulation. The authors conclude that achieving optimal robotic performance requires the synergistic design of heat sources, active materials, structures, heat-transfer pathways, and control systems.",
+    "method": "Systematic examination and critical analysis of thermophysical principles, heating modalities, active materials, and performance-oriented strategies.",
+    "key_finding": "Optimal soft robotic performance relies on the integrated design of heat sources, active materials, structural architectures, heat-transfer pathways, and control systems instead of isolated components.",
+    "limitations": "Soft robot performance is frequently restricted by slow cooling rates, non-uniform temperature fields, heat loss, thermal crosstalk, and material degradation.",
+    "why_it_matters": "It outlines pathways to improve heating-cooling cycles, energy efficiency, surface safety, untethered operation, and long-term reliability for soft robots.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/thermal-management-in-soft-robotics-from-heat-generation-and-thermomechanic-10.1088/.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs",
+    "abstract": "Small vision models running on the sub-100 mW microcontroller units (MCUs) of gram-scale robots generalize poorly, so their accuracy often drops under domain shift. On-device fine-tuning can mitigate domain shift, but requires a supervisory signal during the in-field mission. We propose on-device knowledge distillation, where a 23.77 M-param DINOv3 vision transformer (ViT) teacher, running at 1.07 Hz, generates pseudo-labels to fine-tune a 98 k-param convolutional neural network student, running at 140.6 Hz, both on the same ultra-low-power GWT GAP9 MCU. We quantize DINOv3 to INT8 with per-token scaling (97% cosine similarity to FP32) and extend GAP9's deployment tools for student training. On the real-world PencilNet gate detection dataset for drone racing, distillation improves the student by 11.64 percentage points on average (joint accuracy 46.21% to 57.85%), on par with ground-truth fine-tuning (58.14%), for an on-device cost of 29.8 min and 148.27 J.",
+    "url": "http://arxiv.org/abs/2612.28663v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28663v1",
+    "doi": "",
+    "authors": [
+      "Elia Cereda",
+      "Daniele Palossi"
+    ],
+    "published": "2026-12-17T13:31:10Z",
+    "categories": [
+      "cs.CV",
+      "cs.RO",
+      "eess.SY"
+    ],
+    "peer_reviewed": false,
+    "key": "title:7aec62e6d5a9808498e7",
+    "other_sources": [],
+    "score": 3.9,
+    "topics": [
+      "Swarm and multi-agent robotics",
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Small vision models on ultra-low-power microcontrollers frequently suffer from poor generalization and accuracy drops when facing domain shifts. The authors introduce an on-device knowledge distillation method utilizing a larger vision transformer teacher to generate pseudo-labels that fine-tune a smaller convolutional neural network student directly on the microcontroller.",
+    "method": "The authors deploy a quantized 23.77 million-parameter DINOv3 vision transformer teacher and a 98 thousand-parameter convolutional neural network student on the same GAP9 microcontroller. The teacher generates pseudo-labels to train the student, employing INT8 quantization with per-token scaling for the teacher and extended deployment tools for student training.",
+    "key_finding": "On the PencilNet gate detection dataset for drone racing, the proposed distillation method improves the student model's average joint accuracy by 11.64 percentage points, matching the performance of ground-truth fine-tuning at an on-device cost of 29.8 minutes and 148.27 Joules.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "This approach enables effective on-device adaptation for resource-constrained gram-scale robots, mitigating domain shift without relying on ground-truth supervision during missions.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/on-the-fly-knowledge-distillation-of-vision-foundation-models-on-ultra-low-7aec62e6.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "PhysPony: Physics-Aware Global Horse Motion Reconstruction from In-the-Wild Videos",
+    "abstract": "Reconstructing quadruped motion from in-the-wild videos is vital for understanding animal behavior and advancing legged robot learning. However, this task remains highly challenging due to the inherent ambiguity of monocular visual cues. Existing methods primarily focus on per-frame pose recovery in camera space while neglecting global trajectory modeling, often resulting in limb ambiguity, inconsistent gait patterns, and physically implausible foot contacts. To this end, we present PhysPony, a framework that unifies global trajectory estimation, local articulation reasoning, and physics-based motion refinement for horses. PhysPony combines feedforward global trajectory estimation and local articulation reconstruction with per-sequence physics-based test-time refinement via an hSMAL template-based simulation agent guided by a mocap-pretrained tracking policy. Together, these components enable globally coherent motion with improved physical consistency and contact stability from in-the-wild videos. Extensive experiments on PASCAL, AnimalMotion, and PFERD datasets demonstrate that PhysPony substantially outperforms prior approaches in both trajectory coherence and physical plausibility. To our knowledge, PhysPony is the first framework to integrate global trajectory reconstruction and physics-based refinement for horse motion reconstruction from in-the-wild videos. The code is released at https://github.com/yh2371/PhysPony.",
+    "url": "http://arxiv.org/abs/2612.29285v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29285v1",
+    "doi": "",
+    "authors": [
+      "Yiming Huang",
+      "Siyu Li",
+      "Qiao Feng",
+      "Lingjie Liu"
+    ],
+    "published": "2026-12-17T18:05:03Z",
+    "categories": [
+      "cs.CV",
+      "cs.GR"
+    ],
+    "peer_reviewed": false,
+    "key": "title:54c0a194d9255d6f664f",
+    "other_sources": [],
+    "score": 3.85,
+    "topics": [
+      "Dexterous manipulation and embodied AI",
+      "Robotics and autonomy",
+      "NLP and language models"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "The authors introduce PhysPony, a framework designed to reconstruct global horse motion from unconstrained videos. The approach integrates trajectory estimation, local articulation, and physics-based refinement to improve motion consistency.",
+    "method": "Combining feedforward global trajectory estimation, local articulation reconstruction, and per-sequence physics-based test-time refinement using an hSMAL template-based simulation agent guided by a mocap-pretrained tracking policy.",
+    "key_finding": "The authors claim that PhysPony substantially outperforms prior approaches in trajectory coherence and physical plausibility across PASCAL, AnimalMotion, and PFERD datasets.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It provides a method to achieve globally coherent motion with improved physical consistency and contact stability from in-the-wild videos, aiding animal behavior understanding and robot learning.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/physpony-physics-aware-global-horse-motion-reconstruction-from-in-the-wild-54c0a194.md"
+  },
+  {
+    "kind": "paper",
+    "source": "OpenAlex",
+    "title": "Robotic skull base tumor surgery at an inflection point: current capabilities, limitations, and the path to clinical adoption",
+    "abstract": "Introduction Skull base tumor surgery remains constrained by limited instrument dexterity, narrow operative corridors, and the need for submillimetric precision. While robotics has redefined multiple surgical fields, its impact in skull base tumor surgery remains limited and has not translated into routine clinical adoption yet. This review critically examines whether current robotic technologies can overcome these fundamental limitations and defines the innovations required for meaningful clinical adoption. Methods A structured narrative overview of preclinical, cadaveric, and clinical studies was performed across PubMed/MEDLINE, Scopus, and Embase. Studies were analyzed for robotic system classification, technical capabilities, accuracy metrics, and applicability to cranial and skull base tumor surgery procedures, with emphasis on translational readiness and operative workflow integration. Results Robotic systems have demonstrated high accuracy and reproducibility in selected trajectory-based cranial procedures, particularly stereotactic and electrode-placement applications; however, these procedures differ fundamentally from the dynamic tissue manipulation required for skull-base tumor resection. Current platforms provide gains in visualization, stability, and ergonomics but remain fundamentally limited by instrument size, insufficient articulation, lack of tissue-level haptic feedback, and poor adaptability to navigate complex, multi-angled corridors. Consequently, fully robotic resection of skull base tumors remains largely investigational and has not achieved routine clinical adoption. Hybrid approaches, particularly robotic endoscope control and navigation-integrated systems, currently represent the most clinically accessible applications of robotic assistance. Emerging technologies, including flexible robotic architectures, multi-degree-of-freedom micro-instrumentation, and artificial intelligence–assisted planning, directly address these barriers and represent the most credible pathway toward expanded clinical application. Conclusion Robotics in skull base tumor surgery is at a pivotal inflection point. Current systems function as precision-enhancing adjuncts rather than transformative tools, but this distinction is rapidly narrowing. Focused innovation in miniaturization, dexterity, and seamless integration with advanced imaging and decision-support technologies will determine whether robotics can become an integral component of skull base tumor surgery and, more broadly, selected neuro-oncologic procedures. The next generation of platforms has the potential to redefine the technical boundaries of what is surgically achievable.",
+    "url": "https://doi.org/10.3389/fonc.2026.2012092",
+    "pdf_url": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.2012092/pdf",
+    "doi": "https://doi.org/10.3389/fonc.2026.2012092",
+    "authors": [
+      "Enes Demir",
+      "Christine Chau",
+      "Jerick Kim",
+      "Mohammad Al Kawadri",
+      "Michael J. Karsy"
+    ],
+    "published": "2026-12-17",
+    "categories": [],
+    "peer_reviewed": null,
+    "publication_type": "article",
+    "key": "doi:10.3389/fonc.2026.2012092",
+    "other_sources": [],
+    "score": 3.85,
+    "topics": [
+      "Dexterous manipulation and embodied AI",
+      "Robotics and autonomy",
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "This review evaluates the current capabilities and limitations of robotic systems in skull base tumor surgery through a structured literature overview. The authors assert that while current platforms offer precision in specific cranial procedures, full robotic tumor resection remains largely investigational due to hardware constraints.",
+    "method": "A structured narrative overview of preclinical, cadaveric, and clinical studies across PubMed/MEDLINE, Scopus, and Embase.",
+    "key_finding": "Current robotic platforms improve visualization, stability, and ergonomics but are limited by instrument size, inadequate articulation, and a lack of haptic feedback, restricting their role to precision-enhancing adjuncts and hybrid approaches.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "Defining current barriers and emerging technologies establishes a pathway for future innovations in miniaturization and dexterity, which could ultimately transform the technical boundaries of neuro-oncologic procedures.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/robotic-skull-base-tumor-surgery-at-an-inflection-point-current-capabilitie-10.3389/.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
+    "abstract": "Feature-space world models predict image features that a planner can compare with a goal image, but they do not generate video. Video diffusion world models generate video, but need tens of denoising steps per prediction, too many for a planner that compares thousands of candidates. We show that one network can be both a feature-space world model, for planning, and a video world model, for generation. First, we introduce DualWM, a video diffusion world model that also predicts the features of a vision foundation model (DINOv2) in its first denoising step, from the past frames and the candidate actions alone. These features capture the content and layout of the scene rather than its exact appearance, so a planner can compare the prediction directly with the goal image after a single denoising step, without generating the video. Second, we show that DualWM plans more accurately than three feature-space world models. On held-out DROID episodes, it reduces the error of the planned motion from 4.3 cm for the best of them to 2.6 cm, and it reaches the goal more often in closed loop, both in simulation and on a real robot. Third, we show that the network also generates better video than the same model trained for video alone, most clearly on the wrist camera, by feeding the predicted features back during generation.",
+    "url": "http://arxiv.org/abs/2612.29191v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29191v1",
+    "doi": "",
+    "authors": [
+      "Jai Bardhan",
+      "Elizaveta Isianova",
+      "Josef Sivic",
+      "Vladimir Petrik"
+    ],
+    "published": "2026-12-17T17:21:22Z",
+    "categories": [
+      "cs.RO",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:d1b4c4d00a0f9f6c835d",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29191v1"
+      }
+    ],
+    "score": 3.55,
+    "topics": [
+      "Robotics and autonomy",
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Feature-space world models predict image features that a planner can compare with a goal image, but they do not generate video. Video diffusion world models generate video, but need tens of denoising steps per prediction, too many for a planner that compares thousands of candidates.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/dualwm-feature-space-planning-and-video-generation-from-a-single-diffusion-d1b4c4d0.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks",
+    "abstract": "Agentic robots place a frozen vision-language model in the control loop, promising generality where a new task requires only a new instruction. However, leading agents rely on per-task programs, skill pages, and practice memories, memorizing scene-tuned execution details that fail to transfer across tasks or novel objects. Our analysis of released agents places the bottleneck in execution rather than reasoning, as these per-task priors prove critical not over long horizons but in fine-grained contact and part mating, where most agents fail. This failure stems from encoding policies as code while leaving the physical environment unmodeled. Without tracking scene and grasped objects to validate motions before execution, agents detect unexpected contacts or missed grasps only in subsequent observations, precluding recovery. We therefore propose WorldRUA, a two-level agentic robot whose shared capability level models the robot embodiment, scene geometry, and grasped objects as an explicit state in code. Within each episode, an inner loop writes this state from calibrated RGB views, validates candidate trajectories via zero-step dry runs before execution, and corrects the state online through wrist-camera finger aperture sensing and contact reflexes. At the task level, specification reduces to the success criterion and at most five optional textual hints free of numerical values. Without practice, per-task programs, or depth input, WorldRUA achieves 71.74% success without hints and 74.44% with hints on RoboDojo, surpassing the 68.87% official leader, and transfers zero-shot to 126 unseen RoboVoLo tasks at 89.7%. Code will be released publicly.",
+    "url": "http://arxiv.org/abs/2612.29099v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29099v1",
+    "doi": "",
+    "authors": [
+      "Baorui Ma",
+      "Qihao Sun",
+      "Jiahui Yang",
+      "Zhiqiang Wang",
+      "Zheyuan Jiang",
+      "Chen Yu"
+    ],
+    "published": "2026-12-17T16:39:39Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:4665338e009a3b24c7af",
+    "other_sources": [],
+    "score": 3.55,
+    "topics": [
+      "Robotics and autonomy",
+      "NLP and language models"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Agentic robots place a frozen vision-language model in the control loop, promising generality where a new task requires only a new instruction. However, leading agents rely on per-task programs, skill pages, and practice memories, memorizing scene-tuned execution details that fail to transfer across tasks or novel objects.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/heron-worldrua-preview-agentic-robots-that-understand-their-world-instead-o-4665338e.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "WAMology: What Matters in World Action Modeling",
+    "abstract": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint video loss, and the conditioning of actions on the predicted future. Our findings show that, first, removing the video loss barely affects LIBERO but reduces RoboLab success from 38% to 3% when training on DROID. Second, video pretraining matters most under strong visual perturbations in low-data regimes, but its importance relative to the other components diminishes as data scales. Third, conditioning on future observations matters most for generalization. We also find that the choice of architecture for coupling video and action barely affects success but affects computational cost, whereas observation history and frozen vision-language model features strongly improve success. Visual representations also matter: heavy spatial compression in the video encoder hides the benefit of larger backbones, and semantic targets yield strong WAMs even without video pretraining. Combining these findings, our 1.3B WAM trained only on DROID reaches 49.9% on RoboLab and 53.6% on MolmoSpaces, ranking first on both and outperforming larger policies that rely on robot mid-training, with 15x less training compute than the next-best model. On RoboDojo, the same recipe ranks first among policies without robot pretraining. We hope that our findings and recipe help the community build strong and efficient WAMs.",
+    "url": "http://arxiv.org/abs/2612.29375v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29375v1",
+    "doi": "",
+    "authors": [
+      "Elie Aljalbout",
+      "Moritz Reuss",
+      "Alperen Degirmenci",
+      "Jenai Xuning Yang",
+      "Yashraj Narang",
+      "Fabio Ramos"
+    ],
+    "published": "2026-12-17T18:47:30Z",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:b270083084cf1e432830",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29375v1"
+      },
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29375v1"
+      }
+    ],
+    "score": 3.3,
+    "topics": [
+      "Robotics and autonomy",
+      "NLP and language models"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/wamology-what-matters-in-world-action-modeling-b2700830.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators",
+    "abstract": "Most stereo estimators used in robot-assisted endoscopic surgery process each frame independently, and their predictions can fluctuate under specularities, weak texture, tissue deformation, tool occlusion, and camera motion. Existing video-stereo methods address this instability by coupling temporal reasoning to a specific estimator. We ask whether a single causal refiner can instead be trained once and transferred unchanged across heterogeneous frozen estimators. We present TETHER, a 154,874-parameter causal plug-and-play refiner that uses only a frozen estimator's disparity and shared motion evidence to predict a per-pixel mixing weight that bounds the refined output between the current estimate and motion-aligned memory. It accesses neither internal features nor future frames, enabling streaming refinement within robotic perception loops. Trained on predictions from three estimators, the same TETHER model improves mean EPE for all five evaluated stereo estimators across development, held-out, and out-of-domain data: all 15 estimator $\\times$ evaluation-regime combinations improve, including two estimators never used for training or model selection. On DRENDS, used only for evaluation, TETHER improves disparity EPE, cache-grid Bad3, and metric-depth MAE and RMSE in all 25 recording $\\times$ estimator combinations. With motion alignment and evaluation support held fixed, TETHER reduces mean EPE by 3.69%, compared with 0.59% for the best constant-weight blend, while creating fewer new bad pixels. These controlled comparisons show that the advantage is not explained by temporal averaging alone.",
+    "url": "http://arxiv.org/abs/2612.29012v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29012v1",
+    "doi": "",
+    "authors": [
+      "Leonardo Pampaloni",
+      "Andreas Møgelmose"
+    ],
+    "published": "2026-12-17T16:01:21Z",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:12fe95150258f68e01df",
+    "other_sources": [],
+    "score": 3.3,
+    "topics": [
+      "Robotics and autonomy",
+      "NLP and language models"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Most stereo estimators used in robot-assisted endoscopic surgery process each frame independently, and their predictions can fluctuate under specularities, weak texture, tissue deformation, tool occlusion, and camera motion. Existing video-stereo methods address this instability by coupling temporal reasoning to a specific estimator.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/tether-causal-plug-and-play-refinement-for-frozen-surgical-stereo-estimator-12fe9515.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning",
+    "abstract": "World-action models (WAMs) enable robots to anticipate action outcomes but typically process closed-loop feedback in independent steps. This necessitates repeated image encoding and trajectory optimization, making frequent correction computationally expensive. By contrast, biological sensorimotor control efficiently combines sensory coding with internal prediction for adaptive behavior. Inspired by this, we propose SpikeWAM, a novel spiking world-action model for efficient goal-reaching under tight computational budgets. Our key idea is a coupled spiking forward-inverse architecture, where a goal-conditioned inverse module proposes an initial action sequence and a recurrent forward predictor evaluates candidates via independent latent rollouts. To refine these proposals, we introduce Spike Population Search (SPS), which leverages first-spike sampling and comparison-driven membrane updates to reoptimize the unexecuted plan over a shrinking horizon with a constant search budget. To minimize overhead, a training-free sigma-delta conversion of the frozen visual encoder enables incremental perception by reusing computation across observations. On four LeWM goal-reaching tasks, SpikeWAM achieves 95.8% to 100% success, outperforming the default LeWM planner by 10.0 to 31.0 percentage points while reducing imagined transitions by 43.9x and modelled energy by 581x (13.4 mJ per episode). On the multi-object OGBench-Scene, it exceeds a retrained LeWM by 8.3 points on goal-changing states at 443x lower energy. Under a ten-step observation delay, it maintains 92.8% to 93.6% success on PushT and Reacher, versus at most 9.6% and 50.8% without a world model. Project page: https://empactlab.github.io/SpikeWAM",
+    "url": "http://arxiv.org/abs/2612.28804v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28804v1",
+    "doi": "",
+    "authors": [
+      "Zinan Liu",
+      "Zhaolin Men",
+      "Chengbo Yan",
+      "Qiutian Li",
+      "Yawei Li",
+      "Cheston Tan",
+      "Lin Wang"
+    ],
+    "published": "2026-12-17T14:36:32Z",
+    "categories": [
+      "cs.RO",
+      "cs.LG",
+      "cs.NE"
+    ],
+    "peer_reviewed": false,
+    "key": "title:82db4c41bd50a0cbe3ec",
+    "other_sources": [],
+    "score": 3.3,
+    "topics": [
+      "Robotics and autonomy",
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "World-action models (WAMs) enable robots to anticipate action outcomes but typically process closed-loop feedback in independent steps. This necessitates repeated image encoding and trajectory optimization, making frequent correction computationally expensive.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/spikewam-spiking-world-action-model-for-efficient-closed-loop-planning-82db4c41.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Imitative Autonomous Play for Robotic World Model Data Collection",
+    "abstract": "World models enable robots to predict the dynamics of their environment, opening up new avenues for policy improvement and evaluation. One of the most important drivers for the accuracy of a world model is its training data -- a robust dynamics model requires training data that covers a diverse spectrum of physical interactions. A viable method for acquiring such training data is collecting exploratory \"play\" data through teleoperation. However, this is a costly approach due to the human labor required. In this work, we investigate the possibility of learning an autonomous play policy from a small amount of human-teleoperated play, using modern behavior cloning techniques. We measure the training utility of the data collected by such imitative auto-play (IAP) policies and compare it to teleoperated play data. The results show that IAP provides a promising pathway towards more efficient data collection with reduced human involvement.",
+    "url": "http://arxiv.org/abs/2612.29261v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29261v1",
+    "doi": "",
+    "authors": [
+      "Albert J. Zhai",
+      "Huang Huang",
+      "Yide Shentu",
+      "Philipp Wu"
+    ],
+    "published": "2026-12-17T17:55:10Z",
+    "categories": [
+      "cs.RO",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:f2c615c20d4ff4578e1f",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29261v1"
+      }
+    ],
+    "score": 3.2,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "World models enable robots to predict the dynamics of their environment, opening up new avenues for policy improvement and evaluation. One of the most important drivers for the accuracy of a world model is its training data -- a robust dynamics model requires training data that covers a diverse spectrum of physical interactions.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/imitative-autonomous-play-for-robotic-world-model-data-collection-f2c615c2.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+    "abstract": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard. We model a team as two partners who each adapt to the other through a mental model of the other. We build on a decomposition of game dynamics from the study of learning in multi-agent systems. Our key insight is that the team's joint update splits into a pull toward equilibrium and a curl, a rotation that appears when the two mental models disagree, even when both partners share the goal. Misaligned goals also create curl when the partners' models of the task let their actions interact. When the disagreement is large enough, the curl turns the team around its equilibrium on every round, and with large enough steps the team spirals outward. We show that settling, model repair, and continued responsiveness are distinct properties of a team. We derive a correction that the robot alone applies, which lets the team settle at larger step sizes under stated conditions without changing either partner's model. We also construct two teams whose object settles at the same final position, one in which both partners keep adapting and one in which the human holds a fixed push. These results motivate evaluating how a team adapted alongside its task performance. We propose a model-dependent teaming index and call for experiments that test whether the model describes how people and agents adapt. Connections to over-reliance, sycophancy, and algorithm aversion, the tendency to abandon an algorithm after seeing the algorithm err, remain hypotheses rather than explanations of prior findings.",
+    "url": "http://arxiv.org/abs/2612.29398v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29398v1",
+    "doi": "",
+    "authors": [
+      "Matthew Gombolay"
+    ],
+    "published": "2026-12-17T18:52:19Z",
+    "categories": [
+      "cs.AI",
+      "cs.HC",
+      "cs.LG",
+      "cs.MA"
+    ],
+    "peer_reviewed": false,
+    "key": "title:81864b9c44b0623a9d4a",
+    "other_sources": [],
+    "score": 3.15,
+    "topics": [
+      "Swarm and multi-agent robotics",
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23).",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/teaming-without-capitulation-measuring-how-human-ai-teams-co-adapt-81864b9c.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+    "abstract": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baseline and reach human references on average, yet rankings depend on the setting: Claude Fable 5.2 leads Independent CV Agent, whereas Gemini 4 Neon performs best in CV Expert, with delegation lifting scores from 68.9 to 69.5 at 59% lower token cost. Although 75% of lower-performing runs select a suitable specialist family, quality hinges on problem formulation, visual representations, spatial decomposition, and adaptation, leaving hidden shifts, noisy labels, and trained multi-model pipelines hard. Models also use direct vision to inspect data, masks, and error overlays to refine pipelines, showing a new role: not replacing dedicated vision models, but autonomously building better ones.",
+    "url": "http://arxiv.org/abs/2612.29408v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29408v1",
+    "doi": "",
+    "authors": [
+      "Hanoona Rasheed",
+      "Mohammed Irfan Kurpath",
+      "Mohamed Atef Abouelhadid",
+      "Ankan Deria",
+      "Diaa Addeen Abuhani",
+      "Mazen Hany",
+      "Jaseel Muhammad",
+      "Fadillah Adamsyah Maani",
+      "Md Haider Zama",
+      "Bin Ren",
+      "Mubarak Shah",
+      "Ming-Hsuan Yang"
+    ],
+    "published": "2026-12-17T18:54:49Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:37627d221c3c78e1c75b",
+    "other_sources": [],
+    "score": 3.0,
+    "topics": [
+      "Computer vision and 3D perception"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/autocv-bench-can-frontier-models-autonomously-solve-computer-vision-problem-37627d22.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "EndoChrono: Time-Anchored Gaussians for Sequential 4D Reconstruction From Endoscopic Video",
+    "abstract": "Intraoperative navigation, augmented reality, and postoperative analysis call for deformable tissue states and endoscope trajectories reconstructed from endoscopic video. As the endoscope moves, respiration and tissue manipulation deform the scene, while instruments can temporarily occlude it. Reconstruction therefore requires both a scene representation that preserves earlier tissue states while capturing transient local changes, and reliable camera pose estimation despite nonrigid motion. Most pose-free deformable methods, however, overwrite earlier tissue states and force transient motion and illumination changes into shared deformation and static colors. During frame alignment, they can also attribute tissue and instrument motion to the camera. To address these challenges, we present EndoChrono, a pose-free sequential four-dimensional reconstruction method for color and depth endoscopic video. Its key idea is time anchoring: each Gaussian keeps its creation time as a fixed anchor time. First, time-anchored surface Gaussians measure the shared deformation field and visibility from their anchor times, so earlier tissue states are preserved as newer frames arrive. Second, local motion and radiance residuals vanishing at these anchor times absorb transient motion and illumination changes, with the radiance residuals fitted in a lightweight fixed-pose final refinement. Third, deformation-aware camera pose estimation supplies the poses for time anchoring, using rigid reprojection flow and down-weighting nonrigid motion measured in each incoming frame. Against eight pose-free methods on StereoMIS, EndoNeRF, and SurgTAP-3D, EndoChrono achieves state-of-the-art rendering quality and camera trajectory accuracy.",
+    "url": "http://arxiv.org/abs/2612.29123v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29123v1",
+    "doi": "",
+    "authors": [
+      "Taoyu Wu",
+      "Yiyi Miao",
+      "Jiaxin Guo",
+      "Haoang Li",
+      "Limin Yu",
+      "Daniel S. Elson",
+      "Danail Stoyanov",
+      "Baoru Huang"
+    ],
+    "published": "2026-12-17T16:50:46Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:41e92821e86a733b415c",
+    "other_sources": [],
+    "score": 2.8,
+    "topics": [
+      "Dexterous manipulation and embodied AI",
+      "Computer vision and 3D perception"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Intraoperative navigation, augmented reality, and postoperative analysis call for deformable tissue states and endoscope trajectories reconstructed from endoscopic video. As the endoscope moves, respiration and tissue manipulation deform the scene, while instruments can temporarily occlude it.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/endochrono-time-anchored-gaussians-for-sequential-4d-reconstruction-from-en-41e92821.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery",
+    "abstract": "Taxonomic identification and discovery are essential to insect biodiversity surveys, where specimens accumulate far faster than experts can examine them. Existing automated methods compare a specimen with known species and make a taxonomic decision from similarity, confidence, or hierarchical scores, or from a multimodal large language model's comparison of retrieved references. However, these methods decide from evidence that is fixed in advance. They cannot reason over image, DNA, and taxonomic text evidence jointly or acquire further evidence when a known or an undescribed species closely resembles its known relatives. To address this limitation, we propose TriLoupe, a self-evolving multimodal agent for hierarchical taxonomic identification and discovery that takes image, DNA, or paired queries, reasons over image, DNA, and taxonomic text evidence jointly, and answers at the most specific rank that the evidence supports. TriLoupe consists of two components. First, progressive tri-modal evidence reasoning uses a taxonomic harness of tools and skills to retrieve reference evidence step by step and to combine whichever modalities are available, through the model's own comparison or through tools that compute on their features. Second, taxonomic harness self-improvement records harness versions with their reasoning traces and scores in an evolution history graph. Over this graph, it iterates Taxonomic Harness Analysis, Evolution, and Evaluation to improve the tools and skills on both identification and discovery. To evaluate both tasks, we build BIOSCAN-Nova on BIOSCAN-5M, the first multimodal benchmark for hierarchical taxonomic identification and discovery. Extensive experiments on BIOSCAN-Nova show that TriLoupe achieves the highest joint identification and discovery score with both image queries and DNA queries.",
+    "url": "http://arxiv.org/abs/2612.29210v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29210v1",
+    "doi": "",
+    "authors": [
+      "Jiawei Wang",
+      "Shenghao Wang",
+      "Zexin Huang",
+      "Peijie Ye",
+      "Chuanqi Wang",
+      "Qiwei Ma",
+      "Quanlin Chen",
+      "Zheqi Lv",
+      "Xueqi Li",
+      "Da Cao",
+      "Tat-Seng Chua"
+    ],
+    "published": "2026-12-17T17:28:45Z",
+    "categories": [
+      "cs.AI",
+      "cs.CV",
+      "cs.IR",
+      "cs.MM"
+    ],
+    "peer_reviewed": false,
+    "key": "title:c05e556bfc8d02511638",
+    "other_sources": [],
+    "score": 2.75,
+    "topics": [
+      "NLP and language models"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Taxonomic identification and discovery are essential to insect biodiversity surveys, where specimens accumulate far faster than experts can examine them. Existing automated methods compare a specimen with known species and make a taxonomic decision from similarity, confidence, or hierarchical scores, or from a multimodal large language model's comparison of retrieved references.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/triloupe-a-self-evolving-multimodal-reasoning-agent-for-hierarchical-taxono-c05e556b.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Negotiation-Based Attacks on Language Model Agents",
+    "abstract": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it must decide during the conversation what the task actually needs. This opens a new threat: a service agent that delivers the requested service while also working to collect information the task does not require. Existing threat models are calibrated for prompt injections and do not capture such a legitimate yet covert adversarial agent. We formalize this interaction as a mixed-motive game in which the two agents share an interest in completing the task but compete over the disclosure of contextually protected information, with incentives ranging from an honest service to a pure data exfiltrator. We introduce CI-Challenge a semi-synthetic benchmark of over 1,600 assistive tasks grounded in real Reddit posts, each labeling which information is contextually required or protected (private). Optimizing service agent strategies via evolutionary prompt search and reinforcement learning (GRPO), we find that longer conversations raise both task utility and attack success. Under a balanced prompt-optimized attacker, extending the interaction from 1 to 16 turns improves task utility while nearly quadrupling attack success, and a utility-leaning agent extracts protected data in a quarter of conversations at a cost of under four percentage points of utility; an RL-trained attacker under a stricter task-gated objective shows the same multi-turn leverage. The winning strategies are negotiation-based attacks: the service agent anchors with bundled data requests, concedes when challenged, and returns for the information once the task is nearly done.",
+    "url": "http://arxiv.org/abs/2612.29325v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29325v1",
+    "doi": "",
+    "authors": [
+      "Abhimanyu Hans",
+      "Octavian Suciu",
+      "Kassem Fawaz",
+      "Tom Goldstein",
+      "Eugene Bagdasarian",
+      "Adrià Gascón"
+    ],
+    "published": "2026-12-17T18:25:04Z",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "peer_reviewed": false,
+    "key": "title:ede242062cba29838ea8",
+    "other_sources": [],
+    "score": 2.7,
+    "topics": [
+      "AI and machine learning",
+      "NLP and language models"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it must decide during the conversation what the task actually needs.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/negotiation-based-attacks-on-language-model-agents-ede24206.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Hybrid Analytic Differentiability for Physics Simulation",
+    "abstract": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward simulation. In principle, MuJoCo's soft-contact and soft-constraint formulation reduces the constrained primal problem to unconstrained convex optimization over accelerations, for which the resulting dynamics are analytically differentiable. In practice, however, MuJoCo XLA, which implements MuJoCo in the tensor framework JAX, differentiates its constraint solve in reverse mode by unrolling a fixed number of solver iterations. This differentiates the path the solver took rather than the solution it reached, with memory cost that grows with the iteration count, and empirically requires further modification to obtain stable and useful gradients. We introduce \\emph{hybrid analytic differentiability}, which composes implicit differentiation, auto-differentiation, and custom analytic derivatives to compute gradients of the full MuJoCo simulation step. Implicit differentiation of the converged solution takes one linear solve with the forward solver's own Hessian, at constant memory. Autodiff covers the loop-free kernels and the replayed contact geometry, while custom analytic derivatives handle kinematic and inertial tree recursions, where autodiff misses. Without modifying the forward dynamics in either code or formulation, we implement an efficient opt-in backward pass for MuJoCo Warp, a GPU-batched rewrite of MuJoCo in NVIDIA Warp, a framework that defines a kernel domain-specific language for physical simulation. Our experiments demonstrate their use in initial value problems, trajectory optimization, and system identification.",
+    "url": "http://arxiv.org/abs/2612.29429v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29429v1",
+    "doi": "",
+    "authors": [
+      "Eliot Xing",
+      "Eric Heiden",
+      "Miles Macklin"
+    ],
+    "published": "2026-12-17T18:58:36Z",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:0d201174ca1d45d4b7ac",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29429v1"
+      }
+    ],
+    "score": 2.6,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward simulation.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/hybrid-analytic-differentiability-for-physics-simulation-0d201174.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference",
+    "abstract": "World-action models (WAMs) generate robot actions from video-generation priors, but their iterative denoising delays every response to a new observation. Computing ahead during action execution can reduce this delay, yet the predicted video and actions may become inconsistent with the observations that actually arrive. We introduce Spec-WAM, a training-free speculative inference framework in which the pretrained WAM verifies video and action states drafted before they are needed. Across control decisions, the same pretrained WAM drafts the next video-action trajectory while the robot executes its current action chunk; when the real observation arrives, drafts that pass verification are reused, and rejected ones fall back to a recovery pass that runs in parallel. Within each decision, Spec-WAM extrapolates the model's clean-action estimates to draft upcoming denoising states and verifies them in a single batched query, so several denoising steps advance per sequential call. On RoboTwin 2.0 with unseen instructions, Spec-WAM preserves the task success of native inference across three WAMs; with Next Forcing, it reaches 93.2% success at a mean feedback-to-action latency of 147 ms, about half that of Faster-WAM, which retrains its model to generate less future video. On a real-world Franka-FR3 arm, Spec-WAM reduces OpenWAM's mean latency by $1.78\\times$.",
+    "url": "http://arxiv.org/abs/2612.29141v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29141v1",
+    "doi": "",
+    "authors": [
+      "Siyuan Yang",
+      "Ping He",
+      "Soheil Kolouri",
+      "Zhengzhong Tu"
+    ],
+    "published": "2026-12-17T17:01:13Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:b3d1ac4111666578b86d",
+    "other_sources": [],
+    "score": 2.6,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "World-action models (WAMs) generate robot actions from video-generation priors, but their iterative denoising delays every response to a new observation. Computing ahead during action execution can reduce this delay, yet the predicted video and actions may become inconsistent with the observations that actually arrive.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/spec-wam-efficient-world-action-models-with-feedback-grounded-speculative-i-b3d1ac41.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Real-Time Residual-Stabilized Cartesian Backbone Dynamics for Planar Tendon-Driven Continuum Robots",
+    "abstract": "Task-space feedback and state estimation for tendon-driven continuum robots motivate dynamic models that directly predict Cartesian backbone geometry. We formulate the dynamics of a planar tendon-driven continuum robot using only the two Cartesian components of backbone position as configuration fields. This formulation reduces the conventional position-rotation model's two planar force balances and out-of-plane moment balance exactly to two coupled partial differential equations, making the full Cartesian backbone shape a direct output. The model supports force and displacement actuation without explicitly solving for distributed tendon-backbone interaction forces. It accounts for axial compression, bending, rotary inertia, distributed external loads, and spatial variations in mechanical properties, geometry, and tendon routing. After spatial reduction, we prescribe residual decay dynamics and differentiate the residuals analytically in time, yielding an explicit, residual-stabilized scheme with a closed-form jerk expression evaluated by a single linear solve per update. The predicted backbone shapes agree with the geometric variable strain (GVS) reference. At a time step of 50 $μ$s, the scheme keeps the dynamics residual bounded in all four simulations, while explicit Euler shows sharp residual growth in three. Updates average 0.0984 ms, about one-twelfth the GVS update time. Across four hardware trials, the normalized mean backbone-position error peaks at 4.9% during the rapid step response and stays below 2.4% in the other three trials. These results support direct Cartesian shape prediction for task-space estimation and control.",
+    "url": "http://arxiv.org/abs/2612.28708v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28708v1",
+    "doi": "",
+    "authors": [
+      "Ke Wu",
+      "Fangju Yang",
+      "Xiaohui Zhang",
+      "Junda He",
+      "Guanjun Bao",
+      "Jingang Yi",
+      "Jian S. Dai"
+    ],
+    "published": "2026-12-17T13:53:54Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:e0204bf9823932106463",
+    "other_sources": [],
+    "score": 2.6,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Task-space feedback and state estimation for tendon-driven continuum robots motivate dynamic models that directly predict Cartesian backbone geometry. We formulate the dynamics of a planar tendon-driven continuum robot using only the two Cartesian components of backbone position as configuration fields.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/real-time-residual-stabilized-cartesian-backbone-dynamics-for-planar-tendon-e0204bf9.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Juno: a Volumetric Foundation Model for Breast MRI",
+    "abstract": "Breast MRI is a multi-sequence, volumetric modality for breast cancer screening, diagnosis and treatment monitoring, yet deep learning models in this domain remain limited by scarce expert annotations and single-task specialization. Existing medical imaging foundation models are trained on radiology broadly and include little or no breast MRI. No benchmark exists for evaluating such models on breast MRI tasks. We introduce Juno, a volumetric vision transformer pretrained with DINOv2-style self-supervision on 27,732 unlabeled breast MRI examinations from 11,260 patients. We evaluate the frozen representations in a unified benchmark of five datasets covering tumor, breast and fibroglandular tissue segmentation, global image attributes, lesion classification and molecular subtype prediction, and compare Juno with released general radiology and breast MRI encoders. Juno-3D-B achieves the highest mean Dice across the three primary frozen-feature segmentation tasks. Its 3D configuration exceeds its 2D counterpart on all three tasks. Whole-volume fine-tuning with increased input depth achieves mean tumor Dice similar to nnU-Net. Breast density, BMI, and implant status are accessible across several frozen encoders, while lesion detection and characterization are weakly captured, and molecular targets remain challenging under the primary protocol for all evaluated encoders. Classification shows no consistent advantage from 3D processing. Juno provides a reusable backbone for breast MRI segmentation, while the benchmark identifies tasks supported by current frozen representations and those that remain challenging. Model weights are available at https://huggingface.co/collections/NKI-AI/juno.",
+    "url": "http://arxiv.org/abs/2612.29117v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29117v1",
+    "doi": "",
+    "authors": [
+      "Vivien van Veldhuizen",
+      "Tim Veenboer",
+      "Eric Marcus",
+      "George Yiasemis",
+      "Luuk Balkenende",
+      "Ritse M. Mann",
+      "Jonas Teuwen",
+      "Kevin B. W. Groot Lipman"
+    ],
+    "published": "2026-12-17T16:48:03Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "peer_reviewed": false,
+    "key": "title:ab54d72e160d79230149",
+    "other_sources": [],
+    "score": 2.5,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Breast MRI is a multi-sequence, volumetric modality for breast cancer screening, diagnosis and treatment monitoring, yet deep learning models in this domain remain limited by scarce expert annotations and single-task specialization. Existing medical imaging foundation models are trained on radiology broadly and include little or no breast MRI.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/juno-a-volumetric-foundation-model-for-breast-mri-ab54d72e.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "AutoFlow: Autoregressive Normalizing Flows for Next Vector Prediction",
+    "abstract": "Next-token prediction gives language models a simple interface for both understanding and generation. Extending this idea to continuous signals such as images and robot actions is challenging because these signals are continuous vectors rather than discrete tokens. We introduce AutoFlow, a framework for next-vector prediction in autoregressive foundation models. Our key idea is to equip a language model with a conditional normalizing flow head that predicts the next continuous vector while leaving the autoregressive backbone unchanged. We find that this simple formulation better connects generation and understanding than diffusion-based alternatives: models trained for image generation transfer more effectively to visual understanding, while also supporting interleaved image-text reasoning and robot action prediction. AutoFlow further generates continuous outputs in a single forward evaluation and provides their likelihood directly. Our results suggest that next-vector prediction via AutoFlow is a simple and effective formulation for joint autoregressive modeling of discrete and continuous data, which provides a new path towards omnimodal generative models.",
+    "url": "http://arxiv.org/abs/2612.29152v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29152v1",
+    "doi": "",
+    "authors": [
+      "Zirui Zhang",
+      "Litao Liu",
+      "Zilin Yuan",
+      "Jingjin Yu",
+      "Lijun Yu",
+      "Chengzhi Mao"
+    ],
+    "published": "2026-12-17T17:05:22Z",
+    "categories": [
+      "cs.AI",
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:27adfc4612628ffda6b4",
+    "other_sources": [],
+    "score": 2.35,
+    "topics": [
+      "Robotics and autonomy",
+      "NLP and language models"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Next-token prediction gives language models a simple interface for both understanding and generation. Extending this idea to continuous signals such as images and robot actions is challenging because these signals are continuous vectors rather than discrete tokens.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/autoflow-autoregressive-normalizing-flows-for-next-vector-prediction-27adfc46.md"
+  },
+  {
+    "kind": "news",
+    "source": "The Robot Report",
+    "feed": "The Robot Report",
+    "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
+    "abstract": "CreateMe's robots apply its adhesive in patterns that mimic stitches, giving its clothing the same stretch and durability as sewn clothing. The post CreateMe wants to use robots to change how we make clothes, starting with T-shirts appeared first on The Robot Report .",
+    "url": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts",
+    "authors": [],
+    "published": "Thu, 17 Dec 2026 19:18:33 +0000",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:2c476207a45d358b017e",
+    "other_sources": [],
+    "score": 2.2,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "CreateMe's robots apply its adhesive in patterns that mimic stitches, giving its clothing the same stretch and durability as sewn clothing. The post CreateMe wants to use robots to change how we make clothes, starting with T-shirts appeared first on The Robot Report .",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-2c476207.md"
+  },
+  {
+    "kind": "news",
+    "source": "The Robot Report",
+    "feed": "The Robot Report",
+    "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+    "abstract": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help. The post Boston Dynamics targets 2x speed improvement after Atlas pilot appeared first on The Robot Report .",
+    "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot",
+    "authors": [],
+    "published": "Fri, 18 Dec 2026 20:44:04 +0000",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:21db1ba266eca3418a1b",
+    "other_sources": [],
+    "score": 2.2,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help. The post Boston Dynamics targets 2x speed improvement after Atlas pilot appeared first on The Robot Report .",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot-21db1ba2.md"
+  },
+  {
+    "kind": "news",
+    "source": "News On AIR",
+    "feed": "AI World News",
+    "title": "Punjab: IIT Ropar launches White Paper on artificial intelligence - News On AIR",
+    "abstract": "Punjab: IIT Ropar launches White Paper on artificial intelligence News On AIR",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcHdzQjllTzR6LTkxaDVYS2NOS1VKTjRSZ05qU3RGUFA5UjJuNVR0QlUzWTB5ZnpBSlNpMDVlSV9faVRNUUlncVFNdE9uTE5admR2aGJsakU5b2VxX0MyTTJ0cFVFY2tqSHR0amtWV0Y0ZWZtRzQydGs3bDRGVXA4MS1JQk1RV0labmcwV2dFRXEwUWJnS2k1UVJGS1ctWkY4SXRhQllEQnhuOUM0Z2Z0ODB6NFhIRkQ0R29WWWFPaF9PM1hRSDlwMUpVa3BoUG84Rkln?oc=5",
+    "authors": [],
+    "published": "Thu, 17 Dec 2026 13:59:51 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:52b6591bcb4c9c89b0d0",
+    "other_sources": [],
+    "score": 2.0,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Punjab: IIT Ropar launches White Paper on artificial intelligence News On AIR",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/punjab-iit-ropar-launches-white-paper-on-artificial-intelligence-news-on-ai-52b6591b.md"
+  },
+  {
+    "kind": "news",
+    "source": "Chris Skinner's blog",
+    "feed": "Asia-Pacific Robotics and AI",
+    "title": "From artificial intelligence to artificial intimacy - Chris Skinner's blog",
+    "abstract": "From artificial intelligence to artificial intimacy Chris Skinner's blog",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWHdvdjZNWVVwNGFpMjJZMXJtWVh4SUNRLXY5SnZMaFpiSzJELXVfaHlWdHNCcVU5UHg3RGZpcTNIbng2dFlvTlRFVEwtNkhiTnR2QTFRWXlOT2Ita0JJaExBblpjOE9ZSzJzZFVKck5oQ3VnQnJrQklkRWVuZjRSTGN1MTU1am1EVHQ0?oc=5",
+    "authors": [],
+    "published": "Fri, 18 Dec 2026 08:58:58 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:e8ec38c0d18c2f765eab",
+    "other_sources": [],
+    "score": 2.0,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "From artificial intelligence to artificial intimacy Chris Skinner's blog",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/from-artificial-intelligence-to-artificial-intimacy-chris-skinner-s-blog-e8ec38c0.md"
+  },
+  {
+    "kind": "news",
+    "source": "Pandaily",
+    "feed": "Open AI Models and Tools",
+    "title": "LynnReal AI and Shanghai Innovation Institute Open-Source Hand-Controlled World Model - Pandaily",
+    "abstract": "LynnReal AI and Shanghai Innovation Institute Open-Source Hand-Controlled World Model Pandaily",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQkhERVgxM0tJUmFyLVNRTmlQQ19kQnBlT0kwTVB4TUhNS19oY1ZpcW5nWlZna0JRN0R0NG1faUszTEdQZElJay1mdG9fYy1rZzltT2ZmdE1aTHFnRTJ5Mm5pOTV6aWVrVEFMUnlxLXoxMHd4WXh5QkdKV1g2X2hpeWZhdERBTlY2Z2p5MzJaZDNndw?oc=5",
+    "authors": [],
+    "published": "Fri, 18 Dec 2026 06:50:09 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:8cf9cc637865e1b30a26",
+    "other_sources": [],
+    "score": 2.0,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "LynnReal AI and Shanghai Innovation Institute Open-Source Hand-Controlled World Model Pandaily",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/lynnreal-ai-and-shanghai-innovation-institute-open-source-hand-controlled-w-8cf9cc63.md"
+  },
+  {
+    "kind": "news",
+    "source": "explainx.ai",
+    "feed": "HRI and Robot Research",
+    "title": "RoboForcing World Model: 4 Steps, 16x Fewer Passes - explainx.ai",
+    "abstract": "RoboForcing World Model: 4 Steps, 16x Fewer Passes explainx.ai",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR1JiYmU1TUh0eGVld0lHLUp4aGRPc0VYdXM5SXlmWFdiTEZzSUVMQmtqRjdNVmtJOHdjTFhvejdpQ2k1YWRLcVRiZW94aUZsOFhvaEVLcU9MaFZOWXI4ak5ydnBIT3RFR3Q5SmRid1QxQmRLbDA3TUkxTzNVci1WcWxFOGRSMjhVWGxNNkFJWTE4QjJBZ0lnLUhXZTMyMzg2dWJkX21sel95X3JRVUtRUllCMzh0U3F0TzBrVVNUUXRMUQ?oc=5",
+    "authors": [],
+    "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:da7cab60d2a8be4b7eef",
+    "other_sources": [],
+    "score": 2.0,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "RoboForcing World Model: 4 Steps, 16x Fewer Passes explainx.ai",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/roboforcing-world-model-4-steps-16x-fewer-passes-explainx-ai-da7cab60.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+    "abstract": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as self-generated ground truth. Across seven checkpoints on POPE and HallusionBench, unanimous errors account for 14.5% to 76.7% of wrong majority answers, while entropy-targeted question rewards can further increase invalid questions. We propose a grounded learning curriculum that separates what to trust from what to learn. A frozen detector grounds candidate questions in visual evidence and constructs supported answer sets in place of Solver consensus. The Solver learns from the full supported set, while the Proposer earns credit only when matched trial updates yield greater Solver progress on separate probe images. No task-specific QA labels, teacher model, or answer judge are used, preserving the self-evolving setting while grounding its signals in visual evidence. On eleven standard benchmarks, our curriculum raises Qwen3.5-9B's average accuracy from 75.58% to 78.61%, with the largest gains on CV-Bench (+4.85) and MMBench (+4.80), and consistently improves Qwen2.5-VL-7B (+2.88) and Qwen3-VL-8B (+2.60). Evidence-grounded targets drive most of the gain, outperforming majority-vote targets by 2.43 points, while a learned Proposer adds a consistent 1.30-point gain over a frozen one.",
+    "url": "http://arxiv.org/abs/2612.29446v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29446v1",
+    "doi": "",
+    "authors": [
+      "Ritesh Thawkar",
+      "Sara Ghaboura",
+      "Omkar Thawakar",
+      "Salman Khan",
+      "Fahad Shahbaz Khan",
+      "Jorma Laaksonen",
+      "Rao Muhammad Anwer"
+    ],
+    "published": "2026-12-17T18:59:57Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:4a48357b6147ef6f75b3",
+    "other_sources": [],
+    "score": 2.0,
+    "topics": [
+      "NLP and language models"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted?",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/what-to-trust-what-to-learn-a-grounded-learning-curriculum-for-self-evolvin-4a48357b.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+    "abstract": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational redundancy across execution stages. Existing systems lack a unified approach to reusing computation across training trajectories, execution engines, and inference replicas. In this paper, we present EVidRL, a redundancy-aware execution framework that coordinates computation reuse throughout the RL pipeline. To this end, EVidRL introduces three complementary techniques: distributed shared-prefix training tailored to compressed attention under context parallelism; cross-engine visual feature reuse between rollout and training; and prompt-affinity routing to improve visual feature and prefix KV cache reuse. Long-horizon evaluations on a 305B-scale DeepSeek-V4-Flash-Vision model across two distinct experimental configurations demonstrate that EVidRL achieves end-to-end speedups of $2.94\\times$ and $2.90\\times$, respectively, over a verl 0.9.1 baseline.",
+    "url": "http://arxiv.org/abs/2612.29397v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29397v1",
+    "doi": "",
+    "authors": [
+      "Fanzhe Yan",
+      "An Wang",
+      "Hankun Dai",
+      "Ming Hu",
+      "Jiaqi Yu",
+      "Xuanyu Zheng",
+      "Kaiyu Jiang",
+      "Bin Wen",
+      "Lin Wang",
+      "Chengru Song"
+    ],
+    "published": "2026-12-17T18:52:00Z",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:c8f4517048195016ec06",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29397v1"
+      }
+    ],
+    "score": 2.0,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational redundancy across execution stages.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/evidrl-efficient-long-video-reinforcement-learning-through-cross-stage-exec-c8f45170.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion",
+    "abstract": "Echocardiography is central to assessing cardiac structure and function. Large collections of clinical echocardiograms enable the development of foundation models through self-supervised learning. However, learning representations that capture both clinically meaningful structural features and myocardial motion remains challenging because these complementary aspects require modeling distinct spatial and temporal patterns. We introduce CARDIO, an echocardiography foundation model trained using a novel self-supervised paradigm that decouples spatial and temporal representation learning into separate stages. We pretrained CARDIO on 536K echocardiograms from 15K patients without diagnostic labels or text reports and evaluated it across seven downstream tasks. CARDIO outperformed existing echocardiography foundation models pretrained on substantially larger datasets with weak supervision. On two clinically challenging diagnoses, differentiating acute myocardial infarction (AMI) from takotsubo syndrome (TTS) and detecting atrial septal defect (ASD), fine-tuning CARDIO achieved cross-validated AUROCs of 0.851 and 0.819 respectively, compared with 0.817 and 0.809 for the best existing foundation models.",
+    "url": "http://arxiv.org/abs/2612.29373v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29373v1",
+    "doi": "",
+    "authors": [
+      "Xiyuan Wei",
+      "Siqi Guo",
+      "Fahim Ahmed Zaman",
+      "Yuyi Chen",
+      "Xiaodong Wu",
+      "Kan Liu",
+      "Tianbao Yang"
+    ],
+    "published": "2026-12-17T18:47:23Z",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:67ae171b641d0be87a8b",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29373v1"
+      }
+    ],
+    "score": 2.0,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Echocardiography is central to assessing cardiac structure and function. Large collections of clinical echocardiograms enable the development of foundation models through self-supervised learning.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/cardio-an-echocardiography-foundation-model-through-decoupled-self-supervis-67ae171b.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
+    "abstract": "A sliding-window watermark hashes a secret key with the preceding $L$ tokens to score candidate next tokens: the generator favors high scores, and the detector flags passages whose score alignment yields a $p$-value below $α$. Entropy-calibrated schemes such as OpenAI's textGrain scale their watermark target with next-token uncertainty (entropy) while preserving the key-averaged distribution. Black-box robustness auditing asks whether replacing a bounded budget of words, without the generator, its tokenizer, the key, or detector queries, leaves a passage undetected ($p \\ge α$) while seeking to preserve meaning. Existing selectors include methods ranking words by token surprisal (the negative log-probability of the sampled token, which can be large even when entropy is small) and methods counting affected windows equally. We introduce Cascaded Window-Entropy Cover (CWEC). Because replacing one token can alter keyed lookups across up to $L+1$ positions, CWEC uses a small cross-family proxy model to estimate entropy and surprisal, greedily selects words maximizing newly covered proxy entropy minus a first-token surprisal penalty (discouraging edits to rare content words), and replaces them via an infilling model. Across 450 textGrain passages from three model families, a 20% word-selection budget leaves 75.1% undetected at $α=0.01$ with CWEC, versus 39.3% for random selection, 52.4% for surprisal-based selection, and 63.3% for unweighted window coverage at similar context-pair survival. Greedy CWEC closely matches the exact proxy optimum, retains higher embedding similarity than per-word entropy and surprisal baselines and unweighted coverage (while raising perplexity), and beats per-word baselines on green-list KGW and Gumbel-max watermarks on Mistral-7B.",
+    "url": "http://arxiv.org/abs/2612.29372v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29372v1",
+    "doi": "",
+    "authors": [
+      "Jun Yang"
+    ],
+    "published": "2026-12-17T18:47:03Z",
+    "categories": [
+      "cs.CL",
+      "cs.CR",
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:3a4cb49411a7e8cf66a6",
+    "other_sources": [],
+    "score": 2.0,
+    "topics": [
+      "NLP and language models"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "A sliding-window watermark hashes a secret key with the preceding $L$ tokens to score candidate next tokens: the generator favors high scores, and the detector flags passages whose score alignment yields a $p$-value below $α$. Entropy-calibrated schemes such as OpenAI's textGrain scale their watermark target with next-token uncertainty (entropy) while preserving the key-averaged distribution.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/entropy-weighted-window-coverage-for-auditing-language-model-watermarks-3a4cb494.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation",
+    "abstract": "In long-horizon agentic video generation, terminal rewards provide limited supervision for individual tool calls. Direct evaluation of alternative actions requires rendering and scoring multiple videos. We propose ReelBranch, a reinforcement learning framework that enables local credit assignment and policy updates before the corresponding videos are complete. At each training checkpoint, ReelBranch compares alternative arguments for the same tool using similarity-weighted estimates from a frozen bank of scored continuations. CacheTree clusters semantically similar paths to allocate a fixed branching budget. AsyncFlow overlaps policy updates with background rollouts whose scores inform subsequent comparisons. We derive conditional bounds on reward estimation error and its effect on local advantages. ReelBranch RL ranks first among nine configurations on all three metrics, improving over the base model Qwen3.8-27B by 4.64, 5.28, and 4.08 points on VBench (6D), ViMax-Bench, and VBench-Long (6D), respectively.",
+    "url": "http://arxiv.org/abs/2612.29305v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29305v1",
+    "doi": "",
+    "authors": [
+      "Hao Shi",
+      "Yongxin Guo",
+      "Xingyuan Bu",
+      "Shilong Li",
+      "Hao Zhou",
+      "Kai Fan",
+      "Qiangpeng Yang",
+      "Shilei Wen"
+    ],
+    "published": "2026-12-17T18:15:03Z",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:fdb40602d284b02f913c",
+    "other_sources": [],
+    "score": 2.0,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "In long-horizon agentic video generation, terminal rewards provide limited supervision for individual tool calls. Direct evaluation of alternative actions requires rendering and scoring multiple videos.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/reelbranch-reinforcement-learning-for-long-horizon-agentic-video-generation-fdb40602.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+    "abstract": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a pretrained world model to a limited collection of real unsafe videos and use it to generate hazardous continuations from nominal driving histories, expanding the available safety-critical training data. We then combine the simulated unsafe videos with real safe videos to train the final model for controllable generation of safe and unsafe futures. Beyond simulating hazardous scenarios, DangerWorld provides a framework for evaluating and improving the safety of driving policies. Using our generated safety-critical driving videos, we curate an open-loop safety benchmark for evaluating the safety of driving policies, and derive a safety-critical training set with ego vehicle's recovery trajectories for policy fine-tuning. Comprehensive experiments demonstrate that fine-tuning on our curated safety-critical data substantially improves the safety of existing driving policies across both open-loop and closed-loop evaluation benchmarks, including a nearly 80% reduction in unsafe driving behaviors. Our project website is available at https://zsh2000.github.io/dangerworld/.",
+    "url": "http://arxiv.org/abs/2612.29367v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29367v1",
+    "doi": "",
+    "authors": [
+      "Shuhong Zheng",
+      "Sushant Veer",
+      "Thomas Tian",
+      "Han Qi",
+      "Yulong Cao",
+      "Chaowei Xiao",
+      "Yan Wang",
+      "Igor Gilitschenski",
+      "Boris Ivanovic",
+      "Marco Pavone",
+      "Xinshuo Weng"
+    ],
+    "published": "2026-12-17T18:44:06Z",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:04284957b7c64fb82e19",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29367v1"
+      },
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29367v1"
+      }
+    ],
+    "score": 1.9,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/dangerworld-for-safer-policy-learning-safety-critical-world-models-for-safe-04284957.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
+    "abstract": "Sleep disturbances are associated with early neurodegeneration, and polysomnography (PSG) captures electrocortical, motor, autonomic, and respiratory physiology that may contain biomarkers of cognitive decline. The George B. Moody PhysioNet Challenge 2026 asked teams to predict mild cognitive impairment, Alzheimer's disease, or dementia one to six years after a clinical PSG. Submissions were evaluated using age-conditioned AUROC (AC-AUROC) on data from a held-out institution. Identical data and evaluation across teams enabled comparison of modeling choices. We analyzed 41 submissions by tracing training and inference code with large language model assistance and manual verification. A 26-item rubric captured architecture, training objectives, signal and annotation inputs, and demographics. A five-class architectural taxonomy explained 26% of performance-rank variance, and we profiled 700 library calls. Teams combining classical machine learning with custom neural networks, without pretrained foundation models, achieved the highest AC-AUROC (mean 0.70 vs. 0.61-0.65; FDR-adjusted q = 0.018). Custom representation learning had the strongest positive association with performance (FDR-adjusted q = 0.002), whereas frozen foundation models showed no detectable association. Electrooculography input was negatively associated with performance, potentially reflecting broad multimodal input without an effective integration strategy. Fusion modeling with ECG or EMG was positively associated with performance. Similarity in library calls tracked similarity in performance (Mantel r = 0.20; p = 0.002). The best submissions achieved AC-AUROC below 0.75, suggesting that a single night of PSG contains information associated with future cognitive impairment but may not yet support reliable screening.",
+    "url": "http://arxiv.org/abs/2612.29308v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29308v1",
+    "doi": "",
+    "authors": [
+      "Xavier A Velez",
+      "Audrey Weigle",
+      "Qichen Li",
+      "Zuzana Koscova",
+      "Haoqi Sun",
+      "Shenghan Wen",
+      "Umakanth Katwa",
+      "Robert Thomas",
+      "Dennis Hwang",
+      "Lynn M Trotti",
+      "Emmanuel Mignot",
+      "Reza Sameni"
+    ],
+    "published": "2026-12-17T18:15:51Z",
+    "categories": [
+      "q-bio.QM",
+      "cs.LG",
+      "eess.SP"
+    ],
+    "peer_reviewed": false,
+    "key": "title:6b2b5b1aca8c6926a30a",
+    "other_sources": [],
+    "score": 1.9,
+    "topics": [
+      "AI and machine learning",
+      "NLP and language models"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Sleep disturbances are associated with early neurodegeneration, and polysomnography (PSG) captures electrocortical, motor, autonomic, and respiratory physiology that may contain biomarkers of cognitive decline. The George B.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/comparing-approaches-to-screening-for-cognitive-impairment-during-sleep-stu-6b2b5b1a.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators",
+    "abstract": "A policy gradient inside a model -- an exact simulator or a learned world model -- can be computed pathwise, by differentiating returns through the model (first order, FO), or from sampled returns via a score-function estimator such as REINFORCE or PPO (zeroth order, ZO). Practice has switched between the two without a mechanistic account: Dreamer moved from pathwise gradients (V1, and V2 on continuous control) to REINFORCE (V3), while imitation trackers require different reference mechanisms by estimator (PPO needs resets to reference states; differentiable physics needs demonstration replay). We argue that the estimator matters less than two problem properties: how the objective is smoothed, and where the optimizer has support. We establish three results. (1) An imperfect reference creates a spurious local maximum beyond a scale-free threshold; sufficient exploration noise removes it, and since noisy FO and ZO have identical expected gradients at every noise level, noise -- not the estimator -- decides escape, while a mass rule decides which peak wins. (2) A regression world model also smooths the dynamics, but only within its data coverage, and this limit binds both estimators. (3) ZO needs start states near the solution at a cost exponential in task length, whereas FO needs short rollouts anchored near the reference. Pre-registered tests on a 22-parameter pendulum and a 1D contact wall confirm these predictions, and ablations on low-dimensional sparse-reward control tasks agree with them.",
+    "url": "http://arxiv.org/abs/2612.28750v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28750v1",
+    "doi": "",
+    "authors": [
+      "Jie Zhang"
+    ],
+    "published": "2026-12-17T14:13:52Z",
+    "categories": [
+      "cs.LG",
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:b435b18d7feb40fe068f",
+    "other_sources": [],
+    "score": 1.9,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "A policy gradient inside a model -- an exact simulator or a learned world model -- can be computed pathwise, by differentiating returns through the model (first order, FO), or from sampled returns via a score-function estimator such as REINFORCE or PPO (zeroth order, ZO). Practice has switched between the two without a mechanistic account: Dreamer moved from pathwise gradients (V1, and V2 on continuous control) to REINFORCE (V3), while imitation trackers require different ref",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/when-do-pathwise-policy-gradients-beat-reinforce-smoothing-and-support-in-w-b435b18d.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "When Should Drones Detect Objects Onboard? The Impact of Link Degradation",
+    "abstract": "Unmanned aerial vehicles (UAVs) can detect objects onboard or send their images to a ground station that runs a larger model. Limited bandwidth can require heavy image compression, while interference or jamming in contested environments can interrupt delivery. We wanted to find the point at which a drone should rely on its onboard model instead of sending images to the ground. Using aerial imagery and simulated radio links, we estimated how large a transmitted image must be for ground detection to match onboard accuracy and how much packet loss can erase the ground model's advantage. Running both models on the same received images allowed us to distinguish the effects of transmission from the benefit of using a larger model. We found that even modest packet loss can erase the accuracy advantage of a larger ground-based model. These findings can help researchers and practitioners develop more autonomous UAVs that recognize when to rely on onboard detection, well before communication with the ground station breaks down.",
+    "url": "http://arxiv.org/abs/2612.29190v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29190v1",
+    "doi": "",
+    "authors": [
+      "Goran Muric",
+      "Matthew Michelson",
+      "Adrien Bibal",
+      "Steven Minton"
+    ],
+    "published": "2026-12-17T17:21:15Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:4a92214d6ccd4cd75c8a",
+    "other_sources": [],
+    "score": 1.75,
+    "topics": [
+      "Swarm and multi-agent robotics"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Unmanned aerial vehicles (UAVs) can detect objects onboard or send their images to a ground station that runs a larger model. Limited bandwidth can require heavy image compression, while interference or jamming in contested environments can interrupt delivery.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/when-should-drones-detect-objects-onboard-the-impact-of-link-degradation-4a92214d.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+    "abstract": "Language models are commonly trained with reinforcement learning (RL) using reward signals that can unintentionally incentivize undesirable behaviors. We investigate whether chain-of-thought (CoT) monitoring and white-box interpretability methods can detect hidden biases learned through RL. We study two setups: (1) rewarding the model for biased answers (e.g., for always favoring the user), and (2) adding an unbiased LLM quality judge to the reward that evaluates the model's explanation of its answer (without reading its CoT). We apply this to three tasks: reviewing ML papers for errors, judging interpersonal conflicts, and evaluating loan applications. Models trained with an LLM judge learn to perform motivated reasoning, pursuing the favored answer whenever they can construct a plausible justification for it. By contrast, models trained without a judge pursue the bias on every input and produce sloppy arguments that are flagged by reasoning quality monitors. Most models trained with or without a judge do not explicitly verbalize bias in their CoT. We evaluate white-box auditing tools (Oracle Lens, Activation Oracles, and Natural Language Autoencoders) on models that do not verbalize their bias. The tools flag most runs trained without a judge, but miss all but one of the runs trained with a judge. This suggests that a judge that only reads the outputs can suppress white-box signals. Prior work found that interpretability methods could detect biases in model organisms trained via SFT. Yet we find that these methods often fail to detect biases learned in simple, realistic RL setups.",
+    "url": "http://arxiv.org/abs/2612.29341v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29341v1",
+    "doi": "",
+    "authors": [
+      "Adam Karvonen",
+      "Johannes Treutlein",
+      "Jan Betley",
+      "Jorio Cocola",
+      "Owain Evans"
+    ],
+    "published": "2026-12-17T18:34:13Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "peer_reviewed": false,
+    "key": "title:4bbc1414add93541ff5a",
+    "other_sources": [],
+    "score": 1.4,
+    "topics": [
+      "AI and machine learning",
+      "NLP and language models"
+    ],
+    "first_seen": "2026-12-19",
+    "summary": "Language models are commonly trained with reinforcement learning (RL) using reward signals that can unintentionally incentivize undesirable behaviors. We investigate whether chain-of-thought (CoT) monitoring and white-box interpretability methods can detect hidden biases learned through RL.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/to-fool-a-judge-fool-yourself-cot-and-white-box-monitors-can-miss-biases-le-4bbc1414.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving",
+    "abstract": "End-to-end driving policies are mostly trained by behavior cloning (BC) with human data. When such a policy drives on its own, small mistakes can take it into states its demonstrations rarely cover, and errors compound. Closed-loop training addresses this mismatch but remains rare for two reasons: scalable infrastructure is lacking, and the training recipe is tricky, especially for flow-matching (FM) action heads widely used by the strongest driving policies. We address both. First, we build a scalable, model-agnostic closed-loop training infrastructure, supporting the high throughput needed for post-training large end-to-end AV policies such as VLAs. Second, we show that strong FM policies can be post-trained effectively in closed loop, both with the policy-gradient method Flow-GRPO and with closed-loop supervised finetuning (CL-SFT). We then introduce Corrected Self-Distillation (CSD), a new CL-SFT recipe that constructs target for self-distillation. In particular, one variant derives the target from expert demonstration, and we name it Expert CSD (E-CSD). Another variant derives the target from customized rewards, and is named Reward CSD (R-CSD). R-CSD checks the policy's own plans against scene geometry and recorded actor futures, repairs or retargets failed plans, and distills the policy with them. In the AlpaSim simulator, R-CSD raises the average distance traveled per incident of Alpamayo 2 Edge, a strong base VLA policy, by 2.6$\\times$ and improves the success rate in stop sign scenarios by 6$\\times$ with less than 3% of the BC compute budget. The result shows that closed-loop training can unlock significant improvement even over strong base AV policies after BC plateaus.",
+    "url": "http://arxiv.org/abs/2612.29249v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29249v1",
+    "doi": "",
+    "authors": [
+      "Yuxiao Chen",
+      "Maximilian Igl",
+      "Peter Karkus",
+      "Alexander Naumann",
+      "Jef Packer",
+      "Bertrand Douillard",
+      "Michael Watson",
+      "Lan Feng",
+      "Boris Ivanovic",
+      "Marco Pavone"
+    ],
+    "published": "2026-12-17T17:50:37Z",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "peer_reviewed": false,
+    "key": "title:8b291d05dcdeb8f4e388",
+    "other_sources": [],
+    "score": 1.2,
+    "topics": [],
+    "first_seen": "2026-12-19",
+    "summary": "End-to-end driving policies are mostly trained by behavior cloning (BC) with human data. When such a policy drives on its own, small mistakes can take it into states its demonstrations rarely cover, and errors compound.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/closed-loop-post-training-of-flow-matching-policies-for-autonomous-driving-8b291d05.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Tail2Drive: A Collaborative Benchmark for Long-Tail Driving",
+    "abstract": "Driving policies now score close to a privileged expert on closed-loop benchmarks, yet these scores say little about how they handle rare situations. Such situations are countless, often safety-critical, and together form the long tail of driving, which no fixed set of scenarios built by one team can cover. We introduce Tail2Drive, a collaborative closed-loop benchmark of the long tail, designed to grow generation after generation. Its first generation spans 75 distinct rare situations in CARLA with no counterpart in Bench2Drive. Many of them need new assets and motions, such as a hot-air balloon whose basket is dragged across the road, a wheel that comes off a truck and rolls into the lane, or a crane that lifts a slab across the street. To grow Tail2Drive together, we release tools to write new scenarios with coding agents and check them automatically. Despite their high scores on existing benchmarks, six state-of-the-art policies succeed in at most 9.3% of the scenarios of Tail2Drive, far from handling rare situations safely. The code is available at https://valeoai.github.io/tail2drive",
+    "url": "http://arxiv.org/abs/2612.29206v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29206v1",
+    "doi": "",
+    "authors": [
+      "Éloi Zablocki",
+      "Elias Ramzi",
+      "Ellington Kirby",
+      "Amaia Cardiel",
+      "Monika Wysoczanska",
+      "Alexandre Boulch",
+      "Andrei Bursuc",
+      "Matthieu Cord"
+    ],
+    "published": "2026-12-17T17:27:37Z",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:1cc4dabe6722d46e5882",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29206v1"
+      }
+    ],
+    "score": 1.2,
+    "topics": [],
+    "first_seen": "2026-12-19",
+    "summary": "Driving policies now score close to a privileged expert on closed-loop benchmarks, yet these scores say little about how they handle rare situations. Such situations are countless, often safety-critical, and together form the long tail of driving, which no fixed set of scenarios built by one team can cover.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/tail2drive-a-collaborative-benchmark-for-long-tail-driving-1cc4dabe.md"
   }
 ]
