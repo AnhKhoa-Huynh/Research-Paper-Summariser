@@ -1,6 +1,6 @@
 # 5-minute activation checklist
 
-**This ZIP contains the app, not an already-running hosted service.**
+Use this checklist to configure your own installation.
 
 1. Create a private GitHub repository: <https://github.com/new>.
 2. Upload the extracted project files to the repository (including `.github/workflows/`). Or use the `git` commands in `README.md`.

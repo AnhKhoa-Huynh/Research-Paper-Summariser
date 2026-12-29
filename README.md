@@ -2,7 +2,7 @@
 
 **A daily research-paper + robotics/AI news assistant without n8n.** Python, scheduled GitHub Actions, Git-versioned notes, optional Gemini summaries, optional Telegram notifications, and a local Streamlit search interface.
 
-This is a *working software project* (not a live deployed account). You need to place it in **your own GitHub repository** and run the workflow once to turn on unattended collection.
+The daily workflow collects, ranks and archives new research automatically. Browse its outputs in [the reading archive](storage/digests/); follow the setup below to run your own copy.
 
 ## What it does
 
@@ -49,7 +49,7 @@ Default topical priorities: **human–robot interaction / physical collaboration
 4. Check **Settings → Actions → General → Workflow permissions** and allow *Read and write permissions*, if your account/repo defaults to read-only. This is needed so the bot can push daily notes to the private repository; the workflow also declares `contents: write`.
 5. The workflow is scheduled **daily at 07:15 UK time** (handles GMT/BST), and the weekly report at 08:45 Sundays. GitHub scheduled jobs are best-effort and can be delayed; the repository must remain active, with Actions enabled.
 
-**No email, LLM token or API key is needed for a basic first run.** This mode extracts concise source snapshots rather than pretending a machine generated them. It is useful for collection, ranking, sources and archiving.
+**No email, LLM token or API key is needed for a basic first run.** This mode extracts concise source snapshots directly. It is useful for collection, ranking, sources and archiving.
 
 ## 2 — AI-written summaries (optional)
 

@@ -1,4 +1,4 @@
-# Demonstration (illustrative data; not real discoveries)
+# Example output format
 
 When the agent runs, it creates `storage/digests/YYYY-MM-DD.md` with two sections:
 
@@ -10,4 +10,4 @@ Every new item receives a persistent Markdown note in `storage/notes/{paper,news
 
 The `storage/catalog.json` file contains structured searchable metadata. Run `streamlit run dashboard.py` to search titles, topics, original abstracts and notes.
 
-No synthetic source is used for normal runs. The contents of this example are explanatory only.
+Scheduled runs use the configured research and news feeds.
