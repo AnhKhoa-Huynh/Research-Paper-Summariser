@@ -98587,5 +98587,1774 @@
     "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
     "summary_mode": "source_excerpt",
     "note_path": "storage/notes/news/grok-5-enters-closed-beta-as-new-artificial-intelligence-models-arrive-for-8661f7fa.md"
+  },
+  {
+    "kind": "paper",
+    "source": "OpenAlex",
+    "title": "VT-WAM: Visual-Tactile World Action Model for Contact-Rich Manipulation",
+    "abstract": "Contact-rich manipulation requires policies to react to local deformation, pressure, slip, and friction, yet these cues are temporally sparse and often invisible in visual observations. Existing visual-tactile policies usually feed tactile observations directly into action prediction, but rarely model tactile deformation dynamics during action generation. In this paper, we introduce VT-WAM, a Visual-Tactile World Action Model that jointly learns future visual prediction, tactile deformation prediction, and action prediction within a unified flow matching framework. In particular, VT-WAM introduces (1) Asymmetric Mixture-of-Transformers (MoT) attention to bridge a first-frame visual anchor with temporal tactile dynamics, and (2) contact-gated Action-Visual-Tactile Attention Guidance (AVTAG) to encourage action queries to rely on tactile evidence during contact phases. Across six real-world contact-rich manipulation tasks, VT-WAM achieves a 71.67% average success rate, outperforming Fast-WAM by 26.67% and OmniVTLA by 35.84%. Ablations demonstrate that modeling tactile deformation dynamics and guiding contact-phase tactile attention are both important for contact-rich tasks. Project website: https://vt-wam.github.io/.",
+    "url": "https://doi.org/10.1109/lra.2026.3770071",
+    "pdf_url": "",
+    "doi": "https://doi.org/10.1109/lra.2026.3770071",
+    "authors": [
+      "Shuai Tian",
+      "Yupeng Zheng",
+      "Yuhang Zheng",
+      "Songen Gu",
+      "Yujie Zang",
+      "Yuxing Qin",
+      "Weize Li",
+      "Haoran Li",
+      "Wenchao Ding",
+      "Dan Zhao"
+    ],
+    "published": "2027-01-01",
+    "categories": [],
+    "peer_reviewed": null,
+    "publication_type": "article",
+    "key": "doi:10.1109/lra.2026.3770071",
+    "other_sources": [],
+    "score": 11.0,
+    "topics": [
+      "Human–robot interaction",
+      "Dexterous manipulation and embodied AI"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "The authors introduce VT-WAM, a Visual-Tactile World Action Model designed for contact-rich manipulation tasks. The approach jointly learns future visual, tactile deformation, and action predictions through a unified flow matching framework.",
+    "method": "A unified flow matching framework featuring Asymmetric Mixture-of-Transformers attention and contact-gated Action-Visual-Tactile Attention Guidance.",
+    "key_finding": "VT-WAM achieved a 71.67% average success rate across six real-world contact-rich manipulation tasks, outperforming Fast-WAM and OmniVTLA.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It demonstrates that modeling tactile deformation dynamics and guiding contact-phase tactile attention are important for contact-rich manipulation tasks.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/vt-wam-visual-tactile-world-action-model-for-contact-rich-manipulation-10.1109/.md"
+  },
+  {
+    "kind": "paper",
+    "source": "OpenAlex",
+    "title": "HALOMI: Learning Humanoid Loco-Manipulation With Active Perception From Human Demonstrations",
+    "abstract": "Human demonstrations, which can be collected at scale and naturally capture active hand-eye coordination, are a promising data source for learning humanoid loco-manipulation. However, directly transferring human demonstrations to humanoids requires a precise world-frame tracking controller, which is often brittle under Out-of-Distribution(OOD) targets, while human-to-humanoid gaps persist in both egocentric observation and action execution. To address these challenges, we present HALOMI, a scalable framework for learning humanoid loco-manipulation with active perception from human demonstrations. HALOMI extends Universal Manipulation Interface (UMI) with egocentric sensing to collect ego-view and wrist-view observations along with head-hand trajectories at scale. We further propose a manifold-constrained controller that plans in a learned latent behavior manifold to enable precise and robust head-hand tracking in the world frame. To bridge the human-to-humanoid gap, we perform ego-view alignment and introduce a controller-aware reference trajectory adaptation to reduce mismatch in both observation and action execution. We validate HALOMI on a Unitree G1 humanoid robot with an actuated neck across five real-world tasks involving navigation, grasping, bimanual manipulation, whole-body coordination, and dynamic behaviors. Across the three quantitatively evaluated tasks, HALOMI achieves an average success rate of 85\\%, while additional qualitative demonstrations show its ability to support dynamic tossing and deep-squat grasping.",
+    "url": "https://doi.org/10.1109/lra.2026.3770078",
+    "pdf_url": "",
+    "doi": "https://doi.org/10.1109/lra.2026.3770078",
+    "authors": [
+      "Zehui Zhao",
+      "Yuxuan Zhao",
+      "Gaojing Zhang",
+      "Chenxi Liu",
+      "Maolin Zheng",
+      "Wenzhao Lian"
+    ],
+    "published": "2027-01-01",
+    "categories": [],
+    "peer_reviewed": null,
+    "publication_type": "article",
+    "key": "doi:10.1109/lra.2026.3770078",
+    "other_sources": [],
+    "score": 9.5,
+    "topics": [
+      "Dexterous manipulation and embodied AI",
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "The authors introduce HALOMI, a scalable framework designed to learn humanoid loco-manipulation using human demonstrations combined with active perception. The approach addresses domain gaps and tracking brittleness by employing a manifold-constrained controller and alignment techniques, achieving high success rates across multiple real-world tasks.",
+    "method": "The framework extends the Universal Manipulation Interface with egocentric sensing for data collection, utilizes a manifold-constrained controller for head-hand tracking in the world frame, and applies ego-view alignment alongside controller-aware reference trajectory adaptation.",
+    "key_finding": "The authors claim that HALOMI achieves an average success rate of 85 percent across three quantitatively evaluated tasks and supports various dynamic and whole-body behaviors.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It offers a scalable approach to leverage human demonstrations for robust humanoid loco-manipulation while addressing observation and action execution gaps.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/halomi-learning-humanoid-loco-manipulation-with-active-perception-from-huma-10.1109/.md"
+  },
+  {
+    "kind": "news",
+    "source": "remio",
+    "feed": "HRI and Robot Research",
+    "title": "RoboITT Robot Learning Replays Failures Twice - remio",
+    "abstract": "RoboITT Robot Learning Replays Failures Twice remio",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ3Z2SXpCaGZ5TUlQNDFDNjN3QTNlbzBkdUluOWNqbEJwaE5aMUphMmhpeXFUdXZQTlJYdV9Rc3E4Z2QxdHRkUVhXeV9taTRxTG5FMUFqN2E4ZUJEY1lZZkFpUDFUeURNNFJZRWVvbnJScVZOZDhVbVp6eWd1dk80bg?oc=5",
+    "authors": [],
+    "published": "Sat, 02 Jan 2027 06:33:42 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:3b099b76004f8797f275",
+    "other_sources": [],
+    "score": 9.0,
+    "topics": [
+      "Dexterous manipulation and embodied AI",
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Remio reports on a robotic learning technique called RoboITT, which involves replaying failures twice. The excerpt provides no further details regarding the mechanics or implications of the process.",
+    "method": "Replaying failures twice",
+    "key_finding": "RoboITT robot learning involves replaying failures twice",
+    "limitations": "Not specified in source",
+    "why_it_matters": "Not specified in source",
+    "summary_mode": "gemini_from_rss",
+    "note_path": "storage/notes/news/roboitt-robot-learning-replays-failures-twice-remio-3b099b76.md"
+  },
+  {
+    "kind": "news",
+    "source": "The Guardian",
+    "feed": "Robotics Industry News",
+    "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions | AI (artificial intelligence) - The Guardian",
+    "abstract": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions | AI (artificial intelligence) The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbnNPc2lFdHdEU2dNOXlsYlUxTmVYSDJZaTlBUXpMcnBvMkZ0ZTl0ZDREQUY0aFNmMW93X0dtVjZ2emlTaXFSdGQzWlRtLWJDdlA1UkVhN1ctS0t5bHEzTENqeXN1c3Y1S0M5Qk8tSkRRYklLdEdxQjh1QUxmdUZia2kwT3MzSFZkeVQ5eGZGNzBmMktiX3VJTjlMdGhOOU9VLUYyaUl6Y0NVQQ?oc=5",
+    "authors": [],
+    "published": "Sat, 02 Jan 2027 06:00:00 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:a846f90798b723ef9060",
+    "other_sources": [],
+    "score": 6.0,
+    "topics": [
+      "Robotics and autonomy",
+      "AI and machine learning"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "The Guardian presents troubling technology predictions for the year 2027, highlighting scenarios such as AI mob bosses and the first robot killing. These forecasts focus on the potential negative impacts and disruptions associated with advanced artificial intelligence.",
+    "method": "Not specified in source",
+    "key_finding": "The Guardian predicts troubling technological developments for 2027, including AI mob bosses and the first robot kill.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It highlights potential future dangers and societal concerns regarding the advancement of artificial intelligence.",
+    "summary_mode": "gemini_from_rss",
+    "note_path": "storage/notes/news/ai-mob-bosses-and-the-first-kill-by-a-robot-2027-s-most-troubling-tech-pred-a846f907.md"
+  },
+  {
+    "kind": "paper",
+    "source": "OpenAlex",
+    "title": "Do We Really Need Immediate Resets? Rethinking Collision Handling for Efficient Robot Navigation",
+    "abstract": "Should a single collision necessarily terminate an entire navigation episode? In most deep reinforcement learning (DRL) frameworks for robot navigation, this remains the standard practice: every collision immediately triggers a global environment reset and is penalized as a complete task failure. While a collision during deployment naturally indicates task failure, applying the same treatment during training prevents the agent from exploring challenging obstacle configurations, which slows learning progress in the early training phase. In this work, we challenge this convention and propose a Multi-Collision reset Budget (MCB) framework that decouples local collision termination from global environment resets, allowing the agent to retry difficult configurations within the same episode. Simulation experiments show that MCB improves early-stage learning efficiency by reaching target success-rate levels with fewer interactions, with small collision budgets producing the most consistent gains. Real-world experiments on heterogeneous robot platforms further validate the deployability of the learned policies in cluttered environments.",
+    "url": "https://doi.org/10.1109/lra.2026.3769720",
+    "pdf_url": "",
+    "doi": "https://doi.org/10.1109/lra.2026.3769720",
+    "authors": [
+      "Shanze Wang",
+      "Xinming Zhang",
+      "Siwei Cheng",
+      "Xianghui Wang",
+      "Changwen Chen",
+      "Hailong Huang",
+      "Wei Zhang"
+    ],
+    "published": "2027-01-01",
+    "categories": [],
+    "peer_reviewed": null,
+    "publication_type": "article",
+    "key": "doi:10.1109/lra.2026.3769720",
+    "other_sources": [],
+    "score": 4.7,
+    "topics": [
+      "Robotics and autonomy",
+      "AI and machine learning"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "The authors examine the common practice of immediately terminating robot navigation episodes upon a single collision in deep reinforcement learning. They introduce a Multi-Collision reset Budget framework that allows agents to retry challenging configurations within the same episode.",
+    "method": "The authors propose the Multi-Collision reset Budget framework, which decouples local collision termination from global environment resets, and evaluate it using simulation experiments and real-world tests on heterogeneous robot platforms.",
+    "key_finding": "Simulation experiments demonstrate that the proposed framework improves early-stage learning efficiency by reaching target success-rate levels with fewer interactions, with small collision budgets yielding the most consistent gains.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "This work challenges current training conventions in robot navigation by showing that avoiding immediate resets during training helps agents explore difficult obstacle configurations more efficiently and deploy successfully in cluttered real-world environments.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/do-we-really-need-immediate-resets-rethinking-collision-handling-for-effici-10.1109/.md"
+  },
+  {
+    "kind": "news",
+    "source": "The Detroit News",
+    "feed": "AI World News",
+    "title": "Italy's INNOVATECH to Debut LUCE ROBOTICS Line With Robot Dog and AI Concierge at CES 2027 - The Detroit News",
+    "abstract": "Italy's INNOVATECH to Debut LUCE ROBOTICS Line With Robot Dog and AI Concierge at CES 2027 The Detroit News",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdi1aN2xtMlJ3ei1ac3JWRzBNRnpFdGU5UGxtYzRseFo0c3AyNFZDU3hpYTZNNkszVEowWkttNVRVZHZoLTc1NUpoclUxOTlERENCek5lM2ladlA5N0Q0V1dDV25qcDY0WVAxT0t1MTNESGJoQzZwZE1oU0x2UXpJSGJNbGdKTEc1Tm9hYzhldFFqRS1QRGtVeUtUeDdxMGJ3dnhNeEpyYjF5NDg1TFQ2SWpCc1NjZEdiZUNpZDVGUFFLZ2ZReWQ3YVNQenZkQk5VWkVueUtnYU5VdlJxdEE?oc=5",
+    "authors": [],
+    "published": "Fri, 01 Jan 2027 14:37:04 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:b19454d9d7a63bdb3d45",
+    "other_sources": [],
+    "score": 4.25,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Italy's INNOVATECH plans to debut the LUCE ROBOTICS line at CES 2027. The showcase is set to feature a robot dog and an AI concierge.",
+    "method": "Not specified in source",
+    "key_finding": "Not specified in source",
+    "limitations": "Not specified in source",
+    "why_it_matters": "Not specified in source",
+    "summary_mode": "gemini_from_rss",
+    "note_path": "storage/notes/news/italy-s-innovatech-to-debut-luce-robotics-line-with-robot-dog-and-ai-concie-b19454d9.md"
+  },
+  {
+    "kind": "news",
+    "source": "Howl.link",
+    "feed": "Robotics Industry News",
+    "title": "Beyond the Chatbot: How Autonomous AI Agents and Physical Robotics Will Reshape the World in 2027 - Howl.link",
+    "abstract": "Beyond the Chatbot: How Autonomous AI Agents and Physical Robotics Will Reshape the World in 2027 Howl.link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9wczE5cDB2ZS1DQ29aNkdNZW80NEczWUpmYklvSnlCaC1QejlJblFBM2FWczVLcEl6a3Fz?oc=5",
+    "authors": [],
+    "published": "Sat, 02 Jan 2027 11:20:14 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:6cac30721e50096f8396",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "This article discusses the expected future impact of autonomous artificial intelligence agents and physical robotics on the world by the year 2027. It highlights a transition occurring beyond traditional chatbots.",
+    "method": "Not specified in source",
+    "key_finding": "Not specified in source",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It points to upcoming technological shifts involving autonomous AI agents and physical robotics that are anticipated to reshape the world.",
+    "summary_mode": "gemini_from_rss",
+    "note_path": "storage/notes/news/beyond-the-chatbot-how-autonomous-ai-agents-and-physical-robotics-will-resh-6cac3072.md"
+  },
+  {
+    "kind": "news",
+    "source": "7NEWS",
+    "feed": "Robotics Industry News",
+    "title": "Thousands of Aussie jobs at risk as humanoid robots prepare to enter workforce - 7NEWS",
+    "abstract": "Thousands of Aussie jobs at risk as humanoid robots prepare to enter workforce 7NEWS",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORERzWml5TWFkX3BGWGpoZWpsallGY0oxcU95cmk0eWVvendLZEZ6SGZVS1gtTjFnTS12TV9tQnowbV9OQnp3Z3gzTmgwQVBLOFhHNUQwVG9LMS0yanYweDVPTUVGcDNic0pLcjdUN01VaDhxc2l4SzdxYnA4dG5kekNmdUVsU3dXQzI4VFJNLUNWbTY0ZkMwZk1wVnJaSF9VMElaa3phVUE4bERQdnRROGJsdUNnNlhLZ3ZkeG9R0gHDAUFVX3lxTFBjTUxYX0swQnZmOC03THR2SndJcnprOUJKeGRjVDdpUUVZdWo0SzBGUjhERmVRSVVqTTRVUDFGcXB3NG1EZHZOR0hkV1Yzbks1NVNXMGVTb0p3bUh4Zm5rUzFHbFBKWDljSEluYWRsU2IyaF9XaGtiSTV5TUJMVlFrNUMyUWFVYk83UGNOR1R4RWVZUUtEZDJ4ZHlxdlFvSHVLckQ2ajlKckNma1duZHhOZ0h4R28tejgtRTduTTMyMnRBZw?oc=5",
+    "authors": [],
+    "published": "Sat, 02 Jan 2027 11:15:00 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:92bfccc04dc74ccbef22",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "7NEWS reports that thousands of Australian jobs are potentially threatened by the upcoming integration of humanoid robots into the workforce. The publication highlights the preparation of these robots to enter the working environment.",
+    "method": "Not specified in source",
+    "key_finding": "Thousands of Australian jobs are at risk as humanoid robots prepare to enter the workforce.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It highlights potential widespread employment impacts in Australia resulting from advancements in humanoid robotics.",
+    "summary_mode": "gemini_from_rss",
+    "note_path": "storage/notes/news/thousands-of-aussie-jobs-at-risk-as-humanoid-robots-prepare-to-enter-workfo-92bfccc0.md"
+  },
+  {
+    "kind": "news",
+    "source": "NewsBytes",
+    "feed": "Robotics Industry News",
+    "title": "CES 2027 spotlights humanoid robots, physical AI in Las Vegas - NewsBytes",
+    "abstract": "CES 2027 spotlights humanoid robots, physical AI in Las Vegas NewsBytes",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVBWNnVDNTV5bUFUU05mZUxaaUw1d0JJTjJuTG4ydzJVeTRkQkJHMFNCQU0tSE9QMWEwVVY0a2pKRjJJbGdZektNVUl3eXIzS1BUU09Vdm4zWm1vNi1HVTBlTGhEUWdLcFpDN29WSnpBeDRiZkkyRTlvY2NXNGlKanZ4YWc5OU1aa3QzOWZwRElBekRYandBMkUtQ2IxZFJNdjhIRXpmZ1EyelE?oc=5",
+    "authors": [],
+    "published": "Sat, 02 Jan 2027 10:13:05 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:3439d60e52f057ddef5f",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "NewsBytes reports that CES 2027 in Las Vegas highlights physical AI and humanoid robots. The event focuses attention on these emerging technological areas.",
+    "method": "Not specified in source",
+    "key_finding": "CES 2027 showcases humanoid robots and physical AI in Las Vegas.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It indicates the current technological focus of major exhibitions like CES.",
+    "summary_mode": "gemini_from_rss",
+    "note_path": "storage/notes/news/ces-2027-spotlights-humanoid-robots-physical-ai-in-las-vegas-newsbytes-3439d60e.md"
+  },
+  {
+    "kind": "news",
+    "source": "JournalArta",
+    "feed": "AI World News",
+    "title": "OpenAI Reports GPT-Ada’s Top Robotics Test Score - JournalArta",
+    "abstract": "OpenAI Reports GPT-Ada’s Top Robotics Test Score JournalArta",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMDVLRWdYUThuNUFzSEhha3ZvZXpNR3g4b0FPRGRVcHdfQ1R4X21JaGJ5bkx0WklkMGtmV0Q2dlhzRzZmS3hTMWFycW9CelktNmVaYmp6WHNENkF6Vm5oQ2trQ0xtQTBMYmNubUV3c2ZXcVlKQW9CdkFNamRRVGJZOTZLX2p0R1U?oc=5",
+    "authors": [],
+    "published": "Sat, 02 Jan 2027 09:11:40 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:4cc4ccd6f2f380b5c1fa",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "OpenAI Reports GPT-Ada’s Top Robotics Test Score JournalArta",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/openai-reports-gpt-ada-s-top-robotics-test-score-journalarta-4cc4ccd6.md"
+  },
+  {
+    "kind": "news",
+    "source": "South China Morning Post",
+    "feed": "Robotics Industry News",
+    "title": "China’s robotics industry eyes its ‘ChatGPT moment’ as AI advances accelerate - South China Morning Post",
+    "abstract": "China’s robotics industry eyes its ‘ChatGPT moment’ as AI advances accelerate South China Morning Post",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVjJoNWJWNXZlOW9PTkx5NUVnRXhYclpSdktJLUhPb1NWR0o2bXJGRnhOMUFwMDE3YnVyenJPNHNYcFVVeDRLenR0TnlQeWs2cU9WbW44QzZTSzF6emxlUlZfZ2RrNGpTc3pkQ29LZEc2OUJLZ3AwYlZhUzJSWWQ5eThfUHFPSVVMTEY4TlN0TFBMYWtmeG9sZ1hUSlBNSVJRdERpT3p0b0pUS2J5dmJZNnJLckJEWThOWU5mSjROSFNLcmVnTlNVRVFZZ2psVVc00gHQAUFVX3lxTFBoT1h0T2t5a2hVVkVwZkliRFhORkF4QkhzMmc2b1pnbVlmdGtqSXp3aWJwalpMeVRpTk80RTctTU10OGMtODY1MElpeGd4MmhKT0NJVjA4NWdjb1c3Y243U1BjYlUtSkdrYVhPdjd6Q25ZQUk2UFRwN0o0RkpXN3c0d2ZPdTh0RUZDUkplRTdRNDVYWTQyTWJvZFo0MjYybk5kOTV1NHFOY1dnVkxKNUFNR2c4U0FtUkxlRGJLdTYwRnI2YUVUbkUxNTVmYTVudHM?oc=5",
+    "authors": [],
+    "published": "Sat, 02 Jan 2027 06:00:16 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:75ca5959922649285e8a",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "China’s robotics industry eyes its ‘ChatGPT moment’ as AI advances accelerate South China Morning Post",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/china-s-robotics-industry-eyes-its-chatgpt-moment-as-ai-advances-accelerate-75ca5959.md"
+  },
+  {
+    "kind": "news",
+    "source": "Kingy AI",
+    "feed": "AI World News",
+    "title": "What to Look Out for in AI This 2027: From Intelligent Agents to Humanoid Robots - Kingy AI",
+    "abstract": "What to Look Out for in AI This 2027: From Intelligent Agents to Humanoid Robots Kingy AI",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGU2xValZ4TVFJT3FzT3lobk9fZDRSWDlUMEVzMzlhc2tKTm5pbF9YWmdoQlpPa0dHaEJDTXh2Ulk0ZWptbzkwUFBWN1NWbmozOWVjUUVnS1Q2X005WndxWkcySUtXTDhKaU1rUEcxX0MzRGNXaGYyUTRNR2l1UQ?oc=5",
+    "authors": [],
+    "published": "Sat, 02 Jan 2027 04:26:58 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:7926b69bb870dab98ddb",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "What to Look Out for in AI This 2027: From Intelligent Agents to Humanoid Robots Kingy AI",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/what-to-look-out-for-in-ai-this-2027-from-intelligent-agents-to-humanoid-ro-7926b69b.md"
+  },
+  {
+    "kind": "news",
+    "source": "Eastern Progress",
+    "feed": "Asia-Pacific Robotics and AI",
+    "title": "Global Times: From oil powerhouse to robotics hub, Chinese firms turn Middle East AI ambitions into reality - Eastern Progress",
+    "abstract": "Global Times: From oil powerhouse to robotics hub, Chinese firms turn Middle East AI ambitions into reality Eastern Progress",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOTzhib3FjV0tQbUN4NzlIYWs2dGhLajlIMU9wd3VsZkJjN0d3OWtwMDdVdVl2SF8waFJacEQtVG10NGhvNHVUekVXbDh2Z3pEa0dGWEwxUGtHQVdWQ3NnQkFrb1dZQWluQkVzUkt3blRjMlZOc0R2c1NGRjRTTTZ2czRXLXlXU3Q1ek1nV3pOd01TbzNtX0pUY2cxT2UzWTdXazBnLWYtWXFLOVg0ME9Od2dweDg0aUozMGVlVi0tNFB1Z2d5eWIwUm5VeUN6ZFpqbFZ3SjlVVUF2OE1UUXBaUmVtS2ExVlBUNHRyaFR6MXdZbkl2WHlnLVFuTlFlZVhUTEc3bA?oc=5",
+    "authors": [],
+    "published": "Sat, 02 Jan 2027 02:59:00 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:212eb00e2c5f10b39da8",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Global Times: From oil powerhouse to robotics hub, Chinese firms turn Middle East AI ambitions into reality Eastern Progress",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/global-times-from-oil-powerhouse-to-robotics-hub-chinese-firms-turn-middle-212eb00e.md"
+  },
+  {
+    "kind": "news",
+    "source": "조선일보",
+    "feed": "Asia-Pacific Robotics and AI",
+    "title": "China's Robbyant Raises 1.2 Trillion Won for Robot Brains - 조선일보",
+    "abstract": "China's Robbyant Raises 1.2 Trillion Won for Robot Brains 조선일보",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQVowOG5ra2xwam5lM0xLME9ibTQyV3JzRF8yblNKZGNyS051ZXlyMHlmTThmNTJnMk43aTFZbHh2Ni1wcE9Mbkk1bHRQc0h0MWtlZnA1U1pJWDZFaWJDdnJWOWdXUXVMY1VHaXJkV2ZFWnlxSHJ0Y0N4aEsxQ2ZNZnd4b3NLOUNm?oc=5",
+    "authors": [],
+    "published": "Fri, 01 Jan 2027 21:04:34 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:4c6b1b70dc72f89bd80b",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "China's Robbyant Raises 1.2 Trillion Won for Robot Brains 조선일보",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/china-s-robbyant-raises-1-2-trillion-won-for-robot-brains-4c6b1b70.md"
+  },
+  {
+    "kind": "news",
+    "source": "OpenTools",
+    "feed": "Open AI Models and Tools",
+    "title": "Magenta Labs unveils SPARTA, a robot-control agent that runs on one workstation GPU - OpenTools",
+    "abstract": "Magenta Labs unveils SPARTA, a robot-control agent that runs on one workstation GPU OpenTools",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNlZDRTB4MXhILVFUaFdPUEZ4dDlvVllQWVRrZWhGS3otY0piOHpacFdLY0JBM0lIN29sVl9Hc0RvWFhheWlERzV1SGFxSjFoOGljUHNDa3gwUmpIU0FucXpvUktxLUEyazl6eFY5dC1UY1RtRGxGSW52OWM0NkNTZld4NA?oc=5",
+    "authors": [],
+    "published": "Fri, 01 Jan 2027 15:23:34 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:a1d20a23ad4292b4527a",
+    "other_sources": [],
+    "score": 4.0,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Magenta Labs unveils SPARTA, a robot-control agent that runs on one workstation GPU OpenTools",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/magenta-labs-unveils-sparta-a-robot-control-agent-that-runs-on-one-workstat-a1d20a23.md"
+  },
+  {
+    "kind": "paper",
+    "source": "OpenAlex",
+    "title": "CAST: Alternating State-Value Targets and Expanded Policy Gradients for Model-Based Reinforcement Learning",
+    "abstract": "Model-based reinforcement learning (MBRL) is a family of RL methods that learn a model of the environment and use it for action selection, making it well suited to robotics due to its sample efficiency. Combining learned models with online planning can further improve action selection, as the planner can exploit the model to find better actions than the learned policy alone. Recent methods combining learned policies with online planning typically learn the value of the policy rather than the stronger planner-guided behavior. We present CAST (Critic with Alternating State-value Target), which uses planner-guided behavior to improve value learning while regularizing the value estimate with the current policy. CAST replaces the action-value critic with a state-value critic, trained using a target that combines a real planner-guided transition and an imagined transition under the current policy. The resulting value function corresponds to an alternating process between planner-guided behavior and the current policy, allowing it to benefit from the stronger planner behavior while being regularized by the policy being learned. We evaluate CAST on the DeepMind Control and HumanoidBench Suites against several state-of-the-art methods, and demonstrate successful transfer to a physical Unitree Go2 quadruped performing a dynamic handstand.",
+    "url": "https://doi.org/10.1109/lra.2026.3770114",
+    "pdf_url": "",
+    "doi": "https://doi.org/10.1109/lra.2026.3770114",
+    "authors": [
+      "Pietro Noah Crestaz",
+      "Mohamed Yassine Kabouri",
+      "Nicolas Mansard",
+      "Andrea Del Prete"
+    ],
+    "published": "2027-01-01",
+    "categories": [],
+    "peer_reviewed": null,
+    "publication_type": "article",
+    "key": "doi:10.1109/lra.2026.3770114",
+    "other_sources": [],
+    "score": 3.4,
+    "topics": [
+      "Robotics and autonomy",
+      "AI and machine learning"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "The authors introduce CAST, a model-based reinforcement learning approach that improves value learning by leveraging planner-guided behavior regularized by the current policy. The method substitutes the traditional action-value critic with a state-value critic driven by alternating targets and expanded policy gradients, demonstrating successful application across simulation suites and a physical quadruped robot.",
+    "method": "CAST replaces the action-value critic with a state-value critic, trained using a target combining a real planner-guided transition and an imagined transition under the current policy.",
+    "key_finding": "The authors demonstrate successful evaluation of CAST on the DeepMind Control and HumanoidBench Suites against state-of-the-art methods, along with successful transfer to a physical Unitree Go2 quadruped performing a dynamic handstand.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "It allows value learning to benefit from stronger planner behavior while remaining regularized by the policy being learned, improving model-based reinforcement learning for robotics.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/cast-alternating-state-value-targets-and-expanded-policy-gradients-for-mode-10.1109/.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "NYU-FrodoBots-27K: A Large-Scale Dataset and Benchmark for Critical Events in Sidewalk Navigation",
+    "abstract": "Reliable navigation for sidewalk robots requires understanding rare events that can interrupt operation in spaces shared with pedestrians. Large-scale fleets record abundant navigation experience, yet routine driving dominates their logs, leaving rare critical interactions difficult to study systematically. We present NYU-FrodoBots-27K, a structured multimodal corpus of over 27,000 hours of real-world robot navigation. Human-validated critical-event annotations connect visual observations with robot commands and physical states, and provide fine-grained labels of interaction context. Cross-date multi-traverse correspondences enable comparisons of critical interactions with other visits to the same physical locations. Our video-based benchmark evaluates whether existing models can anticipate critical events from pre-event observations, and complementary temporal diagnostics examine the timing of their warnings. For flips, the five-model comparison reveals limited anticipation and unreliable warning timing, with premature alarms and delayed responses. A lightweight probe trained on NYU-FrodoBots-27K using frozen V-JEPA 2 features achieves an AUROC of 0.73 on held-out robots one second before flip onset, and same-location comparisons suggest that this signal is not explained by place identity alone. These findings motivate assessing event anticipation and warning timing alongside routine navigation performance. Our project homepage is available at: https://ai4ce.github.io/NYU-FrodoBots-27K",
+    "url": "http://arxiv.org/abs/2612.50803v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50803v1",
+    "doi": "",
+    "authors": [
+      "Jiahao Ren",
+      "Yifei Ma",
+      "Aman Sunesh",
+      "Ashish Reddy Tummuri",
+      "Kamalam Sai Sivakumar",
+      "Xinhao Liu",
+      "Ruixuan Zhang",
+      "Chen Feng",
+      "Yongqing Liang"
+    ],
+    "published": "2026-12-31T16:18:14Z",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:110de47841ef7b1938b2",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.50803v1"
+      }
+    ],
+    "score": 3.3,
+    "topics": [
+      "Robotics and autonomy",
+      "NLP and language models"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "The authors introduce NYU-FrodoBots-27K, a multimodal dataset comprising over 27,000 hours of robot navigation data designed to study rare critical events on sidewalks. They also propose a video-based benchmark and temporal diagnostics to evaluate models on anticipating critical interactions and warning timings.",
+    "method": "The authors collected a structured multimodal corpus featuring human-validated critical-event annotations, cross-date multi-traverse correspondences, and a video-based benchmark to evaluate existing models alongside temporal diagnostics for warning timing.",
+    "key_finding": "Existing models demonstrate limited anticipation and unreliable warning timing for flips, whereas a lightweight probe trained on frozen V-JEPA 2 features achieves an AUROC of 0.73 on held-out robots one second before flip onset.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "The findings motivate assessing event anticipation and warning timing alongside routine navigation performance for sidewalk robots.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/nyu-frodobots-27k-a-large-scale-dataset-and-benchmark-for-critical-events-i-110de478.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models",
+    "abstract": "Grasp candidate generation by geometry-based methods, which decompose an object into primitive shapes and sample grasps on them, has been replaced by learning-based methods that take a raw point cloud and output grasp candidates. We ask whether this replacement reflects a lack of merit in geometry-based methods or a lack of engineering effort, an effort whose cost coding agents now change. We treat heuristic code as the search space and a coding agent as the optimizer. The agent wrote a grasp program, GraspProg, that fits superquadric parts to an object point cloud and ranks antipodal grasps on them. GraspProg has no neural network, has about 140 tuned parameters, and can be read and edited by a person. GraspProg matches or exceeds GraspGen, the learned state of the art. On GraspGen's own validation objects, it is ahead on complete object point clouds and level on single-view point clouds. On ACRONYM, which neither method was trained or tuned on, GraspProg is ahead on both. In simulated fetching from clutter (FetchBench), it succeeds in 58.0% of tasks against 53.4%. On a real robot (25 placements), GraspProg and GraspGen-X are level. Probing GraspGen shows two behaviours that its average score hides: its feasible grasps stop about 0.35 m from the object's centre, and its best grasps on symmetric objects lean to a side set by the input's orientation. We test the same question on a second task, superquadric decomposition of objects, against SuperFlex, the learned state of the art: the agent-written program, SuperQProg, decomposes more accurately (IoU 0.843 against 0.718). Our results show that agent-written programs are now a strong baseline that learned methods must beat.",
+    "url": "http://arxiv.org/abs/2612.50692v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50692v1",
+    "doi": "",
+    "authors": [
+      "Srinivas Kantha Reddy",
+      "Avinash Siravuru",
+      "Karthik Desingh"
+    ],
+    "published": "2026-12-31T15:24:29Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:5510acb94e995d68a239",
+    "other_sources": [
+      {
+        "source": "OpenAlex",
+        "url": "https://arxiv.org/abs/2612.50692"
+      }
+    ],
+    "score": 3.3,
+    "topics": [
+      "Robotics and autonomy",
+      "AI and machine learning"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "The authors investigate whether the dominance of learning-based grasp generation over geometry-based methods stems from inherent superiority or merely a historical lack of engineering effort, which coding agents can now address. By treating heuristic code as a search space and utilizing a coding agent as an optimizer, they develop agent-written programs that rival or exceed current learned state-of-the-art models in grasping and shape decomposition tasks.",
+    "method": "Treating heuristic code as the search space and a coding agent as the optimizer, the authors generated a grasp program (GraspProg) that fits superquadric parts to an object point cloud and ranks antipodal grasps on them, as well as a superquadric decomposition program (SuperQProg).",
+    "key_finding": "GraspProg matches or exceeds the learned state-of-the-art GraspGen on validation objects, ACRONYM, and FetchBench, performs equally to GraspGen-X on a real robot, and SuperQProg achieves higher decomposition accuracy than SuperFlex.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "The authors claim their results show that agent-written programs now constitute a strong baseline that learned methods must surpass.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/old-ideas-new-authors-agent-tuned-grasp-programs-rival-learned-models-5510acb9.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Splice: Vision-Language Models Share Perception, Not Reasoning",
+    "abstract": "Independently trained vision-language models (VLMs) come to represent the world alike, but similarity does not say whether one model can continue a computation that another has begun. We test this on video question answering with closed-form linear maps alone: a source VLM watches the video, and a frozen target from another family answers without seeing a pixel. A target accepts the source's hidden state anywhere in the first third of its depth, but the third that follows, where it relates the frames to one another, it has to compute for itself. Splice therefore stops the source after a third of its layers, maps one hidden state into the target, and lets the target run the rest. With Splice and sources from four families, an 8B target keeps 79-97% of the gain it gets from watching the video itself on VSI-Bench and RoboMME; prior closed-form transfer of its key-value cache, layer by layer, keeps 34-72%. One 2B source serves four targets from three families, up to 32B, and three answer as well as when they watch the video themselves. The target sets where the models meet and the source sets how much is kept; neither similarity nor predictability marks the boundary. With the source's state, the target even answers questions that the source itself gets wrong. VLMs thus share what they perceive, up to a linear map, but not the computation that follows: a small model can watch once, and larger models from other families can think.",
+    "url": "http://arxiv.org/abs/2612.50862v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50862v1",
+    "doi": "",
+    "authors": [
+      "Qiang Zhou",
+      "Heng Zhang",
+      "Jingtong Hu"
+    ],
+    "published": "2026-12-31T16:44:38Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:c44361cc8ebe44937a4b",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.50862v1"
+      }
+    ],
+    "score": 3.2,
+    "topics": [
+      "NLP and language models"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "The authors examine whether independently trained vision-language models can seamlessly continue each other's computations using only linear maps. They discover that while vision-language models share perceptual representations, they do not share the subsequent reasoning process.",
+    "method": "The researchers test video question answering by using a source vision-language model to watch a video, and then transferring its hidden state via a closed-form linear map into a frozen target model from a different family so the target can answer without seeing the video.",
+    "key_finding": "Target models can accept a source model's hidden state within the first third of their depth, but must independently compute the subsequent layers where frames are related to one another.",
+    "limitations": "Not specified in source",
+    "why_it_matters": "This demonstrates that vision-language models share perception up to a linear map rather than reasoning, allowing a small source model to watch a video once while larger models from other families perform the thinking.",
+    "summary_mode": "gemini_from_abstract",
+    "note_path": "storage/notes/paper/splice-vision-language-models-share-perception-not-reasoning-c44361cc.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "DUO: Doubling Dexterity with Double the DoFs",
+    "abstract": "The Universal Manipulation Interface (UMI) enabled scalable data collection using the same end effector for humans and robots. However, most UMI-style grippers only have one degree of freedom (DoF) to control grip width. This makes some dexterous tasks awkward or infeasible due to the lack of in-hand reorientation. Multi-fingered hands improve dexterity at the cost of requiring motion retargeting and increasing mechanical complexity. Scalable dexterity requires balancing these two design paradigms for end effectors. We present DUO, which combines grip width and shearing: a second DoF that allows a person to rub their thumb and index fingertips in parallel. This enables in-hand reorientation using only two actuators per end effector. DUO records trigger-synced video, finger angles, and contact forces for training force-aware manipulation policies. Grip force is encoded as virtual target positions to squeeze an object tighter. We will test two hypotheses: adding a second DoF increases task efficiency over a 1-DoF gripper, and predicting a single virtual target improves grasp stability compared to predicting grip force and position separately.",
+    "url": "http://arxiv.org/abs/2612.50302v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50302v1",
+    "doi": "",
+    "authors": [
+      "Hunter Tsai",
+      "Rishabh Garg",
+      "Henry Tsai",
+      "Zizhuo Wang",
+      "Raj Saravanan",
+      "Zi Wang",
+      "Evan Grover",
+      "Neha Dinesh",
+      "Jingxiang Mo",
+      "S. Shankar Sastry",
+      "Haoru Xue"
+    ],
+    "published": "2026-12-31T11:47:29Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:5e62e88ce2297bf8220b",
+    "other_sources": [],
+    "score": 3.2,
+    "topics": [
+      "Dexterous manipulation and embodied AI"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "The Universal Manipulation Interface (UMI) enabled scalable data collection using the same end effector for humans and robots. However, most UMI-style grippers only have one degree of freedom (DoF) to control grip width.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/duo-doubling-dexterity-with-double-the-dofs-5e62e88c.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "DualRepNet: Exploiting Complementary Evidence for Event-Based Tiny Object Detection",
+    "abstract": "Event cameras suit tiny unmanned aerial vehicle detection owing to their high temporal resolution, yet identifying the events of targets only a few pixels in size remains difficult. Such targets leave few appearance cues, and their events appear fragmented and intermittent amid background clutter and sensor noise. Most existing methods encode prior knowledge of target motion through losses or learned modules, so the basis for deciding which events belong to a target remains implicit in the learned features. We observe that a passing target tends to produce more events than the usual activity at each location for a short time, and that its events tend to occur together with neighboring events. Based on these tendencies, we propose DualRepNet, which computes two forms of evidence, temporal distinctiveness and local spatiotemporal coherence, from raw events without learning or motion estimation. The evidence is kept separate from the features and provided again at every encoder and decoder stage as a condition for feature refinement, and its support relations connect related voxels beyond the convolution kernel. On EV-UAV, the proposed method improves the intersection over union by 11.3 percentage points and reduces the false alarm rate by 65.8% compared with PACT, with fewer parameters.",
+    "url": "http://arxiv.org/abs/2612.50796v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50796v1",
+    "doi": "",
+    "authors": [
+      "Jaekyeong Choi",
+      "Sunghwan Yoo",
+      "Yong Ju Jung"
+    ],
+    "published": "2026-12-31T16:10:51Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:860c07b472fe638680cc",
+    "other_sources": [],
+    "score": 3.0,
+    "topics": [
+      "Computer vision and 3D perception"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Event cameras suit tiny unmanned aerial vehicle detection owing to their high temporal resolution, yet identifying the events of targets only a few pixels in size remains difficult. Such targets leave few appearance cues, and their events appear fragmented and intermittent amid background clutter and sensor noise.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/dualrepnet-exploiting-complementary-evidence-for-event-based-tiny-object-de-860c07b4.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+    "abstract": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops. I test this via controlled GRPO on TML-d24-varloop-research (Thinking Machines Lab's 26.4B MoE model with 12 looped core layers), fixing base weights, prompts, LoRA layout, and seed on procedurally generated d-hop directed pointer chasing (d in {2,4,6,8,12,16}). Comparing unconstrained L=3 (R0), budget-squeezed L=1 (R1), and identically squeezed L=3 (R2), R2 uses 30-37% fewer tokens than R1 across depths (93.9 vs. 148.5 at d=12; 129.8 vs. 185.5 at unseen d=16) while holding 95.8-100% accuracy under a 320-token cap where R0 truncates (12.5% at d=12, 0% at d=16). Reducing R2 from L=3 to L=1 at test time re-expands CoT by +63.0% (93.9 to 153.1 tokens at d=12), while extrapolating to L in {5,7} holds d=12 steady and lifts unseen d=16 from 95.8% to 100.0%. Yet transcripts and dual-layer per-loop factored linear probes (400 unseen d=6 prompts; Layers 11 and 17) rule out latent multi-hop composition: squeezing boosts prompt-end decodability of start node s0 by +21 pp letter and +16 pp digit in Loop 2 vs. R0, while future hops s1...s6 stay at chance in every loop. R2 still prints every hop verbally, using extra loops for scaffolding compression (~5 vs. ~9 tokens/hop). Because R2 cuts a constant share of scaffolding while paying ~2.45x per-token decode cost (71.7 vs. 29.3 ms/tok on an A100-40GB), it runs 3.14x faster than R0 (21.12 s to 6.73 s at d=12) and leads on KV-cache footprint, yet still trails squeezed R1 in wall-clock latency (4.35 s vs. 6.73 s).",
+    "url": "http://arxiv.org/abs/2612.51096v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51096v1",
+    "doi": "",
+    "authors": [
+      "Shivesh Rane"
+    ],
+    "published": "2026-12-31T18:32:32Z",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:6d35bbb9d7a529e26b65",
+    "other_sources": [],
+    "score": 2.95,
+    "topics": [
+      "AI and machine learning",
+      "NLP and language models"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/scaffolding-compression-not-latent-composition-controlled-grpo-token-squeez-6d35bbb9.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "CFG-DAgger: Learning from Corrections, Steering Away from Mistakes",
+    "abstract": "Vision-language-action (VLA) flow policies fine-tuned by imitation drift into uncovered states. Interactive methods like HG-DAgger imitate expert corrections while discarding failed autonomous rollouts, whereas critic-based methods like RECAP retain failures at the cost of critic overhead and noisy advantage labels under high failure rates. We show that teleoperation-free failed rollouts yield nearly free gains when expert corrections are scarce. Our \\collection{} protocol marks a pre-failure branch point on every failure to extract a local negative deviation, reserving teleoperated corrections for a chosen fraction. \\method{} conditions one critic-free flow policy on a binary positive/negative label with dropout, using classifier-free guidance at test time to steer actions away from failures. Theoretically, we prove that unconditional guidance points in the same flow-velocity direction as negative guidance (damped where positive data dominates), and that test-time gain depends on how much failure probability the positive policy still retains. Across seven RoboTwin tasks at fixed guidance scale 2.0, failed rollouts alone (0\\% teleoperation) lift \\method{} by +7.50pp over SFT, mainly on early-error tasks. At 25\\% teleoperation, expanding failures beyond 1:1 pairing raises mean success from 75.29\\% to 78.14\\%, beating HG-DAgger (71.79\\%) and RECAP (70.14\\%). At the 100\\% teleoperation ceiling, this residual failure probability nearly vanishes and \\method{} matches HG-DAgger (87.86\\% vs.\\ 87.29\\%), where single-branch imitation suffices. On three physical dual-arm tasks (12.5\\% teleoperation), \\method{} mirrors this trend, reaching 66.7\\% mean success vs.\\ 53.3\\% for HG-DAgger and 46.7\\% for RECAP.",
+    "url": "http://arxiv.org/abs/2612.51021v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51021v1",
+    "doi": "",
+    "authors": [
+      "Xi Zhang",
+      "Caicheng Wang",
+      "Ziyuan Qin",
+      "Shuo Li",
+      "Zipeng Ye",
+      "Jie Hu"
+    ],
+    "published": "2026-12-31T18:02:38Z",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:1a302c6253031118a3f5",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.51021v1"
+      }
+    ],
+    "score": 2.95,
+    "topics": [
+      "Dexterous manipulation and embodied AI"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Vision-language-action (VLA) flow policies fine-tuned by imitation drift into uncovered states. Interactive methods like HG-DAgger imitate expert corrections while discarding failed autonomous rollouts, whereas critic-based methods like RECAP retain failures at the cost of critic overhead and noisy advantage labels under high failure rates.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/cfg-dagger-learning-from-corrections-steering-away-from-mistakes-1a302c62.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "RoboMME-Tempo: Benchmarking and Mitigating Temporal Shortcuts in Robotic Memory",
+    "abstract": "Memory-augmented robotic policies perform well on standard manipulation benchmarks, yet their ability to maintain task memory under varying execution tempos remains limited. To quantify this behavior, we introduce RoboMME-Tempo, a simulated benchmark spanning 16 RoboMME tasks across 17 controlled timing conditions that varies execution cadence while preserving task event order and scripted progression, enabling direct tests of event memory against temporal shortcuts. Evaluating eight manipulation systems reveals severe degradation in leading time-indexed policies under tempo shifts, whereas filtering or retiming perturbed memory inputs recovers most of the lost accuracy and an oracle reference stays stable, pointing to the memory interface as a primary failure source. Diagnostic probes further show that (i) time-indexed memory relies heavily on clock-reading shortcuts, and (ii) elongated execution horizons evict early task evidence from fixed-capacity history buffers. To address both mechanisms, we propose Time-Decoupled State Graph (TDSG), which represents memory as a discrete node on a task state graph rather than a time-indexed buffer and advances state transitions with a two-frame visual judge receiving no timestamps or video clips. On RoboMME-Tempo, TDSG lifts the time-indexed $π_{0.5}$ baseline (FrameSamp+Modul) from 31.86% to 64.39% (retaining 97.7% of its standard-tempo success), while also raising standard 800-episode RoboMME success from 46.38% to 67.13%.",
+    "url": "http://arxiv.org/abs/2612.50651v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50651v1",
+    "doi": "",
+    "authors": [
+      "Xuji Zhang"
+    ],
+    "published": "2026-12-31T15:04:46Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:69ce80e3e95cb7c3c38e",
+    "other_sources": [],
+    "score": 2.95,
+    "topics": [
+      "Dexterous manipulation and embodied AI"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Memory-augmented robotic policies perform well on standard manipulation benchmarks, yet their ability to maintain task memory under varying execution tempos remains limited. To quantify this behavior, we introduce RoboMME-Tempo, a simulated benchmark spanning 16 RoboMME tasks across 17 controlled timing conditions that varies execution cadence while preserving task event order and scripted progression, enabling direct tests of event memory against temporal shortcuts.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/robomme-tempo-benchmarking-and-mitigating-temporal-shortcuts-in-robotic-mem-69ce80e3.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes",
+    "abstract": "Vision-language-action (VLA) policies such as π0.5 are reported on NVIDIA GPUs and evaluated with the world paused during inference. We ask whether one Intel Arc Pro B70 GPU can serve π0.5 at published accuracy in real time, and what limits success on moving scenes. With vla.cpp's SYCL backend, graph replay and epilogue fusion, the engine answers in 52.8 ms (p50, 10 denoise steps, BF16) and in 24.0 ms with a hybrid of a FoldQuant W4A4 prefix and a 2-bit action expert. The RTX 5090 is a much faster card, with 2.9x the memory bandwidth and 2.5x the board power, yet the hybrid's engine latency is 1.14x lower than that of FlashRT BF16 on it (27.4 ms; protocols differ) and on par in the closed loop, where it meets the one-control-step deadline (p95 below 30 ms). By a rated-power proxy the hybrid uses 5.5 J per inference, less than every 5090 configuration (9.6-15.7 J). It reaches 98.1% standard-LIBERO success over 2,000 episodes, non-inferior to openpi's published 96.85% and to the same weights in BF16 on the same card (96.8%), and 476-483 of 500 on LIBERO-10, where the same harness gives openpi 464 on an H100. The public π0.5 LIBERO GGUF carries action statistics 0.46-0.84x as wide as those its weights were trained with; correcting them adds 15.0 points (95% CI 10.0-20.2) on moving-object tasks. A privileged look-ahead oracle adds 6.6 points (1.9-11.6). The same B70s fine-tune the model and serve it unchanged: a two-frame student gains 5.6 points (1.5-9.8).",
+    "url": "http://arxiv.org/abs/2612.50598v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50598v1",
+    "doi": "",
+    "authors": [
+      "Marcin Spoczynski",
+      "Selvakumar Panneer",
+      "Alexander Heinecke"
+    ],
+    "published": "2026-12-31T14:36:38Z",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:26d423e0f5e533819fb0",
+    "other_sources": [],
+    "score": 2.95,
+    "topics": [
+      "Dexterous manipulation and embodied AI"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Vision-language-action (VLA) policies such as π0.5 are reported on NVIDIA GPUs and evaluated with the world paused during inference. We ask whether one Intel Arc Pro B70 GPU can serve π0.5 at published accuracy in real time, and what limits success on moving scenes.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/serving-0-5-on-one-intel-arc-pro-b70-accuracy-latency-and-moving-scenes-26d423e0.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+    "abstract": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone. We also introduce a controlled test using matched histories that add the same two edges to a graph in opposite orders while keeping the final graph, question, candidate answers, and input modality fixed. We measure the correct-answer margin, the advantage in log-likelihood of the correct answer over the strongest other candidate answer. From its change when updates are reversed, we subtract that for a matched control, a question of the same type about a property the updates leave unchanged. When the update histories result in the complete graph on four nodes, all seven models we tested violate final-state sufficiency because their margins depend on the update order. For Qwen3-VL-8B and Gemma-4-12B, the two models analyzed in detail, accuracy is perfect under both orders in four of the eight combinations of model, question type, and input modality. In three of the four, the correct-answer margin still depends on the order. For Gemma-4-12B, this dependence extends to larger graphs across four non-complete graph families. In an interpretability analysis of both models, activation patching replaces the hidden state at the final prompt token with that from the other history. It transfers 80 to 96 percent of the order effect from one history to the other. Evaluations of state tracking should therefore compare the correct-answer margin across orders that reach the same state, even when accuracy is perfect.",
+    "url": "http://arxiv.org/abs/2612.51117v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51117v1",
+    "doi": "",
+    "authors": [
+      "Zixiang Xu",
+      "Yuyang Peng",
+      "Chenxiao Yu",
+      "Jiate Li",
+      "Yue Zhao"
+    ],
+    "published": "2026-12-31T18:41:19Z",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:6bdfbd62a018e8f8163c",
+    "other_sources": [],
+    "score": 2.75,
+    "topics": [
+      "NLP and language models"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/understanding-state-tracking-in-multimodal-llms-a-study-of-final-state-suff-6bdfbd62.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+    "abstract": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records which facts replaced which, selects the few facts each question needs and supplies weight-update material. The theory is an analogy for testable predictions, with no anatomical claim. With the reader fixed, ~700 tokens from the store instead of a ~959K-token raw window lift 3-hop accuracy from 34.4% to 66.7%, mostly through fact extraction at ingest (all extracted facts: 67.8%; BM25+dense over them: 60.0%, 3 draws, n.s. vs the store). On one benchmark selection holds ~82% from 2M to 1B tokens (3 seeds at 2M-10M, n=100/scale/seed). The store's record of which value replaced which beats naive relevance retrieval by +40.4pp on real Wikipedia revision histories. In an internally pre-registered design, replay from the store (phase-1 training rows verbatim) cuts forgetting in two-phase LoRA of <=8B models by 47.0pp without hurting acquisition (+6.7pp; 97.5% lower bound +0.3pp paired, -0.2pp independent; post hoc 5pp margin). Generic replay keeps stale values (14/81 superseded probes). Current-only replay cut it to 0/81, unlike a volume-matched control (13.6%). On 11 retrieval-class tasks of RULER 128K, selection ties full-context reading with one matched reader and leads on the full response with a second (+3.9 pts, 95% CI [+1.6, +6.2]). The architecture also predicts where memory should not help or should stay off, both confirmed by the in-window tie and a lesion study in which all six brain-inspired memory features always on cost up to 47.2pp of P@1, while per-query routing gains 13-31pp.",
+    "url": "http://arxiv.org/abs/2612.51130v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51130v1",
+    "doi": "",
+    "authors": [
+      "Oliver Zahn"
+    ],
+    "published": "2026-12-31T18:45:25Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "peer_reviewed": false,
+    "key": "title:f8a5c2b1fe038f71aea2",
+    "other_sources": [],
+    "score": 2.7,
+    "topics": [
+      "AI and machine learning",
+      "NLP and language models"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/sapience-a-hybrid-architecture-for-long-context-reasoning-and-continual-lea-f8a5c2b1.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+    "abstract": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Theorem: under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional advantage neutrality and gives zero expected pre-optimizer on-policy gradient (off-policy PPO clipping breaks it), exposing 150x/158x asymmetric noise KL blowups across two families. Second, we introduce sign-symmetric frozen-reference perturbation credit (instantiated with premise edits as Premise-Lift RLVR) via one frozen-reference pass on an unlabelled edit (zero CoT grading, rollouts, or extra weights). Across 44 runs on four 4B-8B models, Premise-Lift yields replicated Qwen3-8B gains (+6.4 pp vs. Dr.GRPO; beating GRPO and all controls) and strong Qwen3-4B gains vs. Dr.GRPO (+13.4 pp; directional vs. GRPO), with modest gains on Llama-3.1-8B/Qwen2.5-7B. Even meaning-preserving edits capture the bulk gain (+7.4 pp); semantic flips and frozen anchoring add directional gains.",
+    "url": "http://arxiv.org/abs/2612.51113v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51113v1",
+    "doi": "",
+    "authors": [
+      "Ziyang Xu",
+      "Haitian Zhong",
+      "Hao Zhou",
+      "Hao Qin",
+      "Chenhan Jin",
+      "Shengze Xu",
+      "Tieyong Zeng"
+    ],
+    "published": "2026-12-31T18:39:34Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "peer_reviewed": false,
+    "key": "title:700027f6874402bce146",
+    "other_sources": [],
+    "score": 2.7,
+    "topics": [
+      "AI and machine learning",
+      "NLP and language models"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/sign-symmetric-perturbation-credit-for-rlvr-reward-free-neutrality-and-conf-700027f6.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+    "abstract": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, evidence lost to compaction, and credit assignment across folds. To address these challenges, we propose OmniPlex-RL, a native omni-modal agent trained by single-rollout RL. It introduces segments that compact the context before the context window fills, stores each observation in an omni-modal hypergraph memory with the call that re-opens its raw media, and trains each segment as its own sample under a per-modality moving batch baseline. On twelve text, multimodal and omni-modal benchmarks, five of them held out of training, OmniPlex-RL leads on all twelve with 27.0 average F1, outperforming the strongest of eight baselines by 4.5 F1 points. Our software and data are publicly available at https://github.com/LHRLAB/OmniPlex-RL.",
+    "url": "http://arxiv.org/abs/2612.50992v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50992v1",
+    "doi": "",
+    "authors": [
+      "Haoran Luo",
+      "Shangyang Wu",
+      "Ziyue Zhu",
+      "Qika Lin",
+      "Jiapu Wang",
+      "Siqiang Luo",
+      "Luu Anh Tuan"
+    ],
+    "published": "2026-12-31T17:49:27Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "peer_reviewed": false,
+    "key": "title:1bf7c2a58075dd079268",
+    "other_sources": [],
+    "score": 2.7,
+    "topics": [
+      "AI and machine learning",
+      "NLP and language models"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, evidence lost to compaction, and credit assignment across folds.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/omniplex-rl-context-compaction-for-native-omni-modal-agentic-reinforcement-1bf7c2a5.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Where Do World Action Models Read Language? Instructions Reach the Action Through Video Tokens",
+    "abstract": "World action models generate robot actions together with future video, conditioning both on a language instruction. We ask where released models use the instruction. For the Cosmos 3 policy post-trained on DROID (Nano), we combine attention measurements on 26,747 inference calls with controlled interventions on the 120 tasks of RoboLab. Removing the instruction, or replacing it with a task-neutral sentence, drops success below 2%. Padding the default instruction to the length of a more specific one leaves success unchanged while the specific instruction raises it. In Nano, attention mass averaged over heads is a poor guide to where the instruction is used. Action and video queries attend to the instruction mostly in layers 0 to 6, yet hiding the instruction tokens there leaves success unchanged, whereas hiding the template that follows them drops it from 35% to 6%. Hiding the instruction tokens in layers 7 to 13 cuts success to 13%, and masking all text after layer 13 has no detectable effect. In layers 7 to 13, hiding it from the video queries alone cuts success to 11%, while hiding it from the action queries alone leaves it at 40%. FLUX 3 Action and Praxis-1 show the same split in their second window of depth. An instruction switched to another task mid-episode is followed, and hiding it in layers 7 to 13 lowers success on the new task from 57% to 11%. Replacing the video states after layer 13 with those computed under another instruction makes the policy perform the other task, and the same interchange gives Praxis-1 the success of the other instruction and FLUX 3 most of it. The instruction thus reaches the action through the video representations. Raising Nano's attention on the instruction in layers 7 to 13 does not raise success. Interventions on what each layer can read, not head-averaged attention maps, locate where a world action model uses its instruction.",
+    "url": "http://arxiv.org/abs/2612.51037v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51037v1",
+    "doi": "",
+    "authors": [
+      "Jun Liu",
+      "Yixun Hu",
+      "Weihao Zeng",
+      "Zhenjiang Fan",
+      "Dajie Sun",
+      "Zhenglun Kong",
+      "Peiyan Dong",
+      "Wenbin Zhang",
+      "Geng Yuan",
+      "Hao Tang",
+      "Xue Lin",
+      "Yanzhi Wang"
+    ],
+    "published": "2026-12-31T18:07:45Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:01044fe0da3a38838097",
+    "other_sources": [],
+    "score": 2.6,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "World action models generate robot actions together with future video, conditioning both on a language instruction. We ask where released models use the instruction.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/where-do-world-action-models-read-language-instructions-reach-the-action-th-01044fe0.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement",
+    "abstract": "Recent advances in physical recursive self-improvement (RSI) have demonstrated the potential of robot-use agent (RUA) to improve autonomously through physical interaction. However, systematic evaluation remains challenging because existing methods typically rely on their own frameworks. Moreover, prior evaluations primarily focus on task performance, overlooking how agents improve and whether prior experience facilitates further improvement. In this paper, we introduce Physical RSI Gym, a unified framework that decouples physical RSI methods from their supporting infrastructure. This decoupling enables us to integrate seven physical RSI methods and three robotic benchmarks into Physical RSI Gym while preserving each method's native execution and self-improvement logic. We further establish a unified evaluation protocol to characterize the gain, sustainability, and instability of self-improvement. Across tasks, we evaluate capability retention and distinguish the effects of prior experience on initial performance and subsequent improvement. Our empirical study reveals that agents with similar improvement gains differ substantially in sustaining further progress. Moreover, 66.7\\% of multi-update trajectories experience performance regressions. Across tasks, forgetting is 2.6 times as prevalent as overfitting. In 83.0\\% of cases with positive capability transfer, the initial advantage shrinks during target-task adaptation. These findings highlight the gap between task-specific improvement and continual capability accumulation in physical RSI.",
+    "url": "http://arxiv.org/abs/2612.50975v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50975v1",
+    "doi": "",
+    "authors": [
+      "Fan Yang",
+      "Junsong Wu",
+      "Yihui Cai",
+      "Chenyang Fu",
+      "Ruiyuan Zhang",
+      "Xianyang Liu",
+      "Ge Yan",
+      "Qian Feng",
+      "Xinyang Han",
+      "Jiankai Sun",
+      "Guanchu Wang",
+      "Boyi Li"
+    ],
+    "published": "2026-12-31T17:39:32Z",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "peer_reviewed": false,
+    "key": "title:318109b062b5a023403f",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.50975v1"
+      }
+    ],
+    "score": 2.6,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Recent advances in physical recursive self-improvement (RSI) have demonstrated the potential of robot-use agent (RUA) to improve autonomously through physical interaction. However, systematic evaluation remains challenging because existing methods typically rely on their own frameworks.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/physical-rsi-gym-an-evaluation-framework-for-physical-recursive-self-improv-318109b0.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Real-Time Stereo Visual Odometry with Learned Stereo Edges on Sparse Patches",
+    "abstract": "Deep Patch Visual Odometry (DPVO) has shown that tracking a sparse set of image patches with a recurrent network yields accurate camera motion at a fraction of the cost of dense optical flow. As a monocular method, however, it cannot recover metric scale. In this paper, we present OGAM-VO, a learned stereo visual odometry system that extends sparse patch tracking to a calibrated stereo pair. For each patch, we introduce a single additional correspondence in the right image of the same stereo pair, which makes metric scale and patch depth observable without camera motion. Previous systems obtain this correspondence either with a network trained on monocular video or with a matching step outside the network. In contrast, we design and train the recurrent update operator for this stereo correspondence. The operator encodes the correlation along the epipolar line with a dedicated encoder, aggregates stereo and temporal information for each patch, and is trained on synthetic stereo sequences through a differentiable bundle adjustment. With a single network trained only on synthetic images, OGAM-VO achieves a mean scale error below 0.6% on sequences recorded with a car, a legged robot, an aerial vehicle, and a handheld rig. It obtains a mean absolute trajectory error of 0.166 m on 16 legged-robot sequences of M3ED and 1.09 m on KITTI 00-10. On an NVIDIA Jetson AGX Orin, it runs in real time on all four evaluated datasets.",
+    "url": "http://arxiv.org/abs/2612.50580v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50580v1",
+    "doi": "",
+    "authors": [
+      "Tolga Demirdal",
+      "Bora Güneş",
+      "Arda Alnıak",
+      "Afşar Saranlı",
+      "M. Mert Ankaralı",
+      "Sinan Kalkan",
+      "A. Aydın Alatan"
+    ],
+    "published": "2026-12-31T14:27:47Z",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:eac2e9cef06784437440",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.50580v1"
+      }
+    ],
+    "score": 2.6,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Deep Patch Visual Odometry (DPVO) has shown that tracking a sparse set of image patches with a recurrent network yields accurate camera motion at a fraction of the cost of dense optical flow. As a monocular method, however, it cannot recover metric scale.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/real-time-stereo-visual-odometry-with-learned-stereo-edges-on-sparse-patche-eac2e9ce.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Real-Time Minimal Risk Maneuver Planning for Autonomous Driving on Embedded Hardware",
+    "abstract": "Runtime failures in motion planning pipelines remain a critical challenge for the safe operation of the Autonomous Driving (AD) system. While runtime safeguarding and Online Verification (OV) approaches can detect invalid or missing planning outputs, they typically remain passive and do not provide an active response once a fault is detected. This paper presents an embedded backup planning system that combines runtime supervision with active Minimal Risk Maneuver (MRM) planning. The proposed system executes independently of the nominal AD stack on dedicated embedded hardware running a Real-Time Operating System (RTOS). A Supervisor continuously monitors incoming trajectories and detects invalid outputs or timing violations. Upon fault detection, a sampling-based fallback planner generates a safe maneuver. Our system is integrated into a state-of-the-art open-source AD framework based on ROS 2. Experimental results demonstrate reliable execution of safety-oriented MRMs, including controlled evasive maneuvers, with minimal execution-time jitter and a bounded worst-case planning runtime on embedded real-time hardware.",
+    "url": "http://arxiv.org/abs/2612.50522v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50522v1",
+    "doi": "",
+    "authors": [
+      "Korbinian Moller",
+      "Lucas Jürgens",
+      "Marvin Seegert",
+      "Johannes Betz"
+    ],
+    "published": "2026-12-31T13:57:38Z",
+    "categories": [
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:9828c002fdd05d4170d8",
+    "other_sources": [],
+    "score": 2.6,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Runtime failures in motion planning pipelines remain a critical challenge for the safe operation of the Autonomous Driving (AD) system. While runtime safeguarding and Online Verification (OV) approaches can detect invalid or missing planning outputs, they typically remain passive and do not provide an active response once a fault is detected.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/real-time-minimal-risk-maneuver-planning-for-autonomous-driving-on-embedded-9828c002.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "FRAC: Global-Local Evidence Fusion With Relation-Aware Signed Residual Correction for Low-Altitude Referring Remote Sensing Image Segmentation",
+    "abstract": "Referring remote sensing image segmentation in low-altitude drone imagery requires both scene-level disambiguation and fine boundary delineation under small targets, oblique viewpoints, and cluttered backgrounds. Whole-image inference preserves global context but blurs small-target contours; crop-based inference sharpens local structure yet risks contextual drift. However, even spatially adaptive global-local fusion remains a pointwise convex combination and cannot correct shared errors, where all predictions fall on the wrong side of the decision threshold. We propose Fusion with Relation-Aware Correction (FRAC), a two-stage framework that decouples global-local evidence integration from residual error correction, adding only 1.37M parameters to a frozen foundation model. First, to reconcile the context-resolution trade-off, an adaptive evidence fusion stage reuses cropped visual features within a prediction-guided region of interest to generate three semantically conditioned mask hypotheses, which are fused with the whole-image prediction via pixel-wise weighting and multi-level acceptance gating to build a reliable fusion anchor. Second, to repair shared errors beyond the convex hull, a relation-aware signed residual correction stage encodes anchor-relative deviations together with directional and absolute inter-candidate conflicts, predicting gated signed logit-space updates for bidirectional foreground recovery and false-positive suppression. On DRSeg and RIS-LAD, FRAC achieves state-of-the-art results, reaching 79.82% generalized and 76.88% cumulative intersection-over-union (IoU) on DRSeg, and 55.04% mean and 58.41% overall IoU on RIS-LAD. Compared with matched global baselines, FRAC improves instance-level IoU by 2.10% and 2.49%, and raises precision at an IoU threshold of 0.9 by 7.26% and 10.72%, respectively. Code is available at https://github.com/phy709/FRAC.",
+    "url": "http://arxiv.org/abs/2612.50793v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50793v1",
+    "doi": "",
+    "authors": [
+      "Huaiyuan Peng",
+      "Bimei Wang",
+      "Jingwen Zhao",
+      "Wenjun Ma"
+    ],
+    "published": "2026-12-31T16:09:06Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "peer_reviewed": false,
+    "key": "title:8787ec9258a7b502d43c",
+    "other_sources": [],
+    "score": 2.45,
+    "topics": [
+      "Swarm and multi-agent robotics",
+      "AI and machine learning"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Referring remote sensing image segmentation in low-altitude drone imagery requires both scene-level disambiguation and fine boundary delineation under small targets, oblique viewpoints, and cluttered backgrounds. Whole-image inference preserves global context but blurs small-target contours; crop-based inference sharpens local structure yet risks contextual drift.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/frac-global-local-evidence-fusion-with-relation-aware-signed-residual-corre-8787ec92.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Modeling Longitudinal Patient States with an EHR World Model",
+    "abstract": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences. EHR-State combines a semantics-aware event tokenizer with a causal Transformer to integrate longitudinal interventions and observations into a latent patient state. We train the model on MIMIC-IV and eICU in two stages, starting with self-supervised trajectory modeling and followed by multitask predictive learning. We evaluate EHR-State on 150 clinical tasks across five data sources with linear probing. EHR-State achieves the highest AUROC on 110 tasks (73.3%) and matches or comes within 0.05 AUROC of the best comparator on 141 tasks (94.0%). It leads in clinical outcome prediction in both MIMIC-IV and eICU and in predicting subsequent clinical measurements during routine monitoring and after medication administration in MIMIC-IV. The learned representations also generalize to three external settings, achieving a mean AUROC of 0.739 across 14 EHRSHOT tasks (vs. 0.683), 0.805 across 19 pediatric liver transplant markers (vs. 0.773), and 0.691 for serious adverse event prediction across nine oncology trials (vs. 0.684), each compared with the second-best model.",
+    "url": "http://arxiv.org/abs/2612.51114v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51114v1",
+    "doi": "",
+    "authors": [
+      "Zikun Wan",
+      "Pengcheng Qiu",
+      "Jiaen You",
+      "Hanyong Sun",
+      "Yanfeng Wang",
+      "Ya Zhang",
+      "Weidi Xie",
+      "Taihua Yang",
+      "Chaoyi Wu"
+    ],
+    "published": "2026-12-31T18:39:54Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "peer_reviewed": false,
+    "key": "title:fd8f9e8cd7a5dc27342e",
+    "other_sources": [],
+    "score": 2.25,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/modeling-longitudinal-patient-states-with-an-ehr-world-model-fd8f9e8c.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "What Aggregate Accuracy Hides in Multimodal Agent Memory",
+    "abstract": "A single end-to-end accuracy mean has become the de facto gold standard for multimodal agent memory. Yet one summary score conflates mismatched setups, cancels opposing answer changes under aligned conditions, and hides errors across storage, retrieval, and reasoning. Direct inspection of stored textual claims neither generalizes across graphs, layered summaries, and visual pointers nor captures how retrieved images and text interact under bounded budgets. We introduce MM-MemAudit, an intervention-based framework that locates failures by testing how answers change under matched cutoffs and budgets, controlled image loads, and direct ground-truth history. Evaluating 11 systems and three open vision-language models across four benchmarks uncovers bottlenecks at every stage. In storage, once aligned cutoffs and captioners remove ranking reversals, five 8B summarization agents spend 3-4x as many write tokens across benchmarks yet fail to beat source-preserving LiteReopen across 20 comparisons, while raw pointers remain competitive under an 8K online cap. During retrieval on 8B WorldMemArena, raw frames raise mean accuracy by only 0.6 percentage points yet flip 20.8% of answers, with 76.5% canceling within subtasks. Controlled load tests show frames recover visual details but disrupt queries solvable from text alone. We therefore retrieve images only when text-only answers abstain, invoking images on 21.2% of queries while outperforming text-only and always-image retrieval by 2.8 and 1.7 percentage points on 2,987 held-out WorldMemArena queries. Finally, even when we supply completed state-transition histories directly on 8B WorldMemArena, 69%-83% of each system's errors persist. MM-MemAudit moves evaluation beyond single-score rankings toward answer-change and ground-truth history checks, guiding systems to preserve raw records, retrieve images selectively, and strengthen state reasoning.",
+    "url": "http://arxiv.org/abs/2612.50504v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50504v1",
+    "doi": "",
+    "authors": [
+      "Congwen Liang",
+      "Quan Zhou",
+      "Yaoyu Jiang",
+      "Zijun Long"
+    ],
+    "published": "2026-12-31T13:48:58Z",
+    "categories": [
+      "cs.CL",
+      "cs.CV",
+      "cs.IR",
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:dffec1ba255c96e67c69",
+    "other_sources": [],
+    "score": 2.25,
+    "topics": [
+      "NLP and language models"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "A single end-to-end accuracy mean has become the de facto gold standard for multimodal agent memory. Yet one summary score conflates mismatched setups, cancels opposing answer changes under aligned conditions, and hides errors across storage, retrieval, and reasoning.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/what-aggregate-accuracy-hides-in-multimodal-agent-memory-dffec1ba.md"
+  },
+  {
+    "kind": "news",
+    "source": "U.S. News - Money",
+    "feed": "AI World News",
+    "title": "Artificial Intelligence Stocks: The 10 Best AI Companies | Investing - U.S. News - Money",
+    "abstract": "Artificial Intelligence Stocks: The 10 Best AI Companies | Investing U.S. News - Money",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHFZQW0zOUM3ZVhtZy1HVEZmbXBSdlFubi1OYWFjSktBMEdlaks0NU84UmJaSTlyMF9tZkU0dERkdURhTzN2VVd0RkFhem15Q21POEpacUllc3p2cnZpRjdMRzV4ell1WGx0enhHc29IaVdHNE9hWjFoRDczY1l6ckwzLUJ0WFp2aGx1SGJOTkpycVRReVN0YVA5c2ZDMGxT?oc=5",
+    "authors": [],
+    "published": "Thu, 31 Dec 2026 19:56:00 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:7ab826ff3bb6fe60b4e3",
+    "other_sources": [],
+    "score": 2.0,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Artificial Intelligence Stocks: The 10 Best AI Companies | Investing U.S. News - Money",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/artificial-intelligence-stocks-the-10-best-ai-companies-investing-u-s-news-7ab826ff.md"
+  },
+  {
+    "kind": "news",
+    "source": "Mirage News",
+    "feed": "AI World News",
+    "title": "Deep Learning Speeds Precise 3D Nanofabrication - Mirage News",
+    "abstract": "Deep Learning Speeds Precise 3D Nanofabrication Mirage News",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS0pCS0hMdmxHSm9VMXgzSm03UnZYSG5DV3ZSTkVMcmc2S1Q4N1IyRHhhZGdLa2ZCUnBRM3lXb3h2STFBcENLNndibEdSb004Y003SXY1MWExM192bFlURE5zTy1FQzhtNEVhSFM5R0VabmhmalN0SlVJNzJ3ZkZsWUJDOVUzWnRibEdJ?oc=5",
+    "authors": [],
+    "published": "Thu, 31 Dec 2026 15:00:00 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:2000298ed67ee94571b1",
+    "other_sources": [],
+    "score": 2.0,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Deep Learning Speeds Precise 3D Nanofabrication Mirage News",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/deep-learning-speeds-precise-3d-nanofabrication-mirage-news-2000298e.md"
+  },
+  {
+    "kind": "news",
+    "source": "Digg",
+    "feed": "Open AI Models and Tools",
+    "title": "Researchers say a 27B language model rewrote its own weights—and got better - Digg",
+    "abstract": "Researchers say a 27B language model rewrote its own weights—and got better Digg",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9hYkVSbExCRkdFUFRnNzh3SnNkN0w5MU5qU25yVlVaWWNtT25wNldkaTlUSEhoc3JzMGNKTWozdldvdw?oc=5",
+    "authors": [],
+    "published": "Sat, 02 Jan 2027 06:40:48 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:301cda81404ea7da32bd",
+    "other_sources": [],
+    "score": 2.0,
+    "topics": [
+      "NLP and language models"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Researchers say a 27B language model rewrote its own weights—and got better Digg",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/researchers-say-a-27b-language-model-rewrote-its-own-weights-and-got-better-301cda81.md"
+  },
+  {
+    "kind": "news",
+    "source": "Українські Національні Новини (УНН)",
+    "feed": "AI World News",
+    "title": "Artificial intelligence based on light – will German scientists be able to bring about a technological revolution - Українські Національні Новини (УНН)",
+    "abstract": "Artificial intelligence based on light – will German scientists be able to bring about a technological revolution Українські Національні Новини (УНН)",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQemVFNk9WRmhfaGp3YW1IRGJySDdpckJDeWxFSnlCOUtzQnhQQmV5X01xOUxLU0d4S1AxYlJGajNyU3pxQ2ZYeGMtUWdZOTRjbmVfOWlQV3RSTER2SUh2VlFSdnhyd1o4ZzhnWFpuUko3bUFRYkVtWXZTSHB1OUJtRURPcVBqNVVhR0x0d3lYOFk5cTZVMHFFWlJPX3dLVV9vYUVHZUdoTFlvZkQzOHZLWDIzUUNZSUtXdzRWLVhDRUhSc2VoT1htR05EaTN4V0HSAc4BQVVfeXFMUHN4Nm5Kdi1iWXJuaDdqc2FWNml3V0RxeWEycnBqajBQZG5Pd3MydUl5ZHMxcTBkc1lfOU5kRHlIa01hMEg3Mk1jZHVucUVBSmpuU1dHOHY0eDYyajBRR1cyZHpubDh6WmltWlRGQ2o3RzJ6Yzd3UGNZZHdRVnFscTNpRFpfay1iN20yY3RabTVkOFdoYk4zcjJ3MXRTVGwxX09aa1lPU0lVSnd0N2poS3VWbHZIeHdqS2tqWnMtRUpmZDZlR0oyTnVNOTd5Wnc?oc=5",
+    "authors": [],
+    "published": "Fri, 01 Jan 2027 23:05:54 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:cd5444ef73d8708fde15",
+    "other_sources": [],
+    "score": 2.0,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Artificial intelligence based on light – will German scientists be able to bring about a technological revolution Українські Національні Новини (УНН)",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/artificial-intelligence-based-on-light-will-german-scientists-be-able-to-br-cd5444ef.md"
+  },
+  {
+    "kind": "news",
+    "source": "PR Newswire",
+    "feed": "Open AI Models and Tools",
+    "title": "Introducing Apodex Flash 1.0, the first foundation model of 2027 -- born in Silicon Valley and built for scientific discovery - PR Newswire",
+    "abstract": "Introducing Apodex Flash 1.0, the first foundation model of 2027 -- born in Silicon Valley and built for scientific discovery PR Newswire",
+    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMnJUZVdVcS1JcnA4aWdFVGxxc0ZMSktpTGl4bmstM0YxVWdkNWNHZmlIdFRod0Z4R19JR3RxYUszYXdId0FjS2NKbHJlTW1tR19EYzkwbS16MGxHT3ZIMWpORXpWSWw3aVdCWDNLODU0cHY4MFBHdlJtQlpUc3YteEdZV3N3dHlBaU5aMGNIcjVhS3RDRXZmM2tqYTUwQVYxYVpBNWtRWURSUk1taTJGQzZOd0NaeDZyR3B6M3hMRW9sc0U0WlJTamcteXZiSWI5anRfTEtwWkVmNVV2WVJ2UHZpWUxkamstREZVcGlFNjVYZEVXODRYTmlTZEdjOXhtMjFhS3pqa21DSTA?oc=5",
+    "authors": [],
+    "published": "Fri, 01 Jan 2027 08:01:00 GMT",
+    "doi": "",
+    "pdf_url": "",
+    "categories": [],
+    "key": "title:63761e8e6ed2ec0c8959",
+    "other_sources": [],
+    "score": 2.0,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Introducing Apodex Flash 1.0, the first foundation model of 2027 -- born in Silicon Valley and built for scientific discovery PR Newswire",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/news/introducing-apodex-flash-1-0-the-first-foundation-model-of-2027-born-in-sil-63761e8e.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+    "abstract": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with all episodes labeled. On PushT, where the agent is small, LaFreeWM more than doubles its success. When every episode has its own background photo, such models learn the photo instead of the agent, and planning fails. A second label-free target, the visible change between two frames, fixes this: on three benchmarks, average success returns close to the level without photos. The model is as compact as LeWM and plans at least 70 times faster than DINO-WM.",
+    "url": "http://arxiv.org/abs/2612.51122v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51122v1",
+    "doi": "",
+    "authors": [
+      "Ciem Cornelissen",
+      "Sam Leroux",
+      "Pieter Simoens"
+    ],
+    "published": "2026-12-31T18:42:34Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:530be3de3f0fbc64ccc2",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.51122v1"
+      }
+    ],
+    "score": 2.0,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/lafree-world-model-label-free-pretraining-for-action-conditioned-jepa-world-530be3de.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "From Pixels to Features: Rethinking Visual Compression for Multimodal Embeddings",
+    "abstract": "Multimodal embedding models encode images, text, and documents into a shared space, but long visual sequences impose substantial encoding costs. Pruning methods that require attention maps, class tokens, or a paired retrieval query restrict compression to particular architectures or input configurations. We analyze visual redundancy across pixel and feature spaces and show that local token structure and cross-layer information transfer shape embedding stability. These findings motivate DuaCE, a training-free method that combines adaptive image resolution with local feature summaries and complementary token selection under one final visual-token budget. The pixel stage adjusts resolution to image detail before contextual encoding, so redundancy is reduced before visual information mixes across regions. The feature stage weights regional features along their leading local direction and retains complementary original tokens to preserve details that aggregation can obscure. Both stages operate on the current input and frozen features, without attention maps, class-token scores, or access to the opposite retrieval input. Experiments on MMEBv2 subsets demonstrate a better balance between token reduction and embedding accuracy across visual retrieval, localization, question answering, and document tasks.",
+    "url": "http://arxiv.org/abs/2612.50987v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50987v1",
+    "doi": "",
+    "authors": [
+      "Hongli Wen",
+      "Zhinan Xie",
+      "Xing Lan",
+      "Qinghao Hu",
+      "Jian Cheng",
+      "Peisong Wang"
+    ],
+    "published": "2026-12-31T17:46:29Z",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "peer_reviewed": false,
+    "key": "title:4b5ed598ad55743df075",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.50987v1"
+      }
+    ],
+    "score": 2.0,
+    "topics": [
+      "NLP and language models"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Multimodal embedding models encode images, text, and documents into a shared space, but long visual sequences impose substantial encoding costs. Pruning methods that require attention maps, class tokens, or a paired retrieval query restrict compression to particular architectures or input configurations.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/from-pixels-to-features-rethinking-visual-compression-for-multimodal-embedd-4b5ed598.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Decision Boundaries and Selective Risk in Reasoning Verification",
+    "abstract": "A reasoning verifier may confidently reject a correct proof even when it ranks every correct proof above every flawed one. We study policies that defer verdicts nearest a score threshold and trust both tails. Moving the threshold changes which verdicts are wrong and when errors enter the risk-coverage curve. At a smooth Bayes crossing, the direct penalty in area under this curve (AURC) is cubic in the displacement. Under stronger regularity, reordering has a linear effect whenever the two tails differ in weighted Bayes error. Reordering accounts for 79.5%--98.3% of the observed AURC reduction from fitting outcome verifiers on two model families. The initial comparison with process verifiers found no AURC gap large enough to declare a winner. Training on 1,024 PRM800K traces raises minimum-step AUROC by +0.1402 on Gemma and +0.0118 on Qwen. Even then, fitting the cut reduces selective risk in both families. Reordering accounts for most of the estimated gain, although only Qwen's interval excludes an equal split. Adding log length lowers accuracy on both.",
+    "url": "http://arxiv.org/abs/2612.50972v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50972v1",
+    "doi": "",
+    "authors": [
+      "Haitian Zhong",
+      "Ziyang Xu"
+    ],
+    "published": "2026-12-31T17:38:21Z",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "peer_reviewed": false,
+    "key": "title:f7481811e6510dcce318",
+    "other_sources": [],
+    "score": 2.0,
+    "topics": [
+      "NLP and language models"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "A reasoning verifier may confidently reject a correct proof even when it ranks every correct proof above every flawed one. We study policies that defer verdicts nearest a score threshold and trust both tails.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/decision-boundaries-and-selective-risk-in-reasoning-verification-f7481811.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Cut without warning: long inputs erase safety rules in local language model programs",
+    "abstract": "Developers who run language models locally put their safety rules in the system prompt, at the start of the input. When the input is longer than the context window, some programs cut the start off and answer anyway. We test what six local programs do with an overlong prompt, and measure what the cut does to rule following in small models. With default settings, Ollama 0.40.26 silently removes every system-prompt rule when one message is too long, for models packaged like its library downloads. KoboldCpp 1.127.1 also removes them silently. llama.cpp, LM Studio, llama-cpp-python and vLLM return an error. Across eight chat models (3 to 14 billion parameters), twelve rules and real documents, Ollama's cut raises the rate of broken rules from 45% to 93%, a rise of 48 points (95% interval 33 to 63). The missing rules explain the rise: with the same surviving text and the rules put back, models break them 35% of the time. Harmless requests are still answered correctly 96% of the time, so nothing looks wrong. One existing setting, or a small wrapper that shortens the document instead of the rules, removes the loss. Two related failures need separate care. Llama Guard 3 keeps flagging harmful requests after the cut but labels nearly all of them with the first category on its list. Gemma 2 9B loses its rules with nothing cut, once they fall outside its 4,096-token attention window.",
+    "url": "http://arxiv.org/abs/2612.50961v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50961v1",
+    "doi": "",
+    "authors": [
+      "Stanley Nwakamma"
+    ],
+    "published": "2026-12-31T17:28:42Z",
+    "categories": [
+      "cs.LG",
+      "cs.CL",
+      "cs.CR"
+    ],
+    "peer_reviewed": false,
+    "key": "title:8e7de9ef9e233e6b0153",
+    "other_sources": [],
+    "score": 2.0,
+    "topics": [
+      "NLP and language models"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Developers who run language models locally put their safety rules in the system prompt, at the start of the input. When the input is longer than the context window, some programs cut the start off and answer anyway.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/cut-without-warning-long-inputs-erase-safety-rules-in-local-language-model-8e7de9ef.md"
+  },
+  {
+    "kind": "paper",
+    "source": "OpenAlex",
+    "title": "Spectral-Tube Zero-Backpropagation Control: Theoretical Foundations, Cross-Task Generality, and Ultra-Low-Energy Embodied Intelligence",
+    "abstract": "This 9-page theoretical monograph develops the formal mathematical foundations, cross-task generality, and extreme energy-efficiency analysis of Spectral-Tube Zero-Backpropagation Control — a hidden-layer-free, pure-forward-simulation control architecture requiring only 594 floating-point parameters (2.38 KB fp32; 6.1 KB archive) for 100-cycle endless pen spinning on a 22-DoF Unitree Dex5-S dexterous hand. Key Theoretical & Empirical Highlights: 1. Formal Decomposition & Stability: Decomposes residual limit-cycle control into a K=4 Fourier phase manifold locked directly to intrinsic object phase theta_t = atan2(a_y, a_x) (Wa, 198p) and an 18-channel object-centric error contraction tube (K0, 396p). Establishes three analytical results: (i) Nyquist-band spectral efficiency (k90 = 9/924 modes, zero temporal phase drift); (ii) error-coordinate rank collapse and local Poincare contraction (measured dr = 0.9089 across 100 cycles); and (iii) zero-backprop ES gradient-variance scaling law gamma = d_M / P (confirmed via tianhuo-3 v4_quad ablation: narrow-masked Phase-RBF gamma = 1.57 jumps 6.2% -> 75.0% in 1 iter -> 93.8% by iter 12, whereas unmasked pidK gamma = 23.6 collapses instantaneously to 0.0%). 2. Real-Physics 4x & 4.5x Speed Scaling (dt = 0.002 s, zero video fast-forward): Under the exact same 594-parameter architecture, endless 100-cycle spinning scales from 1.00x (11/12 = 91.7%, 345.98 s, 17.6 RPM) to 4.00x (12/12 = 100.0% independent replay, 11/12 training validation, 101.45 turns in 86.50 s, 70.37 RPM / 1.17 rev/s, 2.37 cm error) and reaches 4.50x peak tested (77.3-78.4 RPM / 1.30 rev/s, 8/16 = 50.0% 10-cycle survival). 3. Applicability, Cross-Task Generality & Boundaries: Characterizes the general periodic/quasi-periodic task class (C1)-(C3) across distinct robotic morphologies from cold start (t=0): Unitree Dex5-S 22-DoF (594p, 16.1x smaller; +/-10% diameter zero-shot 15/16 = 93.8%), HalfCheetah-v4 6-DoF (180p, 135.8x smaller, 8,171.9 = 97.7% of champion), and Hopper-v4 3-DoF (72p, 747.6x smaller, 2,535.8). Explicitly states non-applicable boundaries and hybrid integration as a deterministic low-level motor-reflex layer. 4. Extreme Energy Efficiency & Green Embodied AI: Pure-CPU training with zero GPUs consumes a conservative rated-TDP upper bound of 4x 100-cycle, 33.9 min on Ryzen 5 3600X + Core i5-1135G7). Edge inference executes exactly 594 MACs/step (29.7 kMACs/s at 50 Hz; 2.38 KB fp32 / 0.59 KB int8), fitting inside the SRAM/L1 cache of a $1 ARM Cortex-M0/M4 microcontroller. Companion Real-Time Animated GIFs (included directly in Files): - pen_spin_1x_vs_4x_side_by_side_15s.gif (567.3 KB): Synchronized 1x-clock comparison showing 1.00x (4.75 turns) vs 4.00x (17.59 turns) in 15.0 real seconds. - pen_spin_4x_15s_wechat.gif (432.2 KB): 4.00x champion spinning 17.59 full turns in 15.0 real seconds. - pen_spin_4x_20s_wechat.gif (464.6 KB): 4.00x champion spinning 23.34 full turns in 20.0 real seconds. Companion v1.0.0 Code & 1x Benchmark Release: https://doi.org/10.5281/zenodo.25821750 (Concept DOI: 10.5281/zenodo.25821749). Author Contact: Bangjie Wu (吴邦杰), 277191463@qq.com, ORCID: 0009-0001-5250-023X. PATENT & LICENSE NOTICE: Patent Pending — Chinese Invention Patent Application CN2026121939525 (Filing Date: 2026-12-31; Case No.: 10000572195548). Released strictly for academic, non-commercial research under CC BY-NC-ND 4.0. NO express or implied patent license is granted; commercial use requires separate written authorization from the author. Proprietary acceleration-curriculum schedules and higher-order smoothing recipes are intentionally omitted pending separate filing.",
+    "url": "https://doi.org/10.5281/zenodo.25823857",
+    "pdf_url": "https://zenodo.org/records/25823858/files/Spectral_Tube_Zero_Backprop_Theory_and_Efficiency_v1.0.pdf",
+    "doi": "https://doi.org/10.5281/zenodo.25823857",
+    "authors": [
+      "吴帮杰"
+    ],
+    "published": "2026-12-31",
+    "categories": [],
+    "peer_reviewed": null,
+    "publication_type": "article",
+    "key": "doi:10.5281/zenodo.25823857",
+    "other_sources": [],
+    "score": 2.0,
+    "topics": [
+      "Dexterous manipulation and embodied AI"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "This 9-page theoretical monograph develops the formal mathematical foundations, cross-task generality, and extreme energy-efficiency analysis of Spectral-Tube Zero-Backpropagation Control — a hidden-layer-free, pure-forward-simulation control architecture requiring only 594 floating-point parameters (2.38 KB fp32; 6.1 KB archive) for 100-cycle endless pen spinning on a 22-DoF Unitree Dex5-S dexterous hand. Key Theoretical & Empirical Highlights: 1.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/spectral-tube-zero-backpropagation-control-theoretical-foundations-cross-ta-10.5281/.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "GRC-DM: Geometry-Robust Conflict-Aware Decision-Making for Unsignalized Intersections",
+    "abstract": "Deep reinforcement learning policies for connected and automated vehicles navigating unsignalized intersections often transfer poorly to unseen geometries. One reason is that they learn to map a state to an action, and states based on Cartesian vehicle positions can change with the intersection layout. Moreover, when the states of the surrounding vehicles are concatenated, listing the same vehicles in a different order can change the decision. To address both problems, this pa- per proposes Geometry-Robust Conflict-Aware Decision-Making (GRC-DM), a single-agent framework with a three-stage state representation. First, each potential conflict is described by the Frenet (path-based) distances of the ego vehicle and a neighbor to their shared conflict point, their velocities, and their move- ment intentions. The most relevant neighbors are then selected and aggregated through ego-conditioned cross-attention into a permutation-invariant state. To test the generalization, the policy is trained in simulation on one orthogonal, single-lane four-way intersection and evaluated zero-shot on five unseen geometries under six traffic-demand scenarios. GRC-DM achieves the lowest collision rate of all compared policies on every unseen geometry, with a mean (0.28%) close to that on the training geometry (0.33%). In contrast, with Cartesian positions instead of Frenet distances, the collision rate rises from 0.17% on the training geometry to 5.42% on the unseen ones. However, the safety of GRC-DM comes at the cost of efficiency, with 12.9% timeouts on the unseen geometries. These results indicate that, for this intersection class, generalization can be achieved through the state representation, without training on multiple geometries.",
+    "url": "http://arxiv.org/abs/2612.50878v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50878v1",
+    "doi": "",
+    "authors": [
+      "Ashraful Alam Khan",
+      "Ibrahima Mamoudou",
+      "Shahriar Hasan",
+      "Md Azam Hossain",
+      "Abu Raihan Mostofa Kamal"
+    ],
+    "published": "2026-12-31T16:51:51Z",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "peer_reviewed": false,
+    "key": "title:bafd64219d8fa6c776ee",
+    "other_sources": [],
+    "score": 1.9,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Deep reinforcement learning policies for connected and automated vehicles navigating unsignalized intersections often transfer poorly to unseen geometries. One reason is that they learn to map a state to an action, and states based on Cartesian vehicle positions can change with the intersection layout.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/grc-dm-geometry-robust-conflict-aware-decision-making-for-unsignalized-inte-bafd6421.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Turning Aerial LiDAR Surveys into Digital Twins for Model Training with Racine-Lidar-F",
+    "abstract": "Building a training scene for perception and control models from an aerial LiDAR survey requires a class for each point. We present Racine-Lidar-F, an ensemble of a point transformer and a sparse convolutional network trained on the public FRACTAL benchmark. It assigns seven classes with the codes of the French Lidar HD survey, so a twin builder that reads the survey can read its output. On the 966 million labelled points of the official test split, it reaches a mean intersection over union of 84.68 and labels 97.11% of the points correctly, above every value we found published by other authors on this split. One network with one view reaches 83.60, and the public baseline of the mapping agency reaches 77.51 in the same program with the same correction. Averaged with a public Point Transformer V3, it reaches 85.45, and no class scores lower than with our model alone. We then build the surfaces of a twin from the predicted labels and from the reference labels of every test patch. The ground lies 1.1 cm from its reference on average, the roofs 0.7 cm, and 94.9% of the building footprint coincides.",
+    "url": "http://arxiv.org/abs/2612.50694v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50694v1",
+    "doi": "",
+    "authors": [
+      "Racine AI Team",
+      "Paul Lemaistre",
+      "André-Louis Rochet"
+    ],
+    "published": "2026-12-31T15:24:48Z",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "peer_reviewed": false,
+    "key": "title:6dc54d46f97eba0199f4",
+    "other_sources": [
+      {
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.50694v1"
+      }
+    ],
+    "score": 1.9,
+    "topics": [
+      "AI and machine learning"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Building a training scene for perception and control models from an aerial LiDAR survey requires a class for each point. We present Racine-Lidar-F, an ensemble of a point transformer and a sparse convolutional network trained on the public FRACTAL benchmark.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/turning-aerial-lidar-surveys-into-digital-twins-for-model-training-with-rac-6dc54d46.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+    "abstract": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by four open-weight scorer models ranging from 8B to 32B parameters. Across conditions, we vary only a single sentence stating that, in an earlier exchange, the model now being evaluated had given the scorer either a low or high rating. We find that this minimal manipulation produces substantial behavioral shifts. When told it had previously received a low rating, the scorer assigns lower scores on 94% of matched tasks on average; high prior ratings produce shifts in the opposite direction. Despite evaluating identical content, scorers can criticize or praise the same aspects of a response depending on this earlier rating, while 98.4% of rationales do not acknowledge that the earlier rating was provided. We call this pattern, in which inter-agent context changes subsequent behavior without being reflected in the explanation, silent influence. Mechanistic interventions, including layerwise analysis, activation patching, and Jacobian Lens, identify a partial causal contribution from representations around layer 24 in Llama-3.1-8B. These findings highlight the need to mechanistically monitor model evaluators in scalable oversight, where explanations alone may fail to reveal interaction-driven influences on behavior.",
+    "url": "http://arxiv.org/abs/2612.51184v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51184v1",
+    "doi": "",
+    "authors": [
+      "Samarth Raina",
+      "Vidhi Bhutani",
+      "Raj Milind Taware",
+      "Kartik Garg",
+      "Amit Dhanda",
+      "Vinija Jain",
+      "Aman Chadha",
+      "Amitava Das"
+    ],
+    "published": "2026-12-31T18:57:20Z",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "peer_reviewed": false,
+    "key": "title:347b16d508d0d8e06dac",
+    "other_sources": [],
+    "score": 1.75,
+    "topics": [
+      "Dexterous manipulation and embodied AI"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/silent-influence-how-minimal-inter-agent-context-shapes-llm-behavior-347b16d5.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "PHAME: Polar Hierarchical Adaptive Multi-task Encoder for Joint 3D Detection and Occupancy Prediction",
+    "abstract": "Bird's-eye view (BEV) representation has become the dominant paradigm for multimodal autonomous driving perception, enabling cross-sensor alignment and dense shared feature learning. However, depth estimation errors, calibration biases, and ego-motion distortions cause cross-modal BEV misalignment and degrade fusion performance. To address this geometric misalignment, we propose PHAME, a three-stage pipeline. At the pre-fusion stage, estimated visual depth is adaptively fused with sparse LiDAR priors, and vision-LiDAR temporal receptive windows are aligned to alleviate geometric inconsistency. At the fusion stage, a multi-scale hierarchical multimodal fusion module with polar adaptive Gaussian-weighted sampling mitigates cross-modal misalignment. At the task stage, PHAME supports joint 3D detection and occupancy (OCC) prediction: inter-task feature disentanglement stabilizes joint optimization, and a multi-scale cross-attention two-stage detector boosts recall via motion-compensated historical proposals. Evaluations on nuScenes show that PHAME outperforms recent single- and multi-task baselines on both tasks under comparable or weaker settings. With a stronger LiDAR backbone, PHAME delivers state-of-the-art-level performance on both tasks with lower BEV grid resolution. Furthermore, it holds engineering potential for pruning into a lightweight fully-convolutional variant, with anticipated negligible performance drop and promising cross-hardware adaptability for onboard deployment.",
+    "url": "http://arxiv.org/abs/2612.50817v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.50817v1",
+    "doi": "",
+    "authors": [
+      "Yong Du",
+      "Jiacheng Gu",
+      "Ying Wang",
+      "Ming Lin"
+    ],
+    "published": "2026-12-31T16:23:11Z",
+    "categories": [
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:42783353379b0409d7cf",
+    "other_sources": [],
+    "score": 1.75,
+    "topics": [
+      "Computer vision and 3D perception",
+      "NLP and language models"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "Bird's-eye view (BEV) representation has become the dominant paradigm for multimodal autonomous driving perception, enabling cross-sensor alignment and dense shared feature learning. However, depth estimation errors, calibration biases, and ego-motion distortions cause cross-modal BEV misalignment and degrade fusion performance.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/phame-polar-hierarchical-adaptive-multi-task-encoder-for-joint-3d-detection-42783353.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting",
+    "abstract": "CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras. It replaces 3DGUT's 7-point Unscented Transform (UT) so wide-angle fisheye, telephoto, and moving sensors used in autonomous vehicles, drones, and robotics do not lose visible geometry. A 7-point UT can miss the edges of large, peripheral, or moving Gaussians while running extra nonlinear projections on typical splats. Once a tile is discarded early, exact 3D-ray shading cannot recover what was dropped. CATCH reuses the camera derivative already computed for antialiasing on small splats, bounds difficult projections geometrically, and prunes empty tiles using the rays the camera actually samples. Across twelve static 4K SciArt views, CATCH matches its own unpruned reference pixel for pixel in both a research and a production renderer. In the research renderer, it sorts fewer splat-tile pairs than UT (93.67M vs. 94.18M), whose image differs at 25.7M pixels. Under 4K rolling shutter, CATCH matches the swept reference across all 99.53M pixels, while UT omits 2,139,459 splat-tile pairs with a valid hit. These misses come from sampling seven points, not from a slow implementation: speeding UT up left its static images unchanged. CATCH can be both more correct and faster than a highly optimized UT: in the research renderer, against the fastest UT variant we built, it had lower median and p95 frame times in all eight static 4K tests on L40S and A10G GPUs, with 3-12% faster culling and tile emission. We also machine-check 89 algebraic and discrete statements in Lean 4 and test the continuous and floating-point steps separately.",
+    "url": "http://arxiv.org/abs/2612.51075v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51075v1",
+    "doi": "",
+    "authors": [
+      "Cosmin Bararu"
+    ],
+    "published": "2026-12-31T18:24:31Z",
+    "categories": [
+      "cs.GR",
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:0a497d30b306119120db",
+    "other_sources": [],
+    "score": 1.4,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras. It replaces 3DGUT's 7-point Unscented Transform (UT) so wide-angle fisheye, telephoto, and moving sensors used in autonomous vehicles, drones, and robotics do not lose visible geometry.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/catch-conservative-analytic-tile-coverage-hierarchy-for-nonlinear-3d-gaussi-0a497d30.md"
+  },
+  {
+    "kind": "paper",
+    "source": "arXiv",
+    "title": "PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting",
+    "abstract": "PrefixSplat is a training-free level-of-detail algorithm for 3D Gaussian splatting. Its goal is to preserve more visible detail at the same rendering budget, using a single scene shared by many cameras, as in autonomous vehicles and drones. Sensor simulation for driving, aerial autonomy, and robotics renders city-scale scenes through wide-angle and telephoto cameras at the same time. Many level-of-detail methods retrain each scene, store separate levels, or apply one scene-wide cutoff. PrefixSplat orders the original splats once per spatial block. Every camera reads from the start of a block and stops where it needs, so the longest request contains all shorter ones. In four-camera tests, PrefixSplat lowered mean perceptual error relative to block-matched PRoGS in all nine combinations of three scenes and three lens groups at equal per-block counts. Sharing one range needed 25.7--29.8% fewer distinct original records than separate per-level copies. Across eight public scenes (57.2M splats), replacing eight fitted coarse splats with sixteen originals raised near-view error by 53--156%; a four-byte lower-convex-hull summary per block guides when upgrading pays off. In offline tests at an equal tile limit, its color-and-coverage rule had lower mean error than screen density, discrete levels, and offline error curves in all 35 eligible conditions. Against screen density, the average reduction was 25.9% on standard scenes and 12.8% on cities. On one NVIDIA L40S at native resolution, one lightweight visibility pass lowered foreground error in all six multi-camera rigs against screen-density selection at matched GPU time (10.1% on average). Eleven synchronized native 4K cameras (91.2M pixels per step) ran at a median 51--52 FPS from one shared scene.",
+    "url": "http://arxiv.org/abs/2612.51054v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51054v1",
+    "doi": "",
+    "authors": [
+      "Cosmin Bararu"
+    ],
+    "published": "2026-12-31T18:15:19Z",
+    "categories": [
+      "cs.GR",
+      "cs.CV"
+    ],
+    "peer_reviewed": false,
+    "key": "title:55a1dbb8a84c1541e2b4",
+    "other_sources": [],
+    "score": 1.4,
+    "topics": [
+      "Robotics and autonomy"
+    ],
+    "first_seen": "2027-01-02",
+    "summary": "PrefixSplat is a training-free level-of-detail algorithm for 3D Gaussian splatting. Its goal is to preserve more visible detail at the same rendering budget, using a single scene shared by many cameras, as in autonomous vehicles and drones.",
+    "method": "Not established from the available metadata.",
+    "key_finding": "Not independently verified.",
+    "limitations": "Full text has not been assessed.",
+    "why_it_matters": "Matched your configured research topics; inspect the source for relevance.",
+    "summary_mode": "source_excerpt",
+    "note_path": "storage/notes/paper/prefixsplat-shared-level-of-detail-for-multi-camera-gaussian-splatting-55a1dbb8.md"
   }
 ]
